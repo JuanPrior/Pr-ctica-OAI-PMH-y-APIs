@@ -1,0 +1,115 @@
+## A. De Swagger a una petición en Python
+
+**1. Lee y prueba la operación.** Abre [Swagger Petstore v2](https://petstore.swagger.io/). En `pet`, despliega **GET /pet/findByStatus**. Identifica el método, la ruta, el parámetro de consulta `status` y las respuestas documentadas. Elige **Try it out**, selecciona `available` y pulsa **Execute**. Localiza **Request URL**, estado, cabeceras y los primeros objetos del cuerpo.
+
+**2. Repite la llamada en Python.** `params=` construye la consulta y `headers=` solicita JSON. Compara la URL con la de Swagger. `raise_for_status()` produce un error legible si el servidor responde con un estado HTTP 4xx o 5xx. Si ves un timeout o un 429, registra el fallo y respeta `Retry-After` cuando aparezca.
+
+petstore = "https://petstore.swagger.io/v2/pet/findByStatus"
+consulta = {"status": "available"}
+
+pet_disponibles = requests.get(petstore, params=consulta, headers=headers_json, timeout=espera)
+print(pet_disponibles.request.method, pet_disponibles.url, "· HTTP", pet_disponibles.status_code)
+print("Content-Type:", pet_disponibles.headers.get("Content-Type"))
+print("Retry-After:", pet_disponibles.headers.get("Retry-After"))
+pet_disponibles.raise_for_status()
+
+mascotas = pet_disponibles.json()
+print("Objetos en la respuesta:", len(mascotas))
+display(pd.DataFrame(mascotas[:3]).reindex(columns=["id", "name", "status"]))
+
+**3. Cambia un parámetro.** Predice qué cambiará si pides mascotas pendientes. Un resultado vacío con HTTP 200 es una respuesta válida. El contenido de este servicio compartido puede variar entre peticiones.
+
+pet_pendientes = requests.get(
+    petstore, params={"status": "pending"}, headers=headers_json, timeout=espera
+)
+print(pet_pendientes.url, "· HTTP", pet_pendientes.status_code)
+pet_pendientes.raise_for_status()
+pendientes = pet_pendientes.json()
+print("Objetos en la respuesta:", len(pendientes))
+display(pd.DataFrame(pendientes[:3]).reindex(columns=["id", "name", "status"]))
+
+## B. Del identificador al recurso y a sus metadatos
+
+| Elemento | Función |
+|---|---|
+| Identificador persistente | Identifica el recurso |
+| Resolver | Permite resolver el identificador |
+| Landing page | Presenta el recurso |
+| API de metadatos | Ofrece una representación estructurada |
+| Enlace al fichero | Permite acceder a los datos |
+
+**1. Sigue los saltos.** Como en la práctica anterior, abre primero un [DOI de dataset](https://doi.org/10.5281/zenodo.10396807) y un [DOI de artículo](https://doi.org/10.1038/sdata.2016.18) y localiza título, acceso y enlaces en sus páginas. Ejecuta ahora la celda para ver la cadena HTTP de los DOI y del Handle de DIGITAL.CSIC. `stream=True` evita leer el cuerpo de la página final. Una redirección permite conocer el destino aunque esa página devuelva un error o exija autenticación. La resolución de un PID no garantiza acceso abierto.
+
+
+handle = "10261/1399"
+doi_dataset = "10.5281/zenodo.10396807"
+doi_articulo = "10.1038/sdata.2016.18"
+resolutores = [
+    f"https://hdl.handle.net/{handle}",
+    f"https://doi.org/{doi_dataset}",
+    f"https://doi.org/{doi_articulo}",
+]
+for url in resolutores:
+    try:
+        with requests.get(url, params={}, headers=headers_web, timeout=espera, stream=True) as r:
+            saltos = [(salto.status_code, salto.headers.get("Location")) for salto in r.history]
+            print(url, "→", r.url, "· HTTP", r.status_code)
+            print("  Saltos:", saltos)
+    except requests.RequestException as error:
+        print("Error de resolución:", url, error)
+
+
+The handle me salta a digital csic
+El doi me salta al zenodo. Si lo hacemos en el navegador es transparente, salta hasta que llega a HTTP 200. La gracia de hacerlo con python es ir viendo a donde va saltando.
+
+Zenodo contrata con datasites poder generar DOI, y asegura estabilidad y largo plazo.
+Crosref genera DOIs. Guarda información similar no necesariamente con el esquema de dataset. 
+Las APIS son parecidas pero diferentes.
+
+**2. Mira qué guarda Handle.** Su API devuelve valores asociados al identificador, como la URL del recurso. Busca el título en la página del repositorio o en sus metadatos OAI-PMH. El identificador de registro en DIGITAL.CSIC es `oai:digital.csic.es:10261/1399`. En D veremos cómo se usa un identificador de este tipo. [Documentación de Handle](https://www.handle.net/proxy_servlet.html)
+
+handle_http = requests.get(
+    f"https://hdl.handle.net/api/handles/{handle}",
+    params={}, headers=headers_json, timeout=espera
+)
+print(handle_http.url, "· HTTP", handle_http.status_code)
+handle_http.raise_for_status()
+valores_handle = handle_http.json()
+print("Código Handle:", valores_handle.get("responseCode"))
+for valor in valores_handle.get("values") or []:
+    if valor.get("type") == "URL":
+        print((valor.get("data") or {}).get("value"))
+
+**3. Consulta DataCite y Crossref.** La API de DataCite expone los atributos del dataset en `data.attributes`. La de Crossref coloca la obra dentro de `message`. Fíjate en cómo representa el título cada servicio. Si desconoces la agencia de un DOI, puedes consultar `https://doi.org/doiRA/{doi}` antes de elegir API. [DataCite](https://support.datacite.org/docs/api-get-doi) · [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)
+
+dataset_http = requests.get(
+    f"https://api.datacite.org/dois/{doi_dataset}", params={}, headers=headers_json, timeout=espera
+)
+print(dataset_http.url, "· HTTP", dataset_http.status_code)
+dataset_http.raise_for_status()
+atributos = dataset_http.json()["data"]["attributes"]
+titulos = [t.get("title") for t in atributos.get("titles") or []]
+print("Título:", titulos[:1], "· versión:", atributos.get("version"))
+print("Relaciones declaradas (muestra):", (atributos.get("relatedIdentifiers") or [])[:2])
+
+articulo_http = requests.get(
+    f"https://api.crossref.org/works/{doi_articulo}", params={}, headers=headers_json, timeout=espera
+)
+print(articulo_http.url, "· HTTP", articulo_http.status_code)
+articulo_http.raise_for_status()
+obra = articulo_http.json()["message"]
+print("Título:", (obra.get("title") or [])[:1], "· tipo:", obra.get("type"))
+
+**4. Consulta un ROR.** Abre la [página del ROR](https://ror.org/03yrm5c26) y compara lo que ofrece con la API v2. En la lista `names` busca la etiqueta con el tipo `ror_display`. Las listas conservan variantes del nombre. La coincidencia entre nombres por sí sola no acredita una afiliación. Cualquier relación entre los recursos de este bloque requiere evidencia. [Esquema de ROR](https://ror.readme.io/docs/ror-data-structure)
+
+ror_http = requests.get(
+    "https://api.ror.org/v2/organizations/03yrm5c26",
+    params={}, headers=headers_json, timeout=espera
+)
+print(ror_http.url, "· HTTP", ror_http.status_code)
+ror_http.raise_for_status()
+organizacion = ror_http.json()
+print(organizacion.get("id"))
+for nombre in organizacion.get("names") or []:
+    if "ror_display" in (nombre.get("types") or []):
+        print(nombre.get("value"))

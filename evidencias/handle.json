@@ -1,0 +1,44 @@
+{
+  "ficha": {
+    "tipo_recurso": "Handle",
+    "identificador": "10261/452595",
+    "url_resolucion": "https://hdl.handle.net/10261/452595",
+    "cadena_http": [
+      {
+        "error": "HTTPSConnectionPool(host='digital.csic.es', port=443): Read timed out. (read timeout=30)"
+      }
+    ],
+    "destino_final": null,
+    "valores_resolucion_handle": {
+      "URL": "https://digital.csic.es/handle/10261/452595",
+      "tipos": [
+        "URL"
+      ]
+    },
+    "api": "Handle REST: https://hdl.handle.net/api/handles/10261/452595 + metadatos HTML del repositorio",
+    "tipo_comprobado": null,
+    "titulo": null,
+    "version": null
+  },
+  "respuesta_handle_api": {
+    "responseCode": 1,
+    "handle": "10261/452595",
+    "values": [
+      {
+        "index": 100,
+        "type": "URL",
+        "data": {
+          "format": "string",
+          "value": "https://digital.csic.es/handle/10261/452595"
+        },
+        "permissions": "1010",
+        "ttl": 100,
+        "timestamp": "1970-01-01T00:01:40Z"
+      }
+    ]
+  },
+  "meta_repositorio": {
+    "titulo": null,
+    "tipo": null
+  }
+}

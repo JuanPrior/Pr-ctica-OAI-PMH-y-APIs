@@ -1,0 +1,918 @@
+{
+  "ficha": {
+    "tipo_recurso": "DOI artículo",
+    "identificador": "10.1038/s41597-025-06128-9",
+    "url_resolucion": "https://doi.org/10.1038/s41597-025-06128-9",
+    "cadena_http": [
+      {
+        "status": 302,
+        "url": "https://doi.org/10.1038/s41597-025-06128-9",
+        "location": "https://www.nature.com/articles/s41597-025-06128-9"
+      },
+      {
+        "status": 303,
+        "url": "https://www.nature.com/articles/s41597-025-06128-9",
+        "location": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9"
+      },
+      {
+        "status": 302,
+        "url": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9",
+        "location": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9&code=8812e9f4-a629-4358-8a0a-edda0beef0d1"
+      },
+      {
+        "status": 302,
+        "url": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9&code=8812e9f4-a629-4358-8a0a-edda0beef0d1",
+        "location": "https://www.nature.com/articles/s41597-025-06128-9"
+      },
+      {
+        "status": 200,
+        "url": "https://www.nature.com/articles/s41597-025-06128-9",
+        "location": null
+      }
+    ],
+    "destino_final": "https://www.nature.com/articles/s41597-025-06128-9",
+    "agencia_registro": [
+      {
+        "DOI": "10.1038/s41597-025-06128-9",
+        "RA": "Crossref"
+      }
+    ],
+    "valores_handle_doi": {
+      "responseCode": 1,
+      "handle": "10.1038/s41597-025-06128-9",
+      "values": [
+        {
+          "index": 1,
+          "type": "URL",
+          "data": {
+            "format": "string",
+            "value": "https://www.nature.com/articles/s41597-025-06128-9"
+          },
+          "ttl": 86400,
+          "timestamp": "2025-11-19T12:57:10Z"
+        },
+        {
+          "index": 700050,
+          "type": "700050",
+          "data": {
+            "format": "string",
+            "value": "20251119125700966"
+          },
+          "ttl": 86400,
+          "timestamp": "2025-11-19T12:57:10Z"
+        },
+        {
+          "index": 100,
+          "type": "HS_ADMIN",
+          "data": {
+            "format": "admin",
+            "value": {
+              "handle": "0.na/10.1038",
+              "index": 200,
+              "permissions": "111111110010"
+            }
+          },
+          "ttl": 86400,
+          "timestamp": "2025-11-19T12:57:10Z"
+        }
+      ]
+    },
+    "api": "Crossref REST: https://api.crossref.org/works/10.1038/s41597-025-06128-9",
+    "tipo_comprobado": "journal-article",
+    "titulo": "Global health data precarity: Safeguarding the Demographic and Health Survey program as a global public good",
+    "version": null,
+    "revista": "Scientific Data"
+  },
+  "respuesta_crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ],
+        "date-time": "2026-12-03T22:40:20Z",
+        "timestamp": 1796337620228,
+        "version": "4.11.3"
+      },
+      "reference-count": 60,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                19
+              ]
+            ],
+            "date-time": "2025-11-19T00:00:00Z",
+            "timestamp": 1763510400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                19
+              ]
+            ],
+            "date-time": "2025-11-19T00:00:00Z",
+            "timestamp": 1763510400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Sci Data"
+      ],
+      "DOI": "10.1038/s41597-025-06128-9",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ],
+        "date-time": "2025-11-19T12:57:10Z",
+        "timestamp": 1763557030000
+      },
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 14,
+      "title": [
+        "Global health data precarity: Safeguarding the Demographic and Health Survey program as a global public good"
+      ],
+      "prefix": "10.1038",
+      "volume": "12",
+      "author": [
+        {
+          "given": "Brian",
+          "family": "Wahl",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gautam I.",
+          "family": "Menon",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kate",
+          "family": "Nyhan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yi",
+          "family": "Ren",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexandra L",
+          "family": "Coria",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bhramar",
+          "family": "Mukherjee",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "6128_CR1",
+          "doi-asserted-by": "publisher",
+          "first-page": "1602",
+          "DOI": "10.1093/ije/dys184",
+          "volume": "41",
+          "author": "DJ Corsi",
+          "year": "2012",
+          "unstructured": "Corsi, D. J., Neuman, M., Finlay, J. E. & Subramanian, S. Demographic and health surveys: a profile. International journal of epidemiology 41, 1602–1613, https://doi.org/10.1093/ije/dys184 (2012).",
+          "journal-title": "International journal of epidemiology"
+        },
+        {
+          "key": "6128_CR2",
+          "unstructured": "USASpending.gov. Agency Profile: Agency for International Development (USAID), https://www.usaspending.gov/agency/agency-for-international-development?fy=2025"
+        },
+        {
+          "key": "6128_CR3",
+          "unstructured": "ourworldindata.org. The Demographic and Health Surveys brought crucial data for more than 90 countries — without them, we risk darkness, https://ourworldindata.org/demographic-health-surveys-risk"
+        },
+        {
+          "key": "6128_CR4",
+          "doi-asserted-by": "publisher",
+          "first-page": "604",
+          "DOI": "10.2471/BLT.11.095513",
+          "volume": "90",
+          "author": "M Short Fabic",
+          "year": "2012",
+          "unstructured": "Short Fabic, M., Choi, Y. & Bird, S. A systematic review of Demographic and Health Surveys: data availability and utilization for research. Bulletin of the World Health Organization 90, 604–612, https://doi.org/10.2471/BLT.11.095513 (2012).",
+          "journal-title": "Bulletin of the World Health Organization"
+        },
+        {
+          "key": "6128_CR5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12913-020-05531-9",
+          "volume": "20",
+          "author": "KG Wairoto",
+          "year": "2020",
+          "unstructured": "Wairoto, K. G., Joseph, N. K., Macharia, P. M. & Okiro, E. A. Determinants of subnational disparities in antenatal care utilisation: a spatial analysis of demographic and health survey data in Kenya. BMC health services research 20, 665, https://doi.org/10.1186/s12913-020-05531-9 (2020).",
+          "journal-title": "BMC health services research"
+        },
+        {
+          "key": "6128_CR6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12884-022-04992-6",
+          "volume": "22",
+          "author": "BO Ahinkorah",
+          "year": "2022",
+          "unstructured": "Ahinkorah, B. O. et al. Rural–urban disparities in caesarean deliveries in sub-Saharan Africa: a multivariate non-linear decomposition modelling of Demographic and Health Survey data. BMC pregnancy and childbirth 22, 709, https://doi.org/10.1186/s12884-022-04992-6 (2022).",
+          "journal-title": "BMC pregnancy and childbirth"
+        },
+        {
+          "key": "6128_CR7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12889-021-10849-y",
+          "volume": "21",
+          "author": "B Wahl",
+          "year": "2021",
+          "unstructured": "Wahl, B. et al. Change in full immunization inequalities in Indian children 12–23 months: an analysis of household survey data. BMC public health 21, 841, https://doi.org/10.1186/s12889-021-10849-y (2021).",
+          "journal-title": "BMC public health"
+        },
+        {
+          "key": "6128_CR8",
+          "doi-asserted-by": "publisher",
+          "first-page": "e219",
+          "DOI": "10.1016/S2214-109X(13)70073-1",
+          "volume": "1",
+          "author": "U Ram",
+          "year": "2013",
+          "unstructured": "Ram, U. et al. Neonatal, 1–59 month, and under-5 mortality in 597 Indian districts, 2001 to 2012: estimates from national demographic and mortality surveys. The Lancet Global Health 1, e219–e226, https://doi.org/10.1016/S2214-109X(13)70073-1 (2013).",
+          "journal-title": "The Lancet Global Health"
+        },
+        {
+          "key": "6128_CR9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12887-024-05027-z",
+          "volume": "24",
+          "author": "B Tekeba",
+          "year": "2024",
+          "unstructured": "Tekeba, B. et al. Early neonatal mortality and determinants in Ethiopia: multilevel analysis of Ethiopian demographic and health survey, 2019. BMC pediatrics 24, 558, https://doi.org/10.1186/s12887-024-05027-z (2024).",
+          "journal-title": "BMC pediatrics"
+        },
+        {
+          "key": "6128_CR10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/1742-4755-11-87",
+          "volume": "11",
+          "author": "V Ndahindwa",
+          "year": "2014",
+          "unstructured": "Ndahindwa, V. et al. Determinants of fertility in Rwanda in the context of a fertility transition: a secondary analysis of the 2010 Demographic and Health Survey. Reproductive Health 11, 87, https://doi.org/10.1186/1742-4755-11-87 (2014).",
+          "journal-title": "Reproductive Health"
+        },
+        {
+          "key": "6128_CR11",
+          "doi-asserted-by": "publisher",
+          "first-page": "e039693",
+          "DOI": "10.1136/bmjopen-2020-039693",
+          "volume": "10",
+          "author": "LM Shenton",
+          "year": "2020",
+          "unstructured": "Shenton, L. M., Wagner, A. L., Ji, M., Carlson, B. F. & Boulton, M. L. Vaccination assessments using the Demographic and Health Survey, 2005–2018: a scoping review. BMJ Open 10, e039693, https://doi.org/10.1136/bmjopen-2020-039693 (2020).",
+          "journal-title": "BMJ Open"
+        },
+        {
+          "key": "6128_CR12",
+          "doi-asserted-by": "publisher",
+          "first-page": "94",
+          "DOI": "10.1038/s41586-020-2238-4",
+          "volume": "581",
+          "author": "JA Lewnard",
+          "year": "2020",
+          "unstructured": "Lewnard, J. A., Lo, N. C., Arinaminpathy, N., Frost, I. & Laxminarayan, R. Childhood vaccines and antibiotic use in low- and middle-income countries. Nature 581, 94–99, https://doi.org/10.1038/s41586-020-2238-4 (2020).",
+          "journal-title": "Nature"
+        },
+        {
+          "key": "6128_CR13",
+          "doi-asserted-by": "publisher",
+          "first-page": "791",
+          "DOI": "10.1093/aje/kwv125",
+          "volume": "182",
+          "author": "ME McGovern",
+          "year": "2015",
+          "unstructured": "McGovern, M. E. & Canning, D. Vaccination and All-Cause Child Mortality From 1985 to 2011: Global Evidence From the Demographic and Health Surveys. American Journal of Epidemiology 182, 791–798, https://doi.org/10.1093/aje/kwv125 (2015).",
+          "journal-title": "American Journal of Epidemiology"
+        },
+        {
+          "key": "6128_CR14",
+          "doi-asserted-by": "publisher",
+          "first-page": "e1004421",
+          "DOI": "10.1371/journal.pmed.1004421",
+          "volume": "21",
+          "author": "B Jiao",
+          "year": "2024",
+          "unstructured": "Jiao, B. et al. Association between achieving adequate antenatal care and health-seeking behaviors: A study of Demographic and Health Surveys in 47 low- and middle-income countries. PLoS medicine 21, e1004421, https://doi.org/10.1371/journal.pmed.1004421 (2024).",
+          "journal-title": "PLoS medicine"
+        },
+        {
+          "key": "6128_CR15",
+          "doi-asserted-by": "publisher",
+          "first-page": "e1005697",
+          "DOI": "10.1371/journal.pcbi.1005697",
+          "volume": "13",
+          "author": "K Prem",
+          "year": "2017",
+          "unstructured": "Prem, K., Cook, A. R. & Jit, M. Projecting social contact matrices in 152 countries using contact surveys and demographic data. PLOS Computational Biology 13, e1005697, https://doi.org/10.1371/journal.pcbi.1005697 (2017).",
+          "journal-title": "PLOS Computational Biology"
+        },
+        {
+          "key": "6128_CR16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.apgeog.2022.102844",
+          "volume": "151",
+          "author": "J Tuccillo",
+          "year": "2023",
+          "unstructured": "Tuccillo, J. et al. UrbanPop: A spatial microsimulation framework for exploring demographic influences on human dynamics. Applied Geography 151, 102844, https://doi.org/10.1016/j.apgeog.2022.102844 (2023).",
+          "journal-title": "Applied Geography"
+        },
+        {
+          "key": "6128_CR17",
+          "doi-asserted-by": "publisher",
+          "first-page": "e195",
+          "DOI": "10.1016/S2214-109X(21)00515-5",
+          "volume": "10",
+          "author": "D Sharrow",
+          "year": "2022",
+          "unstructured": "Sharrow, D. et al. Global, regional, and national trends in under-5 mortality between 1990 and 2019 with scenario-based projections until 2030: a systematic analysis by the UN Inter-agency Group for Child Mortality Estimation. The Lancet Global Health 10, e195–e206, https://doi.org/10.1016/S2214-109X(21)00515-5 (2022).",
+          "journal-title": "The Lancet Global Health"
+        },
+        {
+          "key": "6128_CR18",
+          "doi-asserted-by": "publisher",
+          "first-page": "e1001391",
+          "DOI": "10.1371/journal.pmed.1001391",
+          "volume": "10",
+          "author": "A Hancioglu",
+          "year": "2013",
+          "unstructured": "Hancioglu, A. & Arnold, F. Measuring Coverage in MNCH: Tracking Progress in Health for Women and Children Using DHS and MICS Household Surveys. PLoS medicine 10, e1001391, https://doi.org/10.1371/journal.pmed.1001391 (2013).",
+          "journal-title": "PLoS medicine"
+        },
+        {
+          "key": "6128_CR19",
+          "unstructured": "The DHS Program. The DHS Program User Forum, https://userforum.dhsprogram.com"
+        },
+        {
+          "key": "6128_CR20",
+          "unstructured": "The DHS Program. Training Field Staff for DHS Surveys. (2009)."
+        },
+        {
+          "key": "6128_CR21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s13104-017-3091-x",
+          "volume": "10",
+          "author": "M Lyons-Amos",
+          "year": "2017",
+          "unstructured": "Lyons-Amos, M. & Stones, T. Trends in Demographic and Health Survey data quality: an analysis of age heaping over time in 34 countries in Sub Saharan Africa between 1987 and 2015. BMC Research Notes 10, 760, https://doi.org/10.1186/s13104-017-3091-x (2017).",
+          "journal-title": "BMC Research Notes"
+        },
+        {
+          "key": "6128_CR22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-021-89319-9",
+          "volume": "11",
+          "author": "HV Harkare",
+          "year": "2021",
+          "unstructured": "Harkare, H. V., Corsi, D. J., Kim, R., Vollmer, S. & Subramanian, S. V. The impact of improved data quality on the prevalence estimates of anthropometric measures using DHS datasets in India. Scientific Reports 11, 10671, https://doi.org/10.1038/s41598-021-89319-9 (2021).",
+          "journal-title": "Scientific Reports"
+        },
+        {
+          "key": "6128_CR23",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Seidler, V. et al. Subnational variations in the quality of population health data: a geospatial analysis of household surveys in Africa. Available at SSRN 5132751 (2023).",
+          "DOI": "10.2139/ssrn.4508419"
+        },
+        {
+          "key": "6128_CR24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12913-021-07364-6",
+          "volume": "22",
+          "author": "P Muhoza",
+          "year": "2022",
+          "unstructured": "Muhoza, P. et al. A data quality assessment of the first four years of malaria reporting in the Senegal DHIS2, 2014–2017. BMC health services research 22, 18, https://doi.org/10.1186/s12913-021-07364-6 (2022).",
+          "journal-title": "BMC health services research"
+        },
+        {
+          "key": "6128_CR25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/16549716.2017.1328185",
+          "volume": "10",
+          "author": "DJ Corsi",
+          "year": "2017",
+          "unstructured": "Corsi, D. J., Perkins, M. J. & Subramanian, S. V. Child anthropometry data quality from Demographic and Health Surveys, Multiple Indicator Cluster Surveys, and National Nutrition Surveys in the West Central Africa region: are we comparing apples and oranges? Global Health Action 10, 1328185, https://doi.org/10.1080/16549716.2017.1328185 (2017).",
+          "journal-title": "Global Health Action"
+        },
+        {
+          "key": "6128_CR26",
+          "doi-asserted-by": "publisher",
+          "unstructured": "McAllister, D. A. et al. Global, regional, and national estimates of pneumonia morbidity and mortality in children younger than 5 years between 2000 and 2015: a systematic analysis. The Lancet Global Health. https://doi.org/10.1016/S2214-109X(18)30408-X (2018).",
+          "DOI": "10.1016/S2214-109X(18)30408-X"
+        },
+        {
+          "key": "6128_CR27",
+          "doi-asserted-by": "publisher",
+          "first-page": "h4773",
+          "DOI": "10.1136/bmj.h4773",
+          "volume": "351",
+          "author": "P Sedgwick",
+          "year": "2015",
+          "unstructured": "Sedgwick, P. Understanding the ecological fallacy. BMJ: British Medical Journal 351, h4773, https://doi.org/10.1136/bmj.h4773 (2015).",
+          "journal-title": "BMJ: British Medical Journal"
+        },
+        {
+          "key": "6128_CR28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41597-024-03864-2",
+          "volume": "11",
+          "author": "MJ Ton",
+          "year": "2024",
+          "unstructured": "Ton, M. J. et al. A global dataset of 7 billion individuals with socio-economic characteristics. Scientific Data 11, 1096, https://doi.org/10.1038/s41597-024-03864-2 (2024).",
+          "journal-title": "Scientific Data"
+        },
+        {
+          "key": "6128_CR29",
+          "doi-asserted-by": "publisher",
+          "first-page": "e1002757",
+          "DOI": "10.1371/journal.pmed.1002757",
+          "volume": "16",
+          "author": "I Mejía-Guevara",
+          "year": "2019",
+          "unstructured": "Mejía-Guevara, I., Zuo, W., Bendavid, E., Li, N. & Tuljapurkar, S. Age distribution, trends, and forecasts of under-5 mortality in 31 sub-Saharan African countries: A modeling study. PLoS medicine 16, e1002757, https://doi.org/10.1371/journal.pmed.1002757 (2019).",
+          "journal-title": "PLoS medicine"
+        },
+        {
+          "key": "6128_CR30",
+          "doi-asserted-by": "publisher",
+          "first-page": "65",
+          "DOI": "10.1007/s40258-018-0430-6",
+          "volume": "17",
+          "author": "N Zakiyah",
+          "year": "2019",
+          "unstructured": "Zakiyah, N. et al. Cost-Effectiveness of Scaling Up Modern Family Planning Interventions in Low- and Middle-Income Countries: An Economic Modeling Analysis in Indonesia and Uganda. Applied Health Economics and Health Policy 17, 65–76, https://doi.org/10.1007/s40258-018-0430-6 (2019).",
+          "journal-title": "Applied Health Economics and Health Policy"
+        },
+        {
+          "key": "6128_CR31",
+          "doi-asserted-by": "publisher",
+          "first-page": "66",
+          "DOI": "10.1515/pophzn-2018-0003",
+          "volume": "15",
+          "author": "J Fledderjohann",
+          "year": "2018",
+          "unstructured": "Fledderjohann, J. & Roberts, C. Missing men, missing infertility: The enactment of sex/gender in surveys in low-and middle-income countries. Population horizons 15, 66–87 (2018).",
+          "journal-title": "Population horizons"
+        },
+        {
+          "key": "6128_CR32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12889-024-19529-z",
+          "volume": "24",
+          "author": "B Terefe",
+          "year": "2024",
+          "unstructured": "Terefe, B. et al. Knowledge, and utilization of HIV self-testing, and its associated factors among women in sub–Saharan Africa: evidence from 21 countries demographic and health survey. BMC public health 24, 1960, https://doi.org/10.1186/s12889-024-19529-z (2024).",
+          "journal-title": "BMC public health"
+        },
+        {
+          "key": "6128_CR33",
+          "doi-asserted-by": "publisher",
+          "first-page": "e046069",
+          "DOI": "10.1136/bmjopen-2020-046069",
+          "volume": "11",
+          "author": "CL Ward",
+          "year": "2021",
+          "unstructured": "Ward, C. L. & Harlow, S. R.E.S.P.e.c.T and intimate partner violence: a cross-sectional study using DHS data in Kenya. BMJ Open 11, e046069, https://doi.org/10.1136/bmjopen-2020-046069 (2021).",
+          "journal-title": "BMJ Open"
+        },
+        {
+          "key": "6128_CR34",
+          "doi-asserted-by": "publisher",
+          "first-page": "303",
+          "DOI": "10.1111/j.1728-4457.2001.00303.x",
+          "volume": "27",
+          "author": "JT Boerma",
+          "year": "2001",
+          "unstructured": "Boerma, J. T., Holt, E. & Black, R. Measurement of biomarkers in surveys in developing countries: opportunities and problems. Population and Development Review 27, 303–314 (2001).",
+          "journal-title": "Population and Development Review"
+        },
+        {
+          "key": "6128_CR35",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Elkasabi, M. & Khan, A. The Evolution of Mobile Phone Surveys in Low- and Middle-Income Countries: A Study of Coverage Structure. International Journal of Public Opinion Research 35. https://doi.org/10.1093/ijpor/edad031 (2023).",
+          "DOI": "10.1093/ijpor/edad031"
+        },
+        {
+          "key": "6128_CR36",
+          "unstructured": "The DHS Program. The DHS Program Methodology, https://dhsprogram.com/Methodology/index.cfm"
+        },
+        {
+          "key": "6128_CR37",
+          "doi-asserted-by": "publisher",
+          "first-page": "406",
+          "DOI": "10.1177/0379572118783181",
+          "volume": "39",
+          "author": "E Leidman",
+          "year": "2018",
+          "unstructured": "Leidman, E. et al. Assessment of Anthropometric Data Following Investments to Ensure Quality: Kenya Demographic Health Surveys Case Study, 2008 to 2009 and 2014. Food Nutr Bull 39, 406–419, https://doi.org/10.1177/0379572118783181 (2018).",
+          "journal-title": "Food Nutr Bull"
+        },
+        {
+          "key": "6128_CR38",
+          "doi-asserted-by": "publisher",
+          "first-page": "781",
+          "DOI": "10.1093/jn/nxy037",
+          "volume": "148",
+          "author": "AB Finaret",
+          "year": "2018",
+          "unstructured": "Finaret, A. B. & Hutchinson, M. Missingness of Height Data from the Demographic and Health Surveys in Africa between 1991 and 2016 Was Not Random but Is Unlikely to Have Major Implications for Biases in Estimating Stunting Prevalence or the Determinants of Child Height. The Journal of nutrition 148, 781–789, https://doi.org/10.1093/jn/nxy037 (2018).",
+          "journal-title": "The Journal of nutrition"
+        },
+        {
+          "key": "6128_CR39",
+          "doi-asserted-by": "publisher",
+          "first-page": "776",
+          "DOI": "10.1017/S1368980019003100",
+          "volume": "23",
+          "author": "JL Figueroa",
+          "year": "2020",
+          "unstructured": "Figueroa, J. L. & Kurdi, S. Ex post adjustment for measurement error in stunting calculations: an illustration from Egypt. Public Health Nutrition 23, 776–781, https://doi.org/10.1017/S1368980019003100 (2020).",
+          "journal-title": "Public Health Nutrition"
+        },
+        {
+          "key": "6128_CR40",
+          "doi-asserted-by": "publisher",
+          "first-page": "i71",
+          "DOI": "10.1136/sti.2008.030353",
+          "volume": "84",
+          "author": "M Marston",
+          "year": "2008",
+          "unstructured": "Marston, M., Harriss, K. & Slaymaker, E. Non-response bias in estimates of HIV prevalence due to the mobility of absentees in national population-based surveys: a study of nine national surveys. Sexually transmitted infections 84, i71–i77, https://doi.org/10.1136/sti.2008.030353 (2008).",
+          "journal-title": "Sexually transmitted infections"
+        },
+        {
+          "key": "6128_CR41",
+          "doi-asserted-by": "publisher",
+          "first-page": "e1001386",
+          "DOI": "10.1371/journal.pmed.1001386",
+          "volume": "10",
+          "author": "TP Eisele",
+          "year": "2013",
+          "unstructured": "Eisele, T. P. et al. Measuring Coverage in MNCH: Total Survey Error and the Interpretation of Intervention Coverage Estimates from Household Surveys. PLoS medicine 10, e1001386, https://doi.org/10.1371/journal.pmed.1001386 (2013).",
+          "journal-title": "PLoS medicine"
+        },
+        {
+          "key": "6128_CR42",
+          "doi-asserted-by": "publisher",
+          "first-page": "373",
+          "DOI": "10.9745/ghsp-d-16-00062",
+          "volume": "4",
+          "author": "A Ruark",
+          "year": "2016",
+          "unstructured": "Ruark, A. & Fielding-Miller, R. Using Qualitative Methods to Validate and Contextualize Quantitative Findings: A Case Study of Research on Sexual Behavior and Gender-Based Violence Among Young Swazi Women. Global health, science and practice 4, 373–383, https://doi.org/10.9745/ghsp-d-16-00062 (2016).",
+          "journal-title": "Global health, science and practice"
+        },
+        {
+          "key": "6128_CR43",
+          "doi-asserted-by": "publisher",
+          "first-page": "e0220313",
+          "DOI": "10.1371/journal.pone.0220313",
+          "volume": "14",
+          "author": "LB Tlale",
+          "year": "2019",
+          "unstructured": "Tlale, L. B. et al. Data quality self-assessment of child health and sexual reproductive health indicators in Botswana, 2016-2017. PloS one 14, e0220313, https://doi.org/10.1371/journal.pone.0220313 (2019).",
+          "journal-title": "PloS one"
+        },
+        {
+          "key": "6128_CR44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12978-021-01111-0",
+          "volume": "18",
+          "author": "RM Kananura",
+          "year": "2021",
+          "unstructured": "Kananura, R. M., Waiswa, P., Melesse, D. Y., Faye, C. & Boerma, T. Examining the recent trends in adolescent sexual and reproductive health in five countries of sub-Saharan Africa based on PMA and DHS household surveys. Reprod Health 18, 121, https://doi.org/10.1186/s12978-021-01111-0 (2021).",
+          "journal-title": "Reprod Health"
+        },
+        {
+          "key": "6128_CR45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7189/jogh.06.010506",
+          "volume": "6",
+          "author": "T Marchant",
+          "year": "2016",
+          "unstructured": "Marchant, T. et al. Improved measurement for mothers, newborns and children in the era of the Sustainable Development Goals. Journal of global health 6, 010506 (2016).",
+          "journal-title": "Journal of global health"
+        },
+        {
+          "key": "6128_CR46",
+          "doi-asserted-by": "publisher",
+          "first-page": "279",
+          "DOI": "10.1111/sifp.12103",
+          "volume": "50",
+          "author": "S Khan",
+          "year": "2019",
+          "unstructured": "Khan, S. & Hancioglu, A. Multiple Indicator Cluster Surveys: Delivering Robust Data on Children and Women across the Globe. Studies in Family Planning 50, 279–286, https://doi.org/10.1111/sifp.12103 (2019).",
+          "journal-title": "Studies in Family Planning"
+        },
+        {
+          "key": "6128_CR47",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Siewe, A. et al. Cohort Profile: The Performance Monitoring for Action (PMA) panel surveys. International journal of epidemiology 54. https://doi.org/10.1093/ije/dyae180 (2025).",
+          "DOI": "10.1093/ije/dyae180"
+        },
+        {
+          "key": "6128_CR48",
+          "unstructured": "World Health Organization. in Global Nutrition Monitoring Framework: operational guidance for tracking progress in meeting targets for 2025."
+        },
+        {
+          "key": "6128_CR49",
+          "unstructured": "Global Financing Facility. Resource Library, https://www.globalfinancingfacility.org/resources"
+        },
+        {
+          "key": "6128_CR50",
+          "unstructured": "International Institute for Population Sciences. India National Family Health Survey (NFHS-5), 2019–21. (Mumbai, India, 2021)."
+        },
+        {
+          "key": "6128_CR51",
+          "doi-asserted-by": "publisher",
+          "first-page": "849",
+          "DOI": "10.1080/13645579.2021.1957310",
+          "volume": "25",
+          "author": "H Suich",
+          "year": "2022",
+          "unstructured": "Suich, H., Mandy, Y. & Pham, T. Coverage bias: the impact of eligibility constraints on mobile phone-based sampling and data collection. International Journal of Social Research Methodology 25, 849–860, https://doi.org/10.1080/13645579.2021.1957310 (2022).",
+          "journal-title": "International Journal of Social Research Methodology"
+        },
+        {
+          "key": "6128_CR52",
+          "unstructured": "Lenharo, M. Will Gates and other funders save massive public health database at risk from Trump cuts? Nature"
+        },
+        {
+          "key": "6128_CR53",
+          "unstructured": "Project, H. P. Impact Now Model: Estimating the Health and Economic Impacts of Family Planning Use. (2014)."
+        },
+        {
+          "key": "6128_CR54",
+          "unstructured": "The World Bank. World Development Indicators, https://datacatalog.worldbank.org/dataset/world-development-indicators (2024)."
+        },
+        {
+          "key": "6128_CR55",
+          "doi-asserted-by": "publisher",
+          "first-page": "76",
+          "DOI": "10.4269/ajtmh.17-0203",
+          "volume": "97",
+          "author": "CL Hershey",
+          "year": "2017",
+          "unstructured": "Hershey, C. L. et al. Malaria Control Interventions Contributed to Declines in Malaria Parasitemia, Severe Anemia, and All-Cause Mortality in Children Less Than 5 Years of Age in Malawi, 2000-2010. Am J Trop Med Hyg 97, 76–88, https://doi.org/10.4269/ajtmh.17-0203 (2017).",
+          "journal-title": "Am J Trop Med Hyg"
+        },
+        {
+          "key": "6128_CR56",
+          "doi-asserted-by": "publisher",
+          "first-page": "366",
+          "DOI": "10.1093/heapol/czw135",
+          "volume": "32",
+          "author": "W Wang",
+          "year": "2016",
+          "unstructured": "Wang, W., Temsah, G. & Mallick, L. The impact of health insurance on maternal health care utilization: evidence from Ghana, Indonesia and Rwanda. Health Policy and Planning 32, 366–375, https://doi.org/10.1093/heapol/czw135 (2016).",
+          "journal-title": "Health Policy and Planning"
+        },
+        {
+          "key": "6128_CR57",
+          "unstructured": "Sharpened One Plan. (2014)."
+        },
+        {
+          "key": "6128_CR58",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12913-022-08630-x",
+          "volume": "22",
+          "author": "AA Kakama",
+          "year": "2022",
+          "unstructured": "Kakama, A. A. & Basaza, R. Trends in inequality in maternal and child health and health care in Uganda: Analysis of the Uganda demographic and health surveys. BMC health services research 22, 1269, https://doi.org/10.1186/s12913-022-08630-x (2022).",
+          "journal-title": "BMC health services research"
+        },
+        {
+          "key": "6128_CR59",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Bohren, M. A. et al. Towards a better tomorrow: addressing intersectional gender power relations to eradicate inequities in maternal health. eClinicalMedicine 67 https://doi.org/10.1016/j.eclinm.2023.102180 (2024).",
+          "DOI": "10.1016/j.eclinm.2023.102180"
+        },
+        {
+          "key": "6128_CR60",
+          "unstructured": "USAID MCSP. Maternal and Child Survival Program, https://mcsprogram.org/"
+        }
+      ],
+      "container-title": [
+        "Scientific Data"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/s41597-025-06128-9.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41597-025-06128-9",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41597-025-06128-9.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ],
+        "date-time": "2025-11-19T12:57:17Z",
+        "timestamp": 1763557037000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.nature.com/articles/s41597-025-06128-9"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "references-count": 60,
+      "journal-issue": {
+        "issue": "1",
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              12
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "6128"
+      ],
+      "URL": "https://doi.org/10.1038/s41597-025-06128-9",
+      "relation": {},
+      "ISSN": [
+        "2052-4463"
+      ],
+      "issn-type": [
+        {
+          "value": "2052-4463",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "9 April 2025",
+          "order": 1,
+          "name": "received",
+          "label": "Received",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "8 October 2025",
+          "order": 2,
+          "name": "accepted",
+          "label": "Accepted",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "19 November 2025",
+          "order": 3,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "The authors have all used DHS data for research, educational, and policy-related activities. These experiences may lead the authors to particularly value the availability and continuity of DHS data, potentially influencing their critical appraisal of alternative data sources and data collection models. Without DHS data, the authors acknowledge that their research and teaching efforts could face significant disruption, requiring substantial adaptation or reliance on other data sources. Nevertheless, the authors declare no conflicts of interest.",
+          "order": 1,
+          "name": "Ethics",
+          "group": {
+            "name": "EthicsHeading",
+            "label": "Competing interests"
+          }
+        }
+      ],
+      "article-number": "1827"
+    }
+  }
+}

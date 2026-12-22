@@ -1,0 +1,9 @@
+{
+  "url_solicitada": "https://zenodo.org/oai2d?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai%3Azenodo.org%3A10396807",
+  "url_final": "https://zenodo.org/oai2d?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai%3Azenodo.org%3A10396807",
+  "estado_http": 200,
+  "content_type": "text/xml; charset=utf-8",
+  "fecha_http": "Thu, 10 Dec 2026 17:19:43 GMT",
+  "guardada_utc": "2026-12-10T17:21:32.429563+00:00",
+  "origen": "petición en vivo"
+}

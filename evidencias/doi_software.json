@@ -1,0 +1,232 @@
+{
+  "ficha": {
+    "tipo_recurso": "DOI software",
+    "identificador": "10.5281/zenodo.8092754",
+    "url_resolucion": "https://doi.org/10.5281/zenodo.8092754",
+    "cadena_http": [
+      {
+        "status": 302,
+        "url": "https://doi.org/10.5281/zenodo.8092754",
+        "location": "https://zenodo.org/record/8092754"
+      },
+      {
+        "status": 301,
+        "url": "https://zenodo.org/record/8092754",
+        "location": "/records/8092754"
+      },
+      {
+        "status": 200,
+        "url": "https://zenodo.org/records/8092754",
+        "location": null
+      }
+    ],
+    "destino_final": "https://zenodo.org/records/8092754",
+    "agencia_registro": [
+      {
+        "DOI": "10.5281/zenodo.8092754",
+        "RA": "DataCite"
+      }
+    ],
+    "valores_handle_doi": {
+      "responseCode": 1,
+      "handle": "10.5281/zenodo.8092754",
+      "values": [
+        {
+          "index": 100,
+          "type": "HS_ADMIN",
+          "data": {
+            "format": "admin",
+            "value": {
+              "handle": "10.admin/codata",
+              "index": 300,
+              "permissions": "111111111111"
+            }
+          },
+          "ttl": 86400,
+          "timestamp": "2023-06-28T23:24:15Z"
+        },
+        {
+          "index": 1,
+          "type": "URL",
+          "data": {
+            "format": "string",
+            "value": "https://zenodo.org/record/8092754"
+          },
+          "ttl": 86400,
+          "timestamp": "2023-06-28T23:24:15Z"
+        }
+      ]
+    },
+    "api": "DataCite REST: https://api.datacite.org/dois/10.5281/zenodo.8092754",
+    "tipo_comprobado": "Software",
+    "titulo": "pandas-dev/pandas: Pandas",
+    "version": "v2.0.3",
+    "relaciones": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "https://github.com/pandas-dev/pandas/tree/v2.0.3",
+        "relatedIdentifierType": "URL"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.3509134",
+        "relatedIdentifierType": "DOI"
+      }
+    ]
+  },
+  "respuesta_datacite": {
+    "data": {
+      "id": "10.5281/zenodo.8092754",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.8092754",
+        "prefix": "10.5281",
+        "suffix": "zenodo.8092754",
+        "identifiers": [],
+        "alternateIdentifiers": [],
+        "creators": [
+          {
+            "name": "Team, The Pandas Development",
+            "nameType": "Personal",
+            "givenName": "The Pandas Development",
+            "familyName": "Team",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "pandas-dev/pandas: Pandas"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2023,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2023-06-28",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "ris": "COMP",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "SoftwareSourceCode",
+          "resourceTypeGeneral": "Software"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "https://github.com/pandas-dev/pandas/tree/v2.0.3",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.3509134",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "v2.0.3",
+        "rightsList": [
+          {
+            "rights": "BSD 3-Clause \"New\" or \"Revised\" License",
+            "rightsUri": "https://opensource.org/licenses/BSD-3-Clause",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "bsd-3-clause",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "descriptions": [
+          {
+            "description": "This is a patch release in the 2.0.x series and includes some regression and bug fixes. We recommend that all users upgrade to this version. See the full whatsnew for a list of all the changes. The release will be available on the defaults and conda-forge channels: conda install pandas Or via PyPI: python3 -m pip install --upgrade pandas Please report any issues with the release on the pandas issue tracker. Thanks to all the contributors who made this release possible.",
+            "descriptionType": "Abstract"
+          },
+          {
+            "description": "If you use this software, please cite it as below.",
+            "descriptionType": "Other"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjEvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC41MjgxL1pFTk9ETy44MDkyNzU0PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+VGhlIHBhbmRhcyBkZXZlbG9wbWVudCB0ZWFtPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+cGFuZGFzLWRldi9wYW5kYXM6IFBhbmRhczwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5aZW5vZG88L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjM8L3B1YmxpY2F0aW9uWWVhcj4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDIzLTA2LTI4PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJTb2Z0d2FyZSIvPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJ1cmwiPmh0dHBzOi8vemVub2RvLm9yZy9yZWNvcmQvODA5Mjc1NDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJVUkwiIHJlbGF0aW9uVHlwZT0iSXNTdXBwbGVtZW50VG8iPmh0dHBzOi8vZ2l0aHViLmNvbS9wYW5kYXMtZGV2L3BhbmRhcy90cmVlL3YyLjAuMzwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjUyODEvemVub2RvLjM1MDkxMzQ8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPnYyLjAuMzwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL3d3dy5lY2xpcHNlLm9yZy9vcmcvZG9jdW1lbnRzL2VkbC12MTAucGhwIj5CU0QgMy1DbGF1c2UgIk5ldyIgb3IgIlJldmlzZWQiIExpY2Vuc2U8L3JpZ2h0cz4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJpbmZvOmV1LXJlcG8vc2VtYW50aWNzL29wZW5BY2Nlc3MiPk9wZW4gQWNjZXNzPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+Jmx0O3AmZ3Q7VGhpcyBpcyBhIHBhdGNoIHJlbGVhc2UgaW4gdGhlIDIuMC54IHNlcmllcyBhbmQgaW5jbHVkZXMgc29tZSByZWdyZXNzaW9uIGFuZCBidWcgZml4ZXMuIFdlIHJlY29tbWVuZCB0aGF0IGFsbCB1c2VycyB1cGdyYWRlIHRvIHRoaXMgdmVyc2lvbi4mbHQ7L3AmZ3Q7CiZsdDtwJmd0O1NlZSB0aGUgJmx0O2EgaHJlZj0iaHR0cHM6Ly9wYW5kYXMucHlkYXRhLm9yZy9wYW5kYXMtZG9jcy92ZXJzaW9uLzIuMC4zL3doYXRzbmV3L3YyLjAuMy5odG1sIiZndDtmdWxsIHdoYXRzbmV3Jmx0Oy9hJmd0OyBmb3IgYSBsaXN0IG9mIGFsbCB0aGUgY2hhbmdlcy4mbHQ7L3AmZ3Q7CiZsdDtwJmd0O1RoZSByZWxlYXNlIHdpbGwgYmUgYXZhaWxhYmxlIG9uIHRoZSBkZWZhdWx0cyBhbmQgY29uZGEtZm9yZ2UgY2hhbm5lbHM6Jmx0Oy9wJmd0OwombHQ7cCZndDtjb25kYSBpbnN0YWxsIHBhbmRhcwpPciB2aWEgUHlQSTombHQ7L3AmZ3Q7CiZsdDtwJmd0O3B5dGhvbjMgLW0gcGlwIGluc3RhbGwgLS11cGdyYWRlIHBhbmRhcwpQbGVhc2UgcmVwb3J0IGFueSBpc3N1ZXMgd2l0aCB0aGUgcmVsZWFzZSBvbiB0aGUgJmx0O2EgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL3BhbmRhcy1kZXYvcGFuZGFzL2lzc3VlcyImZ3Q7cGFuZGFzIGlzc3VlIHRyYWNrZXImbHQ7L2EmZ3Q7LiZsdDsvcCZndDsKJmx0O3AmZ3Q7VGhhbmtzIHRvIGFsbCB0aGUgY29udHJpYnV0b3JzIHdobyBtYWRlIHRoaXMgcmVsZWFzZSBwb3NzaWJsZS4mbHQ7L3AmZ3Q7PC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj5JZiB5b3UgdXNlIHRoaXMgc29mdHdhcmUsIHBsZWFzZSBjaXRlIGl0IGFzIGJlbG93LjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+        "url": "https://zenodo.org/record/8092754",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "viewsOverTime": [],
+        "downloadCount": 0,
+        "downloadsOverTime": [],
+        "referenceCount": 0,
+        "citationCount": 0,
+        "citationsOverTime": [],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2023-06-28T23:24:15.000Z",
+        "registered": "2023-06-28T23:24:15.000Z",
+        "published": "2023",
+        "updated": "2025-06-05T03:17:46.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "cern",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.5281/zenodo.8092754",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": []
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": [
+            {
+              "id": "10.5281/zenodo.3509134",
+              "type": "dois"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

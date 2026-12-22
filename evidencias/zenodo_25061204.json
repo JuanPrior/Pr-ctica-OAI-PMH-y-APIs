@@ -1,0 +1,211 @@
+{
+  "created": "2026-12-10T17:08:11.519288+00:00",
+  "modified": "2026-12-10T17:08:11.974955+00:00",
+  "id": 25061204,
+  "conceptrecid": "24854955",
+  "doi": "10.5281/zenodo.25061204",
+  "conceptdoi": "10.5281/zenodo.24854955",
+  "doi_url": "https://doi.org/10.5281/zenodo.25061204",
+  "metadata": {
+    "title": "Data for \"Similarity-informed recurrent neural surrogates for solar process-heat plants with stratified thermal storage\"",
+    "doi": "10.5281/zenodo.25061204",
+    "publication_date": "2026-12-10",
+    "description": "<p><strong>V1.1:</strong></p>\n<p>Version 1.1 adds the GPU inference timing reported in the article (timing_gpu) and the redrawn figures and updated tables of the revised manuscript. All other files are unchanged.</p>\n<p><strong>V1.0:</strong></p>\n<p>Training and test databases (16,384 development plant-years and five packed test sets) of a stratified-storage solar process-heat plant model over 267 PVGIS sites, the trained recurrent networks (N-D, N-D+aug, N-Pi, N-S, N-S+phys and ablations), native TRNSYS 16 decks and results for 128 plant-years, and the source data of every figure and table of the article. Unzip all files into a clone of https://github.com/musiddiqui85/simnn. See README.md.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Siddiqui, Muhammad Usama",
+        "affiliation": "DHA Suffa University",
+        "orcid": "0000-0003-0079-2995"
+      },
+      {
+        "name": "Zubair, Syed",
+        "affiliation": "King Fahd University of Petroleum and Minerals",
+        "orcid": "0000-0001-6994-0242"
+      }
+    ],
+    "keywords": [
+      "solar process heat",
+      "stratified thermal storage",
+      "similarity analysis",
+      "dimensionless groups",
+      "recurrent neural networks"
+    ],
+    "version": "1.1",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "24854955"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Data for \"Similarity-informed recurrent neural surrogates for solar process-heat plants with stratified thermal storage\"",
+  "links": {
+    "self": "https://zenodo.org/api/records/25061204",
+    "self_html": "https://zenodo.org/records/25061204",
+    "preview_html": "https://zenodo.org/records/25061204?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.25061204",
+    "self_doi": "https://doi.org/10.5281/zenodo.25061204",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25061204",
+    "reserve_doi": "https://zenodo.org/api/records/25061204/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/24854955",
+    "parent_html": "https://zenodo.org/records/24854955",
+    "parent_doi": "https://doi.org/10.5281/zenodo.24854955",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24854955",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:25061204/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:25061204/sequence/default",
+    "files": "https://zenodo.org/api/records/25061204/files",
+    "media_files": "https://zenodo.org/api/records/25061204/media-files",
+    "latest": "https://zenodo.org/api/records/25061204/versions/latest",
+    "latest_html": "https://zenodo.org/records/25061204/latest",
+    "versions": "https://zenodo.org/api/records/25061204/versions",
+    "draft": "https://zenodo.org/api/records/25061204/draft",
+    "access_links": "https://zenodo.org/api/records/25061204/access/links",
+    "access_grants": "https://zenodo.org/api/records/25061204/access/grants",
+    "access_users": "https://zenodo.org/api/records/25061204/access/users",
+    "access_request": "https://zenodo.org/api/records/25061204/access/request",
+    "access": "https://zenodo.org/api/records/25061204/access",
+    "communities": "https://zenodo.org/api/records/25061204/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/25061204/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/25061204/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/25061204/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/25061204/quota-increase",
+    "requests": "https://zenodo.org/api/records/25061204/requests"
+  },
+  "updated": "2026-12-10T17:08:11.974955+00:00",
+  "recid": "25061204",
+  "revision": 4,
+  "files": [
+    {
+      "id": "edcd29e6-4026-453f-aadf-f2c83783c988",
+      "key": "results_and_figure_data.zip",
+      "size": 150706994,
+      "checksum": "md5:b378e1d24b91623becb4800063ef73ff",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/results_and_figure_data.zip/content"
+      }
+    },
+    {
+      "id": "a776cf69-c96c-4516-9b84-511adcb84b7e",
+      "key": "README.md",
+      "size": 6061,
+      "checksum": "md5:044d21c2cbacb9da1c4a98b990058c5c",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/README.md/content"
+      }
+    },
+    {
+      "id": "aa84707e-fb77-4db3-b518-966dbedf7ecc",
+      "key": "data_train_p2.zip",
+      "size": 904461860,
+      "checksum": "md5:b5b01c178f001f0b7d09304e8312362c",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/data_train_p2.zip/content"
+      }
+    },
+    {
+      "id": "41bd57f6-8690-423a-97a5-50e5417f8282",
+      "key": "trnsys_decks_and_results.zip",
+      "size": 442324503,
+      "checksum": "md5:8d1b4f5c3416ce05a3538e293f549b7c",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/trnsys_decks_and_results.zip/content"
+      }
+    },
+    {
+      "id": "292357da-f0e0-4657-85b1-0be0ff64f4e0",
+      "key": "data_train_p1.zip",
+      "size": 904022420,
+      "checksum": "md5:e0605835248c22276cb93a2565c6e53f",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/data_train_p1.zip/content"
+      }
+    },
+    {
+      "id": "e1f4d36b-c648-4523-aa1f-d5c3fb2fe767",
+      "key": "models_principal.zip",
+      "size": 57133808,
+      "checksum": "md5:225a62b99e70a1ec4affb370adf2b060",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/models_principal.zip/content"
+      }
+    },
+    {
+      "id": "6eee3056-6627-40fa-886e-4fd108763b04",
+      "key": "weather_pvgis_tmy.zip",
+      "size": 46577915,
+      "checksum": "md5:ffc9477dd30999787c95d1f66daa71fe",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/weather_pvgis_tmy.zip/content"
+      }
+    },
+    {
+      "id": "1092cd6e-9ec4-4996-8a17-3fb6dc1d3343",
+      "key": "models_review_reruns.zip",
+      "size": 109675524,
+      "checksum": "md5:6adff146c80c8c814c8d5f2ceca42dd4",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/models_review_reruns.zip/content"
+      }
+    },
+    {
+      "id": "239fdbd2-6a26-4d50-ae91-70c82a02f0de",
+      "key": "models_3000_step_grid.zip",
+      "size": 17466055,
+      "checksum": "md5:298caabd8dd356f381ffe5edb5947de9",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/models_3000_step_grid.zip/content"
+      }
+    },
+    {
+      "id": "5e016b1f-d6cb-468a-84a1-0bd10495a55d",
+      "key": "data_test_sets.zip",
+      "size": 760247605,
+      "checksum": "md5:3ba50db6ac2680015b78c59c41598bc0",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/data_test_sets.zip/content"
+      }
+    },
+    {
+      "id": "b925ed21-60ad-42b3-a8d5-2a0479b146db",
+      "key": "MANIFEST.csv",
+      "size": 896,
+      "checksum": "md5:129a4627212ed8a4709f6d9a926b661b",
+      "links": {
+        "self": "https://zenodo.org/api/records/25061204/files/MANIFEST.csv/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1850115"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 76,
+    "unique_downloads": 75,
+    "views": 24,
+    "unique_views": 23,
+    "version_downloads": 45,
+    "version_unique_downloads": 45,
+    "version_unique_views": 10,
+    "version_views": 10
+  },
+  "state": "done",
+  "submitted": true
+}

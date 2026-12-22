@@ -1,0 +1,102 @@
+{
+  "ficha": {
+    "tipo_recurso": "ORCID (persona investigadora)",
+    "identificador": "0009-0004-5251-7674",
+    "url_resolucion": "https://orcid.org/0009-0004-5251-7674",
+    "cadena_http": [
+      {
+        "status": 200,
+        "url": "https://orcid.org/0009-0004-5251-7674",
+        "location": null
+      }
+    ],
+    "destino_final": "https://orcid.org/0009-0004-5251-7674",
+    "api": "ORCID Public API v3.0: https://pub.orcid.org/v3.0/0009-0004-5251-7674/person",
+    "tipo_comprobado": "person",
+    "titulo": "William Melville",
+    "version": null,
+    "verificacion_articulo": {
+      "doi": "10.1371/journal.pone.0341045",
+      "orcid_en_metadatos_crossref": true,
+      "autor_coincidente": [
+        {
+          "ORCID": "https://orcid.org/0009-0004-5251-7674",
+          "authenticated-orcid": true,
+          "given": "William",
+          "family": "Melville",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Brigham Young University",
+              "place": [
+                "Provo, Utah, United States of America"
+              ],
+              "department": [
+                "Department of Computer Science"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "respuesta_orcid_person": {
+    "last-modified-date": null,
+    "name": {
+      "created-date": {
+        "value": 1756483996952
+      },
+      "last-modified-date": {
+        "value": 1756483996952
+      },
+      "given-names": {
+        "value": "William"
+      },
+      "family-name": {
+        "value": "Melville"
+      },
+      "credit-name": null,
+      "source": null,
+      "visibility": "public",
+      "path": "0009-0004-5251-7674"
+    },
+    "other-names": {
+      "last-modified-date": null,
+      "other-name": [],
+      "path": "/0009-0004-5251-7674/other-names"
+    },
+    "biography": null,
+    "researcher-urls": {
+      "last-modified-date": null,
+      "researcher-url": [],
+      "path": "/0009-0004-5251-7674/researcher-urls"
+    },
+    "emails": {
+      "last-modified-date": null,
+      "email": [],
+      "path": "/0009-0004-5251-7674/email"
+    },
+    "addresses": {
+      "last-modified-date": null,
+      "address": [],
+      "path": "/0009-0004-5251-7674/address"
+    },
+    "keywords": {
+      "last-modified-date": null,
+      "keyword": [],
+      "path": "/0009-0004-5251-7674/keywords"
+    },
+    "external-identifiers": {
+      "last-modified-date": null,
+      "external-identifier": [],
+      "path": "/0009-0004-5251-7674/external-identifiers"
+    },
+    "path": "/0009-0004-5251-7674/person"
+  }
+}
