@@ -1,52 +1,15 @@
 {
   "ficha": {
-    "tipo_recurso": "ORCID (persona investigadora)",
-    "identificador": "0009-0004-5251-7674",
-    "url_resolucion": "https://orcid.org/0009-0004-5251-7674",
-    "cadena_http": [
-      {
-        "status": 200,
-        "url": "https://orcid.org/0009-0004-5251-7674",
-        "location": null
-      }
-    ],
-    "destino_final": "https://orcid.org/0009-0004-5251-7674",
-    "api": "ORCID Public API v3.0: https://pub.orcid.org/v3.0/0009-0004-5251-7674/person",
-    "tipo_comprobado": "person",
-    "titulo": "William Melville",
-    "version": null,
-    "verificacion_articulo": {
-      "doi": "10.1371/journal.pone.0341045",
-      "orcid_en_metadatos_crossref": true,
-      "autor_coincidente": [
-        {
-          "ORCID": "https://orcid.org/0009-0004-5251-7674",
-          "authenticated-orcid": true,
-          "given": "William",
-          "family": "Melville",
-          "sequence": "first",
-          "affiliation": [
-            {
-              "name": "Brigham Young University",
-              "place": [
-                "Provo, Utah, United States of America"
-              ],
-              "department": [
-                "Department of Computer Science"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        }
-      ]
-    }
+    "Tipo de recurso": "ORCID",
+    "Identificador": "0009-0004-5251-7674",
+    "URL de resolución": "https://orcid.org/0009-0004-5251-7674",
+    "Cadena HTTP": "200",
+    "Destino final": "https://orcid.org/0009-0004-5251-7674",
+    "API consultada": "https://pub.orcid.org/v3.0/0009-0004-5251-7674/person",
+    "Título / nombre": "William Melville",
+    "Versión": "—"
   },
-  "respuesta_orcid_person": {
+  "respuesta_api": {
     "last-modified-date": null,
     "name": {
       "created-date": {

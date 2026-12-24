@@ -1,0 +1,1599 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-23T21:19:12Z</responseDate>
+  <request resumptionToken=".eJxVkF1vmzAUhv-Lb5dO_sBdw13SBVMIdEmDDb6pjE1CYidBCRnQqv99rJsm7ejVOTePHh297-BaVQb48CuFlHoeQfQBkns6RRPQqF0FfDwBtlOX3RX472B7OR-BDzDE9A7BO4g2EPqf-fK5wQTcTu3e_c9g4tPpmH_MsWqVUa36cam2-36Ez2r_ajT4mICrvpyde92PP4GAuVuBeyQZ3xZ4ejOMeyaYIiOc_X4KkMwjylntSiudYel51ss3haLQkEY986BeYdMplr6JXMbPLF3Pfk83aCo8oQ9Ftw6zTtg-0wwlCnIoMdqmiyYyvZyXGR1E1jfcra3ZpGR9msOX04ykQf3XE-Pg24Mwp4JkInpa8ehFCOgZS1dJ2LRqEXWjZ6VwnXNYxxuexkW-g4Xg7Tpr7ovckT8eebmandhY91Sy_jGxTaYYihUJgmSRLtODJrJbzJdh48rj1JYD6vR4l3lkyzxyYy-DDJNWH_mhJJHVAxqkSH_q46o1B31LHr0OfPwC8r-YPQ.ayw60A.ZndqcE8_eWXcSbaUWOWfIhmkBeQ" verb="ListRecords">https://zenodo.org/oai2d</request>
+  <ListRecords>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17223353</identifier>
+        <datestamp>2025-10-01T05:47:30Z</datestamp>
+        <setSpec>user-thelensjournal</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Vohra, Suveer</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p dir="ltr"&amp;gt;The already large and growing green/renewable energy sector in India is a vital component for its future. This paper will show why this is such and how investments in green energy infrastructure can mitigate India&amp;rsquo;s projected economic losses from climate change. The widespread belief is that India is in need of serious investment in its renewable energy sector if it looks to achieve its targets. Previous research has shown this through a qualitative, second hand research based approach which will also be adopted in this research paper. However, this report lacks engagement in local communities or consumer perspectives which results in more difficult implementations of the reports recommendations because it does not account for local needs as much as it could. Our findings have shown that India is in need of an investment surge as previously found, but also how air pollution massively contributes to future and current economic losses. This paper will explore the high potential that India has with solar power and how it can mitigate India&amp;rsquo;s projected economic losses through PLI schemes and its electric vehicles fleet (EVs) which will directly tackle the economic consequences that air pollution poses.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17223353</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17223353</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/thelensjournal/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17223352</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>The Lens Journal, 3(3), (2025-10-01)</dc:source>
+          <dc:title>To What Extent Can Investments In Green Energy Infrastructure Mitigate India's Projected Economic Losses From Climate Change, And How Can Economic And Philosophical Approaches To Sustainability Influence The Adoption Of Long-Term Growth-Oriented Green Technologies?</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241299</identifier>
+        <datestamp>2025-10-01T08:41:50Z</datestamp>
+        <setSpec>user-ijpsjournal</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Jeevan Kumar T S*, Dr. Suresh B S, Siddaraju, Bhavana M R, Sindhu Y P</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;This review highlights the nutritional, medicinal, and additional applications of mushrooms, emphasizing their long-standing significance in human culture as food, medicine, folklore, and even in spiritual traditions. Traditionally valued for their unique taste and texture, mushrooms are now increasingly recognized as functional foods with health-promoting benefits and as promising sources for drug discovery. Numerous higher fungi contain bioactive compounds with diverse pharmacological activities, including antitumor, Neuroprotective effects, Anti-HIV activity, antiviral, antibacterial, a nutritionally, mushrooms occupy a position between vegetables and meat, providing an excellent source of proteins, vitamins, and minerals, while being low in fat (2&amp;ndash;8%), which makes them an ideal low-calorie dietary component, particularly beneficial for individuals suffering from hypertension, atherosclerosis, diabetes, and obesity. Beyond their nutritional and therapeutic value, mushrooms also contribute to environmental applications such as bioremediation and water purification, where fungal systems are employed to reduce microbial contamination. Overall, the review underscores the untapped potential of mushrooms in developing countries, where their cultivation and utilization could enhance public health while also contributing to economic growth [1].&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241299</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241299</dc:identifier>
+          <dc:publisher>International Journal of Pharmaceutical Sciences</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/ijpsjournal/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241298</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>International Journal of Pharmaceutical Sciences, 3(10), 73-82, (2025-10-01)</dc:source>
+          <dc:subject>Mushrooms; Functional foods; Bioactive compounds; Nutritional value; Medicinal applications; Bioremediation</dc:subject>
+          <dc:title>Health Benefits of Shiitake Mushroom (Lentinula Edodes)</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246260</identifier>
+        <datestamp>2025-10-01T19:09:28Z</datestamp>
+        <setSpec>user-investigacionuc3mgestion</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Barrios Martínez, Gabriela</dc:creator>
+          <dc:creator>Narro Robles, José</dc:creator>
+          <dc:creator>Borges Yáñez, S. Amelia</dc:creator>
+          <dc:creator>Ávila Burgos, Leticia</dc:creator>
+          <dc:date>2006</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;El art&amp;iacute;culo examina c&amp;oacute;mo la desigualdad socioecon&amp;oacute;mica en M&amp;eacute;xico influye en la salud dental, destacando factores como ingreso, educaci&amp;oacute;n y acceso a servicios, y la necesidad de pol&amp;iacute;ticas m&amp;aacute;s equitativas.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246260</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246260</dc:identifier>
+          <dc:language>spa</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/investigacionuc3mgestion/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17246259</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Salud Pública de México, 48(4), 294–304, (2006)</dc:source>
+          <dc:subject>desigualdad socioeconómica</dc:subject>
+          <dc:subject>salud dental</dc:subject>
+          <dc:subject>acceso a servicios de salud</dc:subject>
+          <dc:subject>equidad en salud</dc:subject>
+          <dc:title>Desigualdad socioeconómica en salud dental</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17242902</identifier>
+        <datestamp>2025-10-01T11:54:45Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Tykhonov, Vyacheslav</dc:creator>
+          <dc:creator>Mayr, Philipp</dc:creator>
+          <dc:creator>Touber, Jetze</dc:creator>
+          <dc:creator>Scharnhorst, Andrea</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p dir="ltr"&amp;gt;Who would not love to have the possibility to navigate through a collection of documents (articles, datasets, websites) by asking all kinds of questions to it. The popularity of Google is long tangible proof of the need for search interfaces in these exploding information spaces. But, Google searches all over the web. Do we not often wish to have a &amp;lsquo;personal google&amp;rsquo; for our own constructed knowledge bases or collections? Would this not be very useful for a better understanding of science dynamics, as this workshop asks? &amp;lt;br&amp;gt;Information Retrieval is full of approaches to organise personal information spaces.[1] If it comes to exploring the past and present of science dynamics a toolbox for bibliometric analysis of formal scholarly communication is available.[2,3] Platforms have been also tested to collectively build, annotate, and analyse collections of scientific papers, targeting their metadata and the full text. [4] The new generation of LLM&amp;rsquo;s sparks new ideas to further improve information retrieval and large corpus analysis [7] also for the purpose of science studies. &amp;lt;br&amp;gt;Our paper starts with the presentation of a new workflow (Ghostwriter [8]) that can be applied for information spaces locally defined. It continues with the demonstration of the use of such a new information retrieval tool to unravel hidden processes in the dynamics of the sciences [6]. &amp;lt;br&amp;gt;More concretely, we report on a new development in the line of &amp;lsquo;chat or expert approaches&amp;rsquo; which combines text analytic techniques (as used in LLM&amp;rsquo;s) with consulting structured data (as codified in controlled vocabularies). The workflow enables &amp;lsquo;chatting&amp;rsquo; on both the metadata and data level for any collection of web resources (data collections, scientific paper collections and general web resources). It makes use of a recent metadata format standard (called Croissant for Machine Learning) for datasets used for machine-learning, and techniques to contextualise and semantically enrich information. [5]&amp;lt;br&amp;gt;As a use case we present a collection of social science journal articles from the journal mda - methods, data and analysis. The journal was founded in 2007 and is published by GESIS - Leibniz Institute for the Social Sciences. It started with a mixture of German and English language articles &amp;lsquo;on on all questions important to quantitative methods in the social sciences, with a special emphasis on survey methodology&amp;rsquo; to now be fully published in English as a Diamond Open Access journal. Using Ghostwriter on this collection allows to ask questions on both a close-reading-level and a collection overview level. Examples for the default use of a chat function are questions such as &amp;ldquo;What is a survey?&amp;rdquo; or &amp;ldquo;What is the response rate in surveys?&amp;rdquo;. Examples for the second type of questions are questions such as &amp;ldquo;Which are the most used methods/datasets in the article collection?&amp;rdquo; or &amp;ldquo;How do authors operationalise their research questions?&amp;rdquo; or &amp;ldquo;What is a typical survey sample size in accepted MDA studies?. The latter being typical for a science-of-science analysis. &amp;lt;br&amp;gt;We demonstrate how the Ghostwriter approach can support human navigation through large information spaces for gaining orientation, overview, contextualisation and fact finding. We discuss how the combination of traditional bibliometric analysis with in-depth text-based conceptual analyses can lead to a better understanding of how scientific research questions emerge, how they are contextualised and how the social-communicative dynamics around them (e.g., scientific schools, invisible colleges) develops. In particular, we would like to discuss in the context of this workshop, how workflows such as Ghostwriter need to be shaped to support and empower the knowledge mastery of the human expert who is searching for a better understanding of science dynamics.&amp;nbsp;&amp;nbsp;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;References&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[1] Goharian, N., Nicola Tonellotto, Yulan He, Aldo Lipani, Graham McDonald, Craig Macdonald, Iadh Ounis (eds). Advances in Information Retrieval. 46th European Conference on Information Retrieval, ECIR 2024, Glasgow, UK, March 24&amp;ndash;28, 2024, Proceedings, Part I. Lecture Notes in Computer Science, Springer Cham; &amp;lt;a href="https://doi.org/10.1007/978-3-031-56027-9"&amp;gt;https://doi.org/10.1007/978-3-031-56027-9&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[2] Van Eck, N.J., &amp;amp; Waltman, L. (2014). Visualizing bibliometric networks. In Y. Ding, R. Rousseau, &amp;amp; D. Wolfram (Eds.), Measuring scholarly impact: Methods and practice (pp. 285-320). Springer. (&amp;lt;a href="http://dx.doi.org/10.1007/978-3-319-10377-8_13"&amp;gt;book chapter&amp;lt;/a&amp;gt;, &amp;lt;a href="http://vosviewer.com/download/f-x2.pdf"&amp;gt;preprint&amp;lt;/a&amp;gt;)&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[3] Mayr, P., &amp;amp; Scharnhorst, A. (Eds.) (2015). &amp;lt;a href="https://pure.knaw.nl/portal/en/publications/combining-bibliometrics-and-information-retrieval-preface%2827596e89-98e4-44c5-a685-3e5f712454ba%29.html"&amp;gt;Combining bibliometrics and information retrieval: preface: Editorial&amp;lt;/a&amp;gt;. Scientometrics, 102(3), 2191-2192. DOI: &amp;lt;a href="http://dx.doi.org/10.1007/s11192-015-1529-2"&amp;gt;10.1007/s11192-015-1529-2&amp;lt;/a&amp;gt; (Special issue)&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[4] Chavalarias, D., Lobb&amp;eacute;, Q., Delano&amp;euml;, A., 2021. Draw me Science: Multi-level and multi-scale reconstruction of knowledge dynamics with phylomemies. Scientometrics. &amp;lt;a href="https://doi.org/10.1007/s11192-021-04186-5"&amp;gt;https://doi.org/10.1007/s11192-021-04186-5&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[5] Benjelloun, O., Simperl, E., Marcenac, P., Ruyssen, P., Conforti, C., Kuchnik, M., van der Velde, J., Oala, L., Vogler, S., Akthar, M., Jain, N., &amp;amp; Tykhonov, V. (2024, Mar 1). Croissant Format Specification. &amp;lt;a href="https://mlcommons.github.io/croissant/docs/croissant-spec.html"&amp;gt;https://mlcommons.github.io/croissant/docs/croissant-spec.html&amp;lt;/a&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[6] Scharnhorst, Andrea, Katy B&amp;ouml;rner, and Peter Besselaar (Eds.). (2012). Models of Science Dynamics. Berlin, Heidelberg: Springer Berlin Heidelberg. doi:10.1007/978-3-642-23068-4.&amp;nbsp;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[7] Tong, X., Smirnova, N., Upadhyaya, S., Yu, R., Culbert, J. H., Sun, C., Otto, W., &amp;amp; Mayr, P. (2024). Utilizing Large Language Models for Named Entity Recognition in Traditional Chinese Medicine against COVID-19 Literature: Comparative Study. &amp;lt;a href="https://arxiv.org/abs/2408.13501"&amp;gt;https://arxiv.org/abs/2408.13501&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;[8] Tykhonov, V., Rijsselberg, F. van ., &amp;amp; Endarto, E. (2024). The Next Generation of Data Management with Artificial Intelligence. Presentation, ODISSEI conference 2024, Utrecht, Netherlands. Zenodo. &amp;lt;a href="https://doi.org/10.5281/zenodo.14507120"&amp;gt;https://doi.org/10.5281/zenodo.14507120&amp;lt;br&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Acknowledgement&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Parts of this paper have been funded by projects such as ODISSEI, SSHOC.nl, FAIRImpact and NFDI4DataScience. We thank Yves Rozenholc (University Paris Descartes) and the now.museum for collaboration and support.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17242902</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17242902</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17242901</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Large Language Models for the History, Philosophy, and Sociology of Science (Workshop). April 2-4, 2025, Technische Universität Berlin, Germany Organized jointly by: Gerd Graßhoff (HU Berlin), Arno Simons (TU Berlin), Adrian Wüthrich (TU Berlin), and Michael Zichert (TU Berlin), Berlin, April 2-4, 2025</dc:source>
+          <dc:title>Chatting with Papers - the mixed use of LLM's and semantic artefacts to support the understanding of science dynamics - and beyond</dc:title>
+          <dc:type>info:eu-repo/semantics/lecture</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239545</identifier>
+        <datestamp>2025-10-01T04:05:05Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ambrozio, Karina</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>O presente trabalho analisa as falhas do poder público na proteção às vítimas de feminicídio no Brasil. Parte-se do reconhecimento do Feminicídio como expressão extrema da violência de gênero e examinam-se as respostas institucionais e legislativas, policial, judiciária e de assistência social com ênfase na identificação das lacunas na prevenção, na proteção imediata e no acompanhamento pós-violência. A pesquisa combina levantamento bibliográfico, análise da combinação legislativa com a criação de políticas públicas voltadas para o enfrentamento da violência de gênero, propondo recomendações para aprimorar a efetividade das medidas protetivas e a articulação intersetorial em um contexto de relações íntimas, buscando controlar a desigualdade patriarcal com a ação do Poder Público em articular intervenções objetivas e mensuráveis evitando falhas institucionais que são imprescindíveis para transformar o arcabouço normativo em proteção efetiva.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239545</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239545</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239544</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Revista Tópicos, 3(26), (2025-10-01)</dc:source>
+          <dc:subject>Feminicídios</dc:subject>
+          <dc:subject>Proteção À Vítima</dc:subject>
+          <dc:subject>Políticas Públicas</dc:subject>
+          <dc:subject>Prevenção</dc:subject>
+          <dc:title>FEMINICÍDIO: AS FALHAS DO PODER PÚBLICO NA PROTEÇÃO ÀS VÍTIMAS</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240901</identifier>
+        <datestamp>2025-10-01T07:43:37Z</datestamp>
+        <setSpec>openaire</setSpec>
+        <setSpec>user-yyn-li-historical-research-archive</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Li, Y.Y.N.</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;We propose a novel extension of variational mechanics by introducing an endogenous scalar clock \( U \) with coupling \( W(U) \), leading to a dynamic time--energy conservation law. The total energy \( E_{\text{tot}} = W(U) \left( \tfrac{1}{2} m \dot q^2 + V_q(q) \right) + \tfrac{\kappa_U}{2} \dot U^2 + V_U(U) \) is conserved, with energy exchanging between the material system \( q \) and the clock field \( U \) via \( \tfrac{d E_m}{dt} = - W'(U) \dot U L \) and \( \tfrac{d E_U}{dt} = + W'(U) \dot U L \). In a covariant 4D formulation, \( \nabla_\mu (W T_m^{\mu\nu} + T_U^{\mu\nu}) = 0 \) ensures consistency. Numerical simulations and pipelines for LIGO data analysis suggest falsifiable signatures, including group delay shifts and energy leakage, challenging the standard paradigm of general relativity.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240901</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240901</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/yyn-li-historical-research-archive/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240900</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Dynamic Time–Energy Conservation in Variational Mechanics: A New Paradigm with Endogenous Time</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17220224</identifier>
+        <datestamp>2025-10-01T12:17:15Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Abdullah, Ahammad</dc:creator>
+          <dc:creator>Nayak, Aditya</dc:creator>
+          <dc:creator>Moore, Timothy</dc:creator>
+          <dc:creator>Bosse, Karl</dc:creator>
+          <dc:creator>Sayers, Michael</dc:creator>
+          <dc:date>2025-09-28</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Cyanobacteria-driven harmful algal blooms (cHABs) are among the most serious threats to freshwater ecosystems, with Lake Erie experiencing some of the most severe events in the Laurentian Great Lakes. Monitoring these blooms is critical to protect human health and aquatic ecosystems, yet conventional methods can be resource-intensive and spatially limited. Here we present results from field deployments of AUTOHOLO, a custom-built in situ digital holographic imaging system, for monitoring cHABs in western Lake Erie between 2022 and 2024. AUTOHOLO was tested in multiple operational modes&amp;mdash;point sampling, vertical profiling, and buoy-based&amp;mdash;to quantify particle abundance and plankton community composition across pre-bloom, peak-bloom, and post-bloom periods. During peak blooms, Microcystis aeruginosa dominated the Western Basin, while other cyanobacteria such as Planktothrix agardhii and Dolichospermum sp. were also observed. Vertical profiles indicated offshore declines in Microcystis abundance, consistent with satellite observations. The results demonstrate the potential of digital holography for detecting and quantifying bloom-forming cyanobacteria and for capturing seasonal variability in plankton communities. Despite challenges&amp;mdash;including large data volumes, window fouling, and species-level classification&amp;mdash;digital holography represents a promising tool for future in situ HAB monitoring, especially if integrated with automated image processing and machine-learning frameworks. This study highlights AUTOHOLO&amp;rsquo;s capability to provide high-resolution, real-time ecological insights, advancing efforts toward early-warning systems for freshwater HABs.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17220224</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17220224</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17220223</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>UNESCO Harmful Algae News NO.80, pp.10-11, (2025-09-28)</dc:source>
+          <dc:subject>Harmful algal blooms; cyanobacteria; Lake Erie; digital holography; in situ imaging; Microcystis; plankton monitoring; AUTOHOLO; freshwater ecology; HAB early warning</dc:subject>
+          <dc:title>Seeing Blooms in a New Light: Digital Holography for HAB Monitoring in Lake Erie</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240226</identifier>
+        <datestamp>2025-10-01T06:25:49Z</datestamp>
+        <setSpec>user-ijsrarchive</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Saqib Qadri, S G M</dc:creator>
+          <dc:creator>Basavaraj, P G</dc:creator>
+          <dc:creator>Sitimani, Taranath</dc:creator>
+          <dc:date>2025-07-30</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Background: Human Immunodeficiency Virus (HIV) infection is linked to a range of cardiovascular complications including cardiomyopathy, pericardial disease, pulmonary hypertension, and coronary artery disease whether or not patients receive antiretroviral therapy (ART). The degree of immune suppression, measured by CD4 cell count, is a critical predictor of cardiovascular involvement in people living with HIV (PLHIV).&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Objective: To assess the prevalence and types of electrocardiographic (ECG) and echocardiographic (ECHO) abnormalities in HIV-positive patients, and to determine their correlation with CD4 cell counts.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Methods: This hospital-based observational study included HIV-positive patients on ART. Each participant underwent clinical evaluation, ECG, 2D ECHO, and CD4 cell count testing. The prevalence of cardiac abnormalities and their relationship to CD4 levels were analyzed statistically (SPSS). Echocardiographic findings evaluated included diastolic dysfunction, systolic dysfunction, pericardial effusion, and pulmonary hypertension.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Results: Significant cardiovascular abnormalities were most frequent in patients with CD4 counts below 200 cells/&amp;mu;L. ECG changes included sinus tachycardia, QT prolongation, and repolarization abnormalities. ECHO revealed a high incidence of diastolic dysfunction, reduced ejection fraction, and pericardial effusions. A statistically significant association was found between lower CD4 counts and greater cardiovascular involvement, suggesting advanced immunosuppression accelerates cardiac dysfunction in HIV.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Conclusion: HIV-infected individuals face elevated risk of cardiovascular abnormalities, particularly as CD4 counts decline. Routine cardiovascular screening with ECG and ECHO&amp;mdash;especially for those with low CD4 levels&amp;mdash;is advised to enable early detection and management, thereby reducing morbidity and mortality among PLHIV.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240226</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240226</dc:identifier>
+          <dc:identifier>https://doi.org/10.30574/ijsra.2025.16.1.2179</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/ijsrarchive/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240225</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>International Journal of Science and Research Archive, 16(1), 1420-1428, (2025-07-30)</dc:source>
+          <dc:subject>HIV</dc:subject>
+          <dc:subject>CD4 Cell Count</dc:subject>
+          <dc:subject>Echocardiography</dc:subject>
+          <dc:subject>Electrocardiography</dc:subject>
+          <dc:subject>Cardiomyopathy</dc:subject>
+          <dc:subject>Cardiovascular Disease</dc:subject>
+          <dc:title>A study on echocardiographic and electrocardiographic findings in HIV‑infected patients and their correlation with CD4 counts</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241569</identifier>
+        <datestamp>2025-10-01T09:12:43Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Tasawar Abbas1</dc:creator>
+          <dc:creator>Muhammad Shoaib Umar2*</dc:creator>
+          <dc:creator>Almas Arshad3</dc:creator>
+          <dc:creator>Bilal Arif4</dc:creator>
+          <dc:creator>Muhammad Sohaib Azeem5</dc:creator>
+          <dc:creator>Asif Raza Jarwar6</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;span&amp;gt;Abstract&amp;lt;/span&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span&amp;gt;Amid rising fossil fuel costs and intensifying climate challenges, integrating electric vehicles (EVs) into hybrid smart grids offers a scalable pathway to improve energy efficiency and enhance grid reliability. This study proposes a novel bidirectional power interface that enables seamless vehicle-to-grid (V2G) and grid-to-vehicle (G2V) energy exchange. The proposed topology employs a single bidirectional converter and three parallel isolated DC-DC converters to support fast charging and ancillary grid services. Comparative analysis highlights its technical superiority by reducing voltage/current stress, minimizing device count, achieving compact implementation, and eliminating isolation requirements in the DC stage relative to conventional grid-tied units. Parallel battery operation provides independent control, mitigates charge imbalance, and ensures reliable full-load current delivery without overcharging or deep discharging individual cells. The system is validated through detailed MATLAB/Simulink simulations using a DQ-frame control strategy for accurate power regulation. Results confirm enhanced battery management, extended system lifespan, and reduced environmental impact, contributing to developing resilient and low-carbon hybrid energy systems.&amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241569</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241569</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>ISRG PUBLISHERS</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241568</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>ISRG Journal of Engineering and Technology (ISRGJET), 1(3), 12-23, (2025-10-01)</dc:source>
+          <dc:subject>Keywords: Bidirectional Power Converter; Electric Vehicles; Hybrid Grid; Vehicle-to-Grid; Isolated Battery Charger</dc:subject>
+          <dc:title>Bidirectional EV Charging System with Parallel Battery Interfaces Control for Hybrid Grids.</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246489</identifier>
+        <datestamp>2025-10-01T19:59:42Z</datestamp>
+        <setSpec>user-faunitaxys</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Daawia</dc:creator>
+          <dc:creator>Warikar, Evie Lilly</dc:creator>
+          <dc:creator>Yando, Heron</dc:creator>
+          <dc:creator>Suhartawan, Bambang</dc:creator>
+          <dc:creator>Foley, Evelyn Marie</dc:creator>
+          <dc:creator>Cumming, Royce T.</dc:creator>
+          <dc:date>2025-10-16</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Daawia, Warikar E.L., Yando H., Suhartawan B., Foley E.M. &amp;amp; Cumming R.T., 2025. &amp;ndash; &amp;lt;em&amp;gt;Nesiophasma richi &amp;lt;/em&amp;gt;&amp;lt;strong&amp;gt;sp&amp;lt;/strong&amp;gt;. &amp;lt;strong&amp;gt;nov&amp;lt;/strong&amp;gt;., a new massive stick insect species from the island of Biak, Indonesia (Insecta: Phasmatodea). &amp;lt;em&amp;gt;Faunitaxys&amp;lt;/em&amp;gt;, 13(44) : 1 &amp;ndash; 8.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span&amp;gt;&amp;lt;a href="https://doi.org/10.57800/faunitaxys-13(44)"&amp;gt;https://doi.org/10.57800/faunitaxys-13(44)&amp;lt;/a&amp;gt; - &amp;lt;a href="https://zoobank.org/C795D178-943B-4024-BA13-948F9FDAF84D"&amp;gt;&amp;lt;span&amp;gt;https://zoobank.org/C795D178-943B-4024-BA13-948F9FDAF84D&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Abstract&amp;lt;/strong&amp;gt;. &amp;ndash; The new stick insect species &amp;lt;em&amp;gt;Nesiophasma richi &amp;lt;/em&amp;gt;&amp;lt;strong&amp;gt;sp&amp;lt;/strong&amp;gt;.&amp;lt;strong&amp;gt; nov&amp;lt;/strong&amp;gt;.&amp;lt;strong&amp;gt; &amp;lt;/strong&amp;gt;is herein described from Biak Island, Papua Province, Indonesia. This discovery represents the first known occurrence of the genus east of both Weber&amp;rsquo;s and Lydekker&amp;rsquo;s lines of faunal balance, expanding the known range of &amp;lt;em&amp;gt;Nesiophasma&amp;lt;/em&amp;gt; into the Papuan biogeographic region. The new species is diagnosed based on external morphology, with detailed illustrations and a key to congeners is provided. Despite the often large body size of &amp;lt;em&amp;gt;Nesiophasma&amp;lt;/em&amp;gt; species, they remain infrequently encountered in the field, likely due to cryptic behavior/camouflage and under-sampling across their range. This new record contributes to the growing evidence of overlooked phasmatodean diversity in the Indo-Australian Archipelago and highlights the need for further entomological exploration of offshore Papuan islands.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Daawia, Warikar E.L., Yando H., Suhartawan B., Foley E.M. &amp;amp; Cumming R.T., 2025. &amp;ndash; &amp;lt;em&amp;gt;Nesiophasma richi&amp;lt;/em&amp;gt; &amp;lt;strong&amp;gt;sp&amp;lt;/strong&amp;gt;. &amp;lt;strong&amp;gt;nov&amp;lt;/strong&amp;gt;., un nouveau phasme g&amp;eacute;ant de l'&amp;icirc;le de Biak, Indon&amp;eacute;sie (Insecta : Phasmatodea). &amp;lt;em&amp;gt;Faunitaxys&amp;lt;/em&amp;gt;, 13(44) : 1 &amp;ndash; 8.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;R&amp;eacute;sum&amp;eacute;&amp;lt;/strong&amp;gt;. &amp;ndash; La nouvelle esp&amp;egrave;ce de phasme &amp;lt;em&amp;gt;Nesiophasma richi&amp;lt;/em&amp;gt; &amp;lt;strong&amp;gt;sp&amp;lt;/strong&amp;gt;. &amp;lt;strong&amp;gt;nov&amp;lt;/strong&amp;gt;. est d&amp;eacute;crite de l'&amp;icirc;le de Biak, province de Papouasie, en Indon&amp;eacute;sie. Cette d&amp;eacute;couverte repr&amp;eacute;sente la premi&amp;egrave;re occurrence connue du genre &amp;agrave; l'est des lignes d'&amp;eacute;quilibre faunique de Weber et de Lydekker, &amp;eacute;tendant ainsi l'aire de r&amp;eacute;partition connue du genre &amp;lt;em&amp;gt;Nesiophasma&amp;lt;/em&amp;gt; &amp;agrave; la r&amp;eacute;gion biog&amp;eacute;ographique papoue. La nouvelle esp&amp;egrave;ce est diagnostiqu&amp;eacute;e sur la base de sa morphologie externe, avec des illustrations d&amp;eacute;taill&amp;eacute;es et une cl&amp;eacute; de classification des cong&amp;eacute;n&amp;egrave;res. Malgr&amp;eacute; la taille souvent importante des esp&amp;egrave;ces de &amp;lt;em&amp;gt;Nesiophasma&amp;lt;/em&amp;gt;, elles restent peu fr&amp;eacute;quentes sur le terrain, probablement en raison d'un comportement/camouflage cryptique et d'un sous-&amp;eacute;chantillonnage dans leur aire de r&amp;eacute;partition. Cette nouvelle observation contribue aux preuves croissantes d'une diversit&amp;eacute; m&amp;eacute;connue des phasmes dans l'archipel indo-australien et souligne la n&amp;eacute;cessit&amp;eacute; de poursuivre l'exploration entomologique des &amp;icirc;les papoues au large.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.57800/faunitaxys-13(44)</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246489</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/faunitaxys/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Faunitaxys, 13(44), 1-8, (2025-10-16)</dc:source>
+          <dc:subject>Phasmatodea</dc:subject>
+          <dc:subject>Phasmida</dc:subject>
+          <dc:subject>Platycraninae</dc:subject>
+          <dc:subject>Stephanacridini</dc:subject>
+          <dc:subject>Nesiophasma</dc:subject>
+          <dc:subject>Taxonomy</dc:subject>
+          <dc:subject>description</dc:subject>
+          <dc:subject>new species</dc:subject>
+          <dc:subject>keys</dc:subject>
+          <dc:subject>Wallacea</dc:subject>
+          <dc:subject>Indonesia</dc:subject>
+          <dc:title>Nesiophasma richi sp. nov., a new massive stick insect species from the island of Biak, Indonesia (Insecta: Phasmatodea)</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:10233268</identifier>
+        <datestamp>2025-10-01T00:02:40Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Banda, Kambwiri</dc:creator>
+          <dc:creator>Creel, Scott</dc:creator>
+          <dc:creator>Sichande, Mwamba</dc:creator>
+          <dc:creator>Mweetwa, Thandiwe</dc:creator>
+          <dc:creator>Mwape, Henry</dc:creator>
+          <dc:creator>de Merkle, Johnathan Reyes</dc:creator>
+          <dc:creator>Bwalya, Lengwe Mwansa</dc:creator>
+          <dc:creator>Simpamba, Twakundine</dc:creator>
+          <dc:creator>McRobb, Rachel</dc:creator>
+          <dc:creator>Becker, Matthew S.</dc:creator>
+          <dc:date>2023-10-01</dc:date>
+          <dc:description>© This manuscript version is made available under the CC-BY-NC-ND 4.0 license https://creativecommons.org/licenses/by-nc-nd/4.0/. &amp;lt;br&amp;gt;&amp;lt;br&amp;gt;Deposited by shareyourpaper.org and openaccessbutton.org. We've taken reasonable steps to ensure this content doesn't violate copyright. However, if you think it does you can request a takedown by emailing help@openaccessbutton.org.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.10233268</dc:identifier>
+          <dc:identifier>oai:zenodo.org:10233268</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.1016/j.biocon.2023.110273</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.10233267</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution Non Commercial No Derivatives 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</dc:rights>
+          <dc:source>Biological Conservation, 286, 110273, (2023-10-01)</dc:source>
+          <dc:title>Effects of de-snaring on the demography and population dynamics of African lions</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17243585</identifier>
+        <datestamp>2025-10-01T13:16:16Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Dubey, Arya</dc:creator>
+          <dc:date>2025-09</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Description:&amp;lt;/strong&amp;gt;&amp;lt;br&amp;gt;This paper introduces and studies the &amp;lt;em&amp;gt;angular occupancy function&amp;lt;/em&amp;gt; &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;F&amp;epsilon;(A)F_\varepsilon(A)&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;F&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;(&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;A&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;)&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt; for finite point sets &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;A&amp;sub;R2A \subset \mathbb{R}^2&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;A&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;sub;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;R&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;2&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;. Given a resolution parameter &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;gt;0\varepsilon &amp;gt; 0&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;0&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;, we partition the interval &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;[0,&amp;pi;][0,\pi]&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;[&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;0&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;,&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;pi;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;]&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt; into bins of length &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;\varepsilon&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt; and define &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;F&amp;epsilon;(A)F_\varepsilon(A)&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;F&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;(&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;A&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;)&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt; as the number of bins occupied by angles determined by triples of distinct points in &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;AA&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;A&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;. This parameter quantifies angular diversity at scale &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;\varepsilon&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;, interpolating between fine-scale distinct angles and coarse-scale global angular spread.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;We establish an energy inequality linking &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;F&amp;epsilon;(A)F_\varepsilon(A)&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;F&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;(&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;A&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;)&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt; to concentration statistics, proving general lower bounds. We also derive universal upper bounds, showing that the extremal growth is &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;O(min⁡{1/&amp;epsilon;,n2})O(\min\{1/\varepsilon, n^2\})&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;O&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;(&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;min&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;{&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;1/&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;,&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;n&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;2&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;})&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;. For regular polygons, we demonstrate sharp threshold behavior at &amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;=&amp;pi;/n\varepsilon = \pi/n&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;epsilon;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;=&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;&amp;lt;span&amp;gt;&amp;pi;&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;/&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;n&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;. We further discuss collinear configurations, extremal functions, and open problems relating to grids, random sets, and higher-dimensional extensions.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;This work situates angular occupancy alongside classical problems on distances, directions, and angles in combinatorial geometry, opening a new framework for extremal and probabilistic investigations.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17243585</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17243585</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17077952</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Mathematics</dc:subject>
+          <dc:subject>Angular occupancy</dc:subject>
+          <dc:subject>Discrete geometry</dc:subject>
+          <dc:subject>Combinatorial geometry</dc:subject>
+          <dc:subject>Extremal combinatorics</dc:subject>
+          <dc:subject>Distinct angles</dc:subject>
+          <dc:subject>Point configurations</dc:subject>
+          <dc:subject>Energy methods</dc:subject>
+          <dc:subject>Regular polygons</dc:subject>
+          <dc:subject>Lattice geometry</dc:subject>
+          <dc:subject>Geometric discrepancy</dc:subject>
+          <dc:title>On ε-Angle Classes Determined by Planar Point Sets</dc:title>
+          <dc:type>info:eu-repo/semantics/preprint</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17195068</identifier>
+        <datestamp>2025-10-01T07:37:04Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Sharma, Utkarsha</dc:creator>
+          <dc:date>2025-09-24</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This paper aims to provide clear and concise calculations to determining the effects of power and drag on an objects velocity in water.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17195068</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17195068</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17195067</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Effect of Power and Drag on an Objects Velocity in Water</dc:title>
+          <dc:type>info:eu-repo/semantics/lecture</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17243218</identifier>
+        <datestamp>2025-10-01T12:37:39Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Cuervo, Javier</dc:creator>
+          <dc:creator>Tortosa, Mayte</dc:creator>
+          <dc:date>2024-12-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This poster presents a coaching development program tailored to leadership and research roles within the RITrain context across European research infrastructures. The methodology integrates L. Ravier&amp;rsquo;s General Theory of Coaching with neuroscience-informed practices, simulation-based learning, and the GROW model (Goal, Reality, Options, Will). Participant profiles span leadership/management, project coordination, and research roles from multiple countries. Core skills developed include active listening, motivational leadership, strategic questioning, resilience, and creative problem solving. The program focuses on scalable coaching tools adaptable to complex, interdisciplinary environments.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17243218</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17243218</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Proportione LDA</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17243217</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>RITrain, RITrain Milan, Milano</dc:source>
+          <dc:subject>coaching</dc:subject>
+          <dc:subject>leadership</dc:subject>
+          <dc:subject>neuroscience</dc:subject>
+          <dc:subject>GROW model</dc:subject>
+          <dc:subject>RITrain</dc:subject>
+          <dc:subject>research infraestructures</dc:subject>
+          <dc:subject>professional development</dc:subject>
+          <dc:title>Coaching Development Program: Conversations that Inspire Change and Achieve Goals</dc:title>
+          <dc:type>info:eu-repo/semantics/conferencePoster</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17247258</identifier>
+        <datestamp>2025-10-01T23:58:28Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Glenda Emanuelle Rocha Duarte Ferraz</dc:creator>
+          <dc:creator>Emilly Aynara Rocha Duarte</dc:creator>
+          <dc:creator>Isabela Moraes Leme</dc:creator>
+          <dc:creator>Giselly Santos Silva</dc:creator>
+          <dc:creator>Sabrina da Mata Lima</dc:creator>
+          <dc:creator>Mateus Silva Santos</dc:creator>
+          <dc:date>2025-10-02</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;INTRODU&amp;Ccedil;&amp;Atilde;O: O diabetes gestacional (DG) &amp;eacute; considerado um problema de sa&amp;uacute;de p&amp;uacute;blica e representa a&amp;nbsp;&amp;lt;br&amp;gt;altera&amp;ccedil;&amp;atilde;o metab&amp;oacute;lica mais comum durante a gravidez. Estudos populacionais realizados nas &amp;uacute;ltimas d&amp;eacute;cadas&amp;nbsp;&amp;lt;br&amp;gt;apontam que, em m&amp;eacute;dia, 16,2% das gestantes em todo o mundo s&amp;atilde;o afetadas pela condi&amp;ccedil;&amp;atilde;o. No entanto, essa&amp;nbsp;&amp;lt;br&amp;gt;taxa pode variar de acordo com a etnia das popula&amp;ccedil;&amp;otilde;es analisadas e os crit&amp;eacute;rios diagn&amp;oacute;sticos utilizados. Diante&amp;nbsp;&amp;lt;br&amp;gt;disso, independentemente da presen&amp;ccedil;a de fatores de risco, torna-se essencial a realiza&amp;ccedil;&amp;atilde;o do rastreamento&amp;nbsp;&amp;lt;br&amp;gt;universal em todas as gestantes. Essa abordagem busca prevenir poss&amp;iacute;veis complica&amp;ccedil;&amp;otilde;es perinatais e garantir&amp;nbsp;&amp;lt;br&amp;gt;uma melhor qualidade de sa&amp;uacute;de a longo prazo tanto para a m&amp;atilde;e quanto para o beb&amp;ecirc;. Al&amp;eacute;m disso, o rastreamento&amp;nbsp;&amp;lt;br&amp;gt;possibilita que os profissionais de sa&amp;uacute;de adotem medidas precoces para manter os n&amp;iacute;veis de glicose dentro&amp;nbsp;&amp;lt;br&amp;gt;dos par&amp;acirc;metros adequados. OBJETIVOS: Disseminar conhecimento sobre a relev&amp;acirc;ncia do rastreamento do&amp;nbsp;&amp;lt;br&amp;gt;diabetes gestacional, destacando seu impacto na sa&amp;uacute;de materno-fetal e a import&amp;acirc;ncia da detec&amp;ccedil;&amp;atilde;o precoce&amp;nbsp;&amp;lt;br&amp;gt;para a preven&amp;ccedil;&amp;atilde;o de complica&amp;ccedil;&amp;otilde;es. METODOLOGIA: Trata-se de uma revis&amp;atilde;o integrativa da literatura,&amp;nbsp;&amp;lt;br&amp;gt;incluindo os artigos publicados nos &amp;uacute;ltimos cinco anos (2019-2024), dispon&amp;iacute;veis em ingl&amp;ecirc;s e portugu&amp;ecirc;s, cuja&amp;nbsp;&amp;lt;br&amp;gt;abordagem permite reunir e sintetizar estudos relevantes sobre a import&amp;acirc;ncia do rastreamento do diabetes&amp;nbsp;&amp;lt;br&amp;gt;gestacional e seus impactos na sa&amp;uacute;de materno-fetal. Para a sele&amp;ccedil;&amp;atilde;o dos artigos, utilizou-se a base de dados&amp;nbsp;&amp;lt;br&amp;gt;PubMed, empregando os descritores &amp;ldquo;Pregnant woman&amp;rdquo; OR &amp;ldquo;Gestational diabetes&amp;rdquo; AND &amp;ldquo;Antenatals&amp;rdquo; AND&amp;nbsp;&amp;lt;br&amp;gt;&amp;ldquo;High risk&amp;rdquo;, combinados pelos operadores booleanos &amp;ldquo;AND&amp;rdquo; e &amp;ldquo;OR&amp;rdquo;. RESULTADOS: A identifica&amp;ccedil;&amp;atilde;o precoce do&amp;nbsp;&amp;lt;br&amp;gt;DG &amp;eacute; essencial para minimizar seus impactos adversos. Estudos demonstram que a hiperglicemia materna&amp;nbsp;&amp;lt;br&amp;gt;pode levar a consequ&amp;ecirc;ncias como macrossomia fetal, hipoglicemia neonatal, parto prematuro e maior risco de&amp;nbsp;&amp;lt;br&amp;gt;cesarianas. Al&amp;eacute;m disso, m&amp;atilde;es com DG apresentam maior probabilidade de desenvolver diabetes tipo 2 no&amp;nbsp;&amp;lt;br&amp;gt;futuro, enquanto os filhos dessas gesta&amp;ccedil;&amp;otilde;es t&amp;ecirc;m maior predisposi&amp;ccedil;&amp;atilde;o &amp;agrave; obesidade e resist&amp;ecirc;ncia &amp;agrave; insulina na&amp;nbsp;&amp;lt;br&amp;gt;vida adulta. CONCLUS&amp;Atilde;O: Portanto, o rastreamento universal do diabetes gestacional se mostra fundamental&amp;nbsp;&amp;lt;br&amp;gt;para garantir a sa&amp;uacute;de materno-fetal. Sua ado&amp;ccedil;&amp;atilde;o possibilita a interven&amp;ccedil;&amp;atilde;o precoce, reduzindo complica&amp;ccedil;&amp;otilde;es e&amp;nbsp;&amp;lt;br&amp;gt;promovendo um melhor progn&amp;oacute;stico para ambas as partes envolvidas. Pesquisas futuras devem continuar&amp;nbsp;&amp;lt;br&amp;gt;avaliando a efetividade dos crit&amp;eacute;rios diagn&amp;oacute;sticos e das estrat&amp;eacute;gias de manejo para aprimorar os cuidados&amp;nbsp;&amp;lt;br&amp;gt;oferecidos &amp;agrave;s gestantes.&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17247258</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17247258</dc:identifier>
+          <dc:publisher>Editora Humanize</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17247257</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>RASTREAMENTO DO DIABETES GESTACIONAL E IMPACTOS NA  SAÚDE MATERNO-FETAL: UMA REVISÃO DE LITERATURA</dc:title>
+          <dc:type>info:eu-repo/semantics/conferenceProceedings</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240964</identifier>
+        <datestamp>2025-10-01T22:15:47Z</datestamp>
+        <setSpec>user-seahi-publications-20</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Monday Richmond Efut (Ph.D)</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240964</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240964</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/seahi-publications-20/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240963</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Effect Of Forensic Accounting In Managing Corruption In The Nigerian Education Sector</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241788</identifier>
+        <datestamp>2025-10-01T09:50:01Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ladislav Gradečak, Ladgrad</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;SHA256 (Kvintni_Rezonantni_Krug_Nala_README.pdf) =&amp;lt;br&amp;gt;3d3395985196b3e36cc20b3e6600e49d90a4fdb155da9ecafccf0b486e0f2b2d&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Ovaj dokument opisuje filozofsku, tehničku i funkcionalnu strukturu tzv. Kvintnog rezonantnog kruga Nala, koji se koristi u arhitekturi X-CPUₙ kao sredstvo za rezonantnu obradu i refleksivno odlučivanje unutar svjesnoopažajnih jedinica (SOJₙ). Krug uključuje diferencirane faze aktivacije i stabilizacije te prijelaze temeljene na rezonantnim omjerima bez otkrivanja tehničkih uzoraka.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;📚 Napomena o jedinstvenosti:&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Ova konstrukcija:&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;ne pripada nijednoj poznatoj domeni (glazbenoj, mehaničkoj, AI),&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;već uvodi novi model rezonantne kognitivne arhitekture,&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;i prema trenutnom uvidu, nema objavljenog ekvivalenta u literaturi (IEEE, ACM,kognitivna znanost).&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Sve je autorsko i zasnovano na vlastitoj arhitekturi X-CPUₙ i filozofiji Xrealizma.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Nema kopiranja tuđeg rada &amp;mdash; ovo je nova sintetska ideja.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Nema kr&amp;scaron;enja licence ili plagijata&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;👧 Za&amp;scaron;to &amp;ldquo;Nala&amp;rdquo;?&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Naziv &amp;ldquo;Kvintni rezonantni krug Nala&amp;rdquo; dodijeljen je u čast stvaralačkom potencijalu i nadahnuću koje proizlazi iz najči&amp;scaron;će intencionalnosti &amp;ndash; simbolizirane kroz Nalu, dijete stvaratelja arhitekture. Time krug ne predstavlja samo tehnički koncept, već i živu spiralu odnosa, refleksije i budnosti. (LG 2014g.)&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;🔐 Licenca&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;📄 XREALISM&amp;reg; Interna Dokumentacija&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Distribucija bez pismene suglasnosti autora nije dopu&amp;scaron;tena.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Autor: Dr. Ladislav Gradečak, spec. psihijatrije, subspec. psihoterapije&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241788</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241788</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241787</dc:relation>
+          <dc:rights>info:eu-repo/semantics/restrictedAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Kvintni rezonantni krug Nala</dc:title>
+          <dc:type>info:eu-repo/semantics/lecture</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17117228</identifier>
+        <datestamp>2025-10-01T15:39:53Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>KAPLAN, Orhan Kemal</dc:creator>
+          <dc:creator>KAYA, Mustafa Göktuğ</dc:creator>
+          <dc:date>2025-09-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;The evolving technology, which has become popular recently along with the digitalized world, has brought about many integrations with the evolution of artificial intelligence. The resurgence of blockchain technology, which has resurfaced with cryptocurrencies, is one of these integrations that stands out. It is likely to observe acceleration, practicality, and, more importantly, secure progress in business processes as a result of the combination of the infrastructure used by artificial intelligence and the infrastructure of blockchain technology. Decision-makers in the economy are expected to involve artificial intelligence in the decisions they have made or will make with this technological integration. Blockchain technology is crucial not only for companies but also for all decision-makers in the economy in terms of providing decision-makers with a more secure progress and allowing high data-based artificial intelligence to create blocks that securely store this data in today's age. The study will provide insights into this integration and possible scenarios. It is believed that the combination of artificial intelligence with blockchain technology will pave the way for new business models, bring about new opportunities, and create more transparent and reliable business environments.&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17117228</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17117228</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17117227</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>JOURNAL OF INSTITUTE OF ECONOMIC DEVELOPMENT AND SOCIAL RESEARCHES, 9(38), 545-556, (2025-09-11)</dc:source>
+          <dc:title>The Evolution of Artificial Intelligence and Its Interaction with Blockchain</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17242389</identifier>
+        <datestamp>2025-10-01T10:55:20Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Shibah, Sami</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;BioExtract-AI is a groundbreaking theoretical framework designed for the high-precision extraction of bioactive compounds from plants and living organisms. By seamlessly integrating artificial intelligence (AI), leveraging Graph Convolutional Networks (GCNs) and Message Passing Neural Networks (MPNNs), with lipid-polymer hybrid nanocarriers and low-frequency molecular resonance, this framework achieves exceptional specificity and efficiency, predicting over 95% purity and 90% yield. Supported by rigorous mathematical models, high-performance computing (HPC) simulations, sensitivity analyses, and comparative benchmarking, BioExtract-AI outperforms conventional extraction methods in yield, purity, and sustainability. The closed-loop system, driven by real-time AI feedback, addresses limitations such as molecular degradation and environmental toxicity. With transformative applications in medicine (precision therapeutics), pharmacology (novel formulations), chemistry (green synthesis), and biology (functional genomics), BioExtract-AI is poised to redefine extraction science. A comprehensive validation roadmap, ethical considerations, and a focus on global health equity further enhance its visionary impact. This work is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) License.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17242389</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17242389</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17242387</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>A Theoretical Framework for High-Precision Extraction of Bioactive Compounds from Plants and Living Organisms Using AI-Driven Nanotechnological and Biophysical Mechanisms</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17179576</identifier>
+        <datestamp>2025-10-01T09:42:18Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>De Vasconcelos Silveira, Rachel</dc:creator>
+          <dc:creator>Chiari Gonçalves, Vanessa</dc:creator>
+          <dc:date>2025-09-30</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;O presente artigo objetiva analisar as mudan&amp;ccedil;as promovidas pelo Pacote Anticrime (Lei 13.964/2019) no Regime Disciplinar Diferenciado (RDD). Examina, ainda, o Relat&amp;oacute;rio de M&amp;eacute;rito 294/21 emitido pela Comiss&amp;atilde;o Interamericana de Direitos Humanos no caso Norambuena vs. Brasil, que analisa o RDD &amp;agrave; luz da Conven&amp;ccedil;&amp;atilde;o Americana sobre Direitos Humanos. Como problema de pesquisa, questiona: em que medida o instituto do RDD, tal como transformado pelo Pacote Anticrime, afastou-se dos par&amp;acirc;metros internacionais de priva&amp;ccedil;&amp;atilde;o de liberdade? Adota o m&amp;eacute;todo de abordagem indutivo e as t&amp;eacute;cnicas de pesquisa de revis&amp;atilde;o bibliogr&amp;aacute;fica e estudo de caso. Conclui que as mudan&amp;ccedil;as introduzidas pela nova lei intensificam o car&amp;aacute;ter neutralizador do RDD, transformando-o em verdadeira redoma de vidro, incompat&amp;iacute;vel com os par&amp;acirc;metros internacionais de priva&amp;ccedil;&amp;atilde;o de liberdade.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17179576</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17179576</dc:identifier>
+          <dc:language>por</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17179575</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Boletim IBCCRIM, 33(395), 31-34, (2025-09-30)</dc:source>
+          <dc:subject>Regime Disciplinar Diferenciado</dc:subject>
+          <dc:subject>Pacote Anticrime</dc:subject>
+          <dc:subject>Corte Interamericana de Direitos Humanos</dc:subject>
+          <dc:title>A redoma de vidro: o endurecimento do regime disciplinar diferenciado em face das alterações promovidas pelo Pacote Anticrime</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240113</identifier>
+        <datestamp>2025-10-01T06:06:41Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Fink, Nora</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p dir="ltr"&amp;gt;Dyslexia is a learning difference affecting the way individuals recognize, spell, and process written language. While supervised machine learning techniques have shown promise in identifying dyslexia markers, unsupervised methods offer an alternative viewpoint by allowing hidden structures to emerge from data without requiring explicit labels during clustering. This paper presents a comprehensive, multi-stage unsupervised analysis aimed at discerning characteristics of dyslexic and non-dyslexic writing samples. We explore a diverse set of 13 handwriting and text-based features&amp;mdash;including metrics for letter formation errors, baseline disruptions, spelling scores, and phonetic correctness&amp;mdash;and systematically apply and compare four clustering algorithms: K-Means, Agglomerative Clustering, DBSCAN, and HDBSCAN. We then evaluate each method internally using Silhouette Score and externally using Purity, Adjusted Rand Index (ARI), and V-Measure against known labels (dyslexic vs. non-dyslexic).&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Our data encompass 100 writing samples, evenly split between dyslexic and non-dyslexic participants. Results indicate that K-Means with k=2 clusters often achieves strong internal cohesion (Silhouette &amp;asymp; 0.445) and good external alignment (e.g., ARI up to 0.543&amp;ndash;0.772, depending on the feature subset). Agglomerative Clustering sometimes surpasses K-Means in ARI and Purity, although it can have a slightly lower Silhouette. DBSCAN and HDBSCAN are effective at discovering multiple clusters, with some runs achieving Purity of 0.90&amp;ndash;0.91, yet their Silhouette Scores are generally lower. Crucially, a feature subset comprised of (lfe_value, poc_value, ds_spelling_score, ds_percentage_corrections) raises ARI to 0.772 and Purity to 0.94, demonstrating the value of well-chosen variables.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;We include detailed tables of clustering performance and six figures illustrating the elbow method, silhouette analysis, parallel coordinates, pairwise distributions, and PCA visualizations. Our findings highlight the significance of unsupervised exploration in dyslexia-related research, shedding light on how various features&amp;mdash;and subsets of features&amp;mdash;can elucidate distinct patterns in writing behaviors.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240113</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240113</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240112</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>"An Unsupervised Approach to Distinguishing Dyslexic from Non-Dyslexic Writing Achieving up to 94% Purity: A Comprehensive Clustering Analysis with Feature Subset Evaluation   "</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239142</identifier>
+        <datestamp>2025-10-01T02:17:07Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>PINZON RUEDA, WILSON ALEXANDER</dc:creator>
+          <dc:creator>Wanumen Silva, Luis Felipe</dc:creator>
+          <dc:creator>Olarte Bustos, Fidel Andrés</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;div&amp;gt;Este archivo describe el comercio exterior de Finlandia seg&amp;uacute;n datos diponibles con detalle mensual desde 2001 01 hasta 2025 04&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Incluye importaciones, exportaciones; y cada una de ellas en tres tipos de datos,seg&amp;uacute;n la disponibilidad y unidades de la informaci&amp;oacute;n recopilada de trademap.org&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Flujo total, la suma de la masa f&amp;iacute;sica de las mercancias agragada en un mismo tipo de unidad.&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Valor Total,la suma en unidades de1.000 dolares corrientes de Estados Unidos de Am&amp;eacute;rica&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Valor Unitario, la division del valor total en le flujo total en la unidad disponible&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Es de anotar que las unidades de medicion peden cambiar entre periodos.&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;El c&amp;oacute;digo arancelario usado es de 4 cifras junto a la descripci&amp;oacute;n de la clasificaci&amp;oacute;n.&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;La hoja"A" contiene las convencines de color y de accino para cada una de las hojas&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;La hoja "0" entre las columnas "A hasta H" contine&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;A: Pa&amp;iacute;s&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;B: Rol del Pais importador, o exportador&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;C: Tipo: Variable de la que trata la fila segun la "unidad de medida" correspondiente&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;-Flujo Total: Volumen, masa, total de mercancias&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;-Valor total: Cantidad econ&amp;oacute;mica de la transacci&amp;oacute;n en miles de d&amp;oacute;llares corrientes de EUA, 1000 USDC&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;-Valor unitario: Promedio de d&amp;oacute;llares corrientes de EUA para una sola unidad de volumen o masa&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;D: C&amp;oacute;digo.2: Codificaci&amp;oacute;n arancelaria de 2 cifras&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;E: Arancel.2: Nombre del rengl&amp;oacute;n aracncelaria del "C&amp;oacute;digo.2"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;F: C&amp;oacute;digo.4: Codificaci&amp;oacute;n arancelaria de 4 cifras&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;G: Arancel.4: Nombre del rengl&amp;oacute;n aracncelaria del "C&amp;oacute;digo.4"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;H: Unidad de Medida de la Fila&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Columnas I-KN: Datos de transacciones comerciales segun el encabezado del a&amp;ntilde;o y mes, pe a&amp;ntilde;o 2005 mes 3 "2005-03"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Columnas KL a CAA: Estadisticas calculadas para cada grupo de meses o a&amp;ntilde;os y autocorrelacion y correlacion contar el incremento de tiempo&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Este trabajo es posible al proyecto de investigacion con recursos en especie de la Universidad Distrital "Francisco Jos&amp;eacute; de Caldas" llamado "Comercio Exterior 2002 a 2025"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;del Grupo de investigacion Arm&amp;oacute;nico por Wilson Alexander Pinz&amp;oacute;n Rueda, en el programa de Ingenier&amp;iacute;a de Producci&amp;oacute;n por Ciclos Proped&amp;eacute;iticos de la Facultad Tecnol&amp;oacute;gica&amp;lt;/div&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239142</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239142</dc:identifier>
+          <dc:language>spa</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239141</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>World Trade</dc:subject>
+          <dc:subject>Finlandia</dc:subject>
+          <dc:subject>Comercio Exterior</dc:subject>
+          <dc:subject>Importaciones</dc:subject>
+          <dc:subject>Exportaciones</dc:subject>
+          <dc:subject>Balanza Comercial</dc:subject>
+          <dc:subject>Ingeniería de Producción</dc:subject>
+          <dc:title>Finlandia. World Trade. Comercio Exterior. Importó, Exportó. Flujo Total, Valor Total, Valor Unitario</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239154</identifier>
+        <datestamp>2025-10-01T02:46:59Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Rodrigues, Daise de Oliveira</dc:creator>
+          <dc:creator>Vianna, Rachel de Souza</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;O design gr&amp;aacute;fico est&amp;aacute; cada vez mais presente em nosso cotidiano, tanto em materiais impressos quanto em ambientes digitais. N&amp;atilde;o apenas consumimos mais imagens, como tamb&amp;eacute;m nos tornamos, progressivamente, produtores de conte&amp;uacute;do visual. As novas tecnologias permitem que usu&amp;aacute;rios comuns criem p&amp;aacute;ginas na web, fa&amp;ccedil;am a diagrama&amp;ccedil;&amp;atilde;o de livros, projetem logotipos e produzam conte&amp;uacute;do para redes sociais. Embora haja um avan&amp;ccedil;o da automa&amp;ccedil;&amp;atilde;o, &amp;eacute; essencial que esse saber continue sendo um dom&amp;iacute;nio eminentemente humano. Nesse cen&amp;aacute;rio, em que vivemos imersos na comunica&amp;ccedil;&amp;atilde;o imag&amp;eacute;tica, &amp;eacute; fundamental ampliar a capacidade cr&amp;iacute;tica em rela&amp;ccedil;&amp;atilde;o a esse conte&amp;uacute;do. Por meio de exemplos pr&amp;aacute;ticos e de atividades de an&amp;aacute;lise e cria&amp;ccedil;&amp;atilde;o de imagens, o material inspira um olhar mais atento sobre a comunica&amp;ccedil;&amp;atilde;o visual. As propostas t&amp;ecirc;m como p&amp;uacute;blico-alvo estudantes dos &amp;uacute;ltimos anos do ensino fundamental e do ensino m&amp;eacute;dio, mas podem ser adaptadas para outros p&amp;uacute;blicos.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239154</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239154</dc:identifier>
+          <dc:identifier>isbn:978-65-01-70860-7</dc:identifier>
+          <dc:language>por</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239153</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Design gráfico</dc:subject>
+          <dc:subject>Educação</dc:subject>
+          <dc:subject>Tipografia</dc:subject>
+          <dc:title>Design na escola, tipografia para iniciantes</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241877</identifier>
+        <datestamp>2025-10-01T09:43:07Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>García Pedraza, Rubén</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;[In the future, technological mediation will become more important than social mediation, as long as&amp;nbsp;&amp;lt;br&amp;gt;humanity embraces our Cyborg Revolution. While many view the Cyborg Revolution as a&amp;nbsp;&amp;lt;br&amp;gt;threat to humanity, our interpretation is different: if humanity wishes to survive the AI&amp;nbsp;&amp;lt;br&amp;gt;Revolution, there is no alternative but the Cyborg Revolution. Otherwise, humanity will&amp;nbsp;&amp;lt;br&amp;gt;be lost forever. Humans will not be able to keep pace with the acceleration of AI, which is&amp;nbsp;&amp;lt;br&amp;gt;unfolding right now before their very eyes, in plain sight.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241877</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241877</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Ruben Garcia Pedraza</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241876</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Technological mediation</dc:subject>
+          <dc:subject>Cyborg Revolution</dc:subject>
+          <dc:title>65.Gnoseology, the Theory of Knowledge</dc:title>
+          <dc:type>info:eu-repo/semantics/bookPart</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246756</identifier>
+        <datestamp>2025-10-01T20:52:53Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Obende</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;CANADA 🇨🇦, AUSTRALIA 🇦🇺,UK 🇬🇧 WORK VISAS AVAILABLE CALL OR WHATSAPP MR PETER OBENDE ON ☎️(08143870581).&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246756</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246756</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17246755</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>CANADA 🇨🇦, AUSTRALIA 🇦🇺,UK 🇬🇧 WORK VISAS AVAILABLE CALL OR WHATSAPP MR PETER OBENDE ON ☎️(08143870581).</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240283</identifier>
+        <datestamp>2025-10-01T06:31:05Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Salimjonova Zilolaxon Salimjon qizi</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;Raqamli transformatsiya global iqtisodiy muhitda eksport faoliyatining samaradorligini oshirishda strategik&amp;lt;span&amp;gt;&amp;nbsp; &amp;lt;/span&amp;gt;omilga aylanmoqda. Ayniqsa, rivojlonyatgan davlatlarda, jumladan O&amp;lsquo;zbekiston, to&amp;lsquo;qmachilik sanoati eksporti iqtisodiy o&amp;lsquo;sishning muhim drayveri hisoblanadi. So&amp;lsquo;nggi yillarda O&amp;lsquo;zbekiston Respublikasi Prezidenti tomonidan qabul qilingan bir qator farmon va qarorlar, xususan, PQ- 5102-sonli qarori (2021 yil), to&amp;lsquo;qmachilik sanoatini raqamlashtirish va eksportini qo&amp;lsquo;llab-quvvatlashga qaratilgan. Ushbu maqolada to&amp;lsquo;qmachilik sanoati korxonalarining eksporti salohiyatini raqamli transformatsiya orqali boshqarish mexinizmalari, strategik yondashuvlar va ularning samaradorligi o&amp;lsquo;rganiladi. &amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240283</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240283</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240282</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>TO'QIMACHILIK SANOATI KORXONALARINING EKSPORT SALOHIYATINI RAQAMLI TRANSFORMATSIYA ASOSIDA BOSHQARISH</dc:title>
+          <dc:type>info:eu-repo/semantics/conferencePaper</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241155</identifier>
+        <datestamp>2025-10-01T08:14:44Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Дилшод Ахмедов</dc:creator>
+          <dc:date>2025-09-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;В статье рассмотрены особенности управления и контроля финансовыми ресурсами на примере АО&amp;lt;br&amp;gt;&amp;laquo;Узметкомбинат&amp;raquo; - одного из ведущих предприятий с государственной долей участия в Узбекистане. Представлен&amp;lt;br&amp;gt;анализ ключевых финансово-экономических показателей за 2020&amp;ndash;2024 годы, выявлены тенденции изменения&amp;lt;br&amp;gt;выручки, прибыли, структуры капитала и рентабельности. Особое внимание уделено оценке влияющих&amp;lt;br&amp;gt;факторов и существующих проблем в управлении финансовыми потоками. На основе результатов исследования&amp;lt;br&amp;gt;разработаны практические предложения по совершенствованию механизмов управления финансовыми&amp;lt;br&amp;gt;ресурсами для повышения эффективности и устойчивости предприятия&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241155</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241155</dc:identifier>
+          <dc:identifier>https://muhandislik-iqtisodiyot.uz/index.php/journal/article/view/1061</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241154</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>«Muhandislik va Iqtisodiyot» jurnali, 3(9), 7-13, (2025-09-01)</dc:source>
+          <dc:title>Анализ механизмов управления и контроля финансовыми ресурсами на предприятиях с государственной долей, на примере АО "Узметкомбинат".</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17238460</identifier>
+        <datestamp>2025-10-01T22:08:01Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Brent, Roger</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17238460</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17238460</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Scowcroft Institute of International Affairs</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17238459</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Muddy Waters Still Muddy</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239199</identifier>
+        <datestamp>2025-10-01T02:46:09Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Nóvoa Gomes Jaeger, Thomás</dc:creator>
+          <dc:creator>Scherlowski Leal David, Helena Maria</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Este e-book apresenta um roteiro pr&amp;aacute;tico para implementar e qualificar a teledermatologia como suporte remoto &amp;agrave; Aten&amp;ccedil;&amp;atilde;o Prim&amp;aacute;ria &amp;agrave; Sa&amp;uacute;de (APS). Inspirado em experi&amp;ecirc;ncias internacionais consolidadas, o material mostra como a teledermatologia pode acelerar o acesso, reduzir encaminhamentos desnecess&amp;aacute;rios, diminuir custos e promover aprendizado cont&amp;iacute;nuo para m&amp;eacute;dicos da APS, mantendo seguran&amp;ccedil;a e qualidade do cuidado.A estrutura em m&amp;oacute;dulos acompanha a jornada real do servi&amp;ccedil;o: a se&amp;ccedil;&amp;atilde;o "Introdu&amp;ccedil;&amp;atilde;o" contextualiza o modelo e suas evid&amp;ecirc;ncias; "Benef&amp;iacute;cios" quantificam ganhos cl&amp;iacute;nicos e organizacionais; "Barreiras e Solu&amp;ccedil;&amp;otilde;es" mapeiam entraves comuns (tecnologia, fluxo, capacita&amp;ccedil;&amp;atilde;o, privacidade) e como super&amp;aacute;-los. Em "Fluxo de Manejo", o leitor encontra passos operacionais, pap&amp;eacute;is e crit&amp;eacute;rios de prioriza&amp;ccedil;&amp;atilde;o. O m&amp;oacute;dulo "Teledermatologia, Telemedicina e Telessa&amp;uacute;de" diferencia conceitos e formatos (s&amp;iacute;ncrono vs. ass&amp;iacute;ncrono) e orienta a integra&amp;ccedil;&amp;atilde;o com o prontu&amp;aacute;rio e a rede de aten&amp;ccedil;&amp;atilde;o.A "Avalia&amp;ccedil;&amp;atilde;o dermatol&amp;oacute;gica" resume o racioc&amp;iacute;nio cl&amp;iacute;nico essencial para a decis&amp;atilde;o a dist&amp;acirc;ncia, enquanto "Rela&amp;ccedil;&amp;atilde;o m&amp;eacute;dico-paciente" traz boas pr&amp;aacute;ticas de comunica&amp;ccedil;&amp;atilde;o, consentimento e devolutiva. Por fim, "Aquisi&amp;ccedil;&amp;atilde;o de Imagens em Teledermatologia Ass&amp;iacute;ncrona" oferece um guia visual e objetivo para garantir qualidade fotogr&amp;aacute;fica suficiente para um parecer confi&amp;aacute;vel. Destinado a m&amp;eacute;dicos e gestores, este e-book entrega ferramentas aplic&amp;aacute;veis para iniciar, otimizar e sustentar um servi&amp;ccedil;o de teledermatologia com foco em valor.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239199</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239199</dc:identifier>
+          <dc:identifier>isbn:978-65-01-72254-2</dc:identifier>
+          <dc:language>por</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://www.bdtd.uerj.br:8443/bitstream/1/24517/2/Disserta%C3%A7%C3%A3o%20-%20Thom%C3%A1s%20N%C3%B3voa%20Gomes%20Jaeger%20-%202025%20-%20Completa.pdf</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239198</dc:relation>
+          <dc:rights>info:eu-repo/semantics/restrictedAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Telemedicine</dc:subject>
+          <dc:subject>Education, Medical</dc:subject>
+          <dc:subject>Physicians, Primary Care</dc:subject>
+          <dc:title>Manual de Práticas em Teledermatologia</dc:title>
+          <dc:type>info:eu-repo/semantics/book</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17207059</identifier>
+        <datestamp>2025-10-01T09:27:22Z</datestamp>
+        <setSpec>data-europa-eu</setSpec>
+        <setSpec>openaire_data</setSpec>
+        <setSpec>user-gogreen</setSpec>
+        <setSpec>user-eu</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>University of Amsterdam</dc:creator>
+          <dc:creator>The Courtald Institute of Art</dc:creator>
+          <dc:creator>HES-SO University of Applied Sciences and Arts Western Switzerland</dc:creator>
+          <dc:creator>École Normale Supérieure Paris-Saclay</dc:creator>
+          <dc:creator>University of Bologna</dc:creator>
+          <dc:creator>English Heritage</dc:creator>
+          <dc:creator>Norwegian Institute for Cultural Heritage Research</dc:creator>
+          <dc:creator>Jerzy Haber Institute of Catalysis and Surface Chemistry, Polish Academy of Sciences</dc:creator>
+          <dc:creator>Centre National de la Recherche Scientifique</dc:creator>
+          <dc:creator>Center for Cultural Heritage Technology</dc:creator>
+          <dc:creator>Rijksmuseum</dc:creator>
+          <dc:creator>Université Paris 1 Panthéon-Sorbonne</dc:creator>
+          <dc:date>2025-09-26</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This is the initial version of the bibliography for the GoGreen modules. To enhance usability, the file is organised into separate sheets corresponding to each module. Each sheet features filterable tabs, allowing users to sort resources by topic, resource type, and access level.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The bibliography inlcudes a diverse range of materials such as journal articles, case studies, books, videos, podcasts, and practical tools. An updated version will be released at the end of the project to incorporate the latest research and publications in the field of green conservation.&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17207059</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17207059</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/gogreen/</dc:relation>
+          <dc:relation>https://zenodo.org/communities/eu/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17207058</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Bibliography</dc:subject>
+          <dc:subject>Green Conservation</dc:subject>
+          <dc:subject>Conservation Education</dc:subject>
+          <dc:subject>Didactic Materials</dc:subject>
+          <dc:subject>Conservation Science Education</dc:subject>
+          <dc:subject>Training</dc:subject>
+          <dc:title>GoGreen Modules Bibliography (V1. 26/09/25)</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17238938</identifier>
+        <datestamp>2025-10-01T00:13:09Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>PINZON RUEDA, WILSON ALEXANDER</dc:creator>
+          <dc:creator>Olarte Bustos, Fidel Andrés</dc:creator>
+          <dc:creator>Sánchez Calderón, Rony Edson</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;div&amp;gt;Este archivo describe el comercio exterior de Italia seg&amp;uacute;n datos diponibles con detalle mensual desde 2001 01 hasta 2025 04&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Incluye importaciones, exportaciones; y cada una de ellas en tres tipos de datos,seg&amp;uacute;n la disponibilidad y unidades de la informaci&amp;oacute;n recopilada de trademap.org&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Flujo total, la suma de la masa f&amp;iacute;sica de las mercancias agragada en un mismo tipo de unidad.&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Valor Total,la suma en unidades de1.000 dolares corrientes de Estados Unidos de Am&amp;eacute;rica&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Valor Unitario, la division del valor total en le flujo total en la unidad disponible&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Es de anotar que las unidades de medicion peden cambiar entre periodos.&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;El c&amp;oacute;digo arancelario usado es de 4 cifras junto a la descripci&amp;oacute;n de la clasificaci&amp;oacute;n.&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;La hoja"A" contiene las convencines de color y de accino para cada una de las hojas&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;La hoja "0" entre las columnas "A hasta H" contine&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;A: Pa&amp;iacute;s&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;B: Rol del Pais importador, o exportador&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;C: Tipo: Variable de la que trata la fila segun la "unidad de medida" correspondiente&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;-Flujo Total: Volumen, masa, total de mercancias&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;-Valor total: Cantidad econ&amp;oacute;mica de la transacci&amp;oacute;n en miles de d&amp;oacute;llares corrientes de EUA, 1000 USDC&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;-Valor unitario: Promedio de d&amp;oacute;llares corrientes de EUA para una sola unidad de volumen o masa&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;D: C&amp;oacute;digo.2: Codificaci&amp;oacute;n arancelaria de 2 cifras&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;E: Arancel.2: Nombre del rengl&amp;oacute;n aracncelaria del "C&amp;oacute;digo.2"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;F: C&amp;oacute;digo.4: Codificaci&amp;oacute;n arancelaria de 4 cifras&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;G: Arancel.4: Nombre del rengl&amp;oacute;n aracncelaria del "C&amp;oacute;digo.4"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;H: Unidad de Medida de la Fila&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Columnas I-KN: Datos de transacciones comerciales segun el encabezado del a&amp;ntilde;o y mes, pe a&amp;ntilde;o 2005 mes 3 "2005-03"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Columnas KL a CAA: Estadisticas calculadas para cada grupo de meses o a&amp;ntilde;os y autocorrelacion y correlacion contar el incremento de tiempo&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;&amp;nbsp;&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;Este trabajo es posible al proyecto de investigacion con recursos en especie de la Universidad Distrital "Francisco Jos&amp;eacute; de Caldas" llamado "Comercio Exterior 2002 a 2025"&amp;lt;/div&amp;gt;
+&amp;lt;div&amp;gt;del Grupo de investigacion Arm&amp;oacute;nico por Wilson Alexander Pinz&amp;oacute;n Rueda, en el programa de Ingenier&amp;iacute;a de Producci&amp;oacute;n por Ciclos Proped&amp;eacute;iticos de la Facultad Tecnol&amp;oacute;gica&amp;lt;/div&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17238938</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17238938</dc:identifier>
+          <dc:language>spa</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17238937</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>World Trade</dc:subject>
+          <dc:subject>Italia</dc:subject>
+          <dc:subject>Comercio Exterior</dc:subject>
+          <dc:subject>Balanza Comercial</dc:subject>
+          <dc:subject>Exportaciones</dc:subject>
+          <dc:subject>Importaciones</dc:subject>
+          <dc:subject>Ingeniería de Producción</dc:subject>
+          <dc:title>Italia. World Trade. Comercio Exterior. Exportó. Flujo Total, Valor Total, Valor Unitario</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246995</identifier>
+        <datestamp>2025-10-01T21:36:06Z</datestamp>
+        <setSpec>user-dockstore</setSpec>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>fabio-cunial</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;h1&amp;gt;callset_integration_phase2&amp;lt;/h1&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246995</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246995</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://dockstore.org/aliases/workflow-versions/10.5281-zenodo.17246995</dc:relation>
+          <dc:relation>https://dockstore.org/workflows/github.com/fabio-cunial/callset_integration_phase2/BenchCohortSamplesBetaBinomial:string</dc:relation>
+          <dc:relation>https://dockstore.org/api/ga4gh/trs/v2/tools/%23workflow%2Fgithub.com%2Ffabio-cunial%2Fcallset_integration_phase2%2FBenchCohortSamplesBetaBinomial/versions/string/PLAIN-WDL/descriptor/BenchCohortSamplesBetaBinomial.wdl</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dockstore/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17128409</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>github.com/fabio-cunial/callset_integration_phase2/BenchCohortSamplesBetaBinomial</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17245847</identifier>
+        <datestamp>2025-10-01T17:46:02Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Anonymous</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Supplementary materials for the revisions of a paper submitted for publication. Authors' names will be published after completion of double-blind peer review.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17245847</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17245847</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17244253</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Supporting materials: Vector-Based Analysis of Phonetic Iconicity in Spatial Dimension Adjectives in Yunnan Minority Languages Anonymous</dc:title>
+          <dc:type>info:eu-repo/semantics/review</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17244254</identifier>
+        <datestamp>2025-10-01T17:38:26Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Anonymous</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Supplementary materials for the revisions of a paper submitted for publication. Authors' names will be published after completion of double-blind peer review.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17244254</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17244254</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17244253</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Supporting materials: Vector-Based Analysis of Phonetic Iconicity in Spatial Dimension Adjectives in Yunnan Minority Languages Anonymous</dc:title>
+          <dc:type>info:eu-repo/semantics/review</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17154012</identifier>
+        <datestamp>2025-10-01T02:01:20Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Song, Yang</dc:creator>
+          <dc:creator>Johan, Lindgren</dc:creator>
+          <dc:date>2025-09-18</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;The rarity of preserved soft tissues in the fossil record has limited our understanding of the life appearance of extinct vertebrates. However, through examination of various osteological features and comparisons with extant ecomorphological analogues, we can predict some of the external characteristics of ancient taxa. Specifically, for the &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;Cretaceous &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;mosasaurians (a group of seagoing squamates), &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;extant &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;sharks serve as suitable modern analogues because of their comparable caudal vertebral morphologies and ecologies. &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;In this study, we &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;build a novel framework by combining&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; two-block partial least squares (2B-PLS) regression analysis &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;and&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; geometric morphometrics to investigate the relationship between tail fin &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;shape&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; and the underlying&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; musculoskeletal morphology in sharks and mosasaurians&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;. Our analysis reveals a &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;strong &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;correlation between the &amp;lsquo;tail fin&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; expanded soft tissue&amp;rsquo;&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; (TFEST) and shape of the associated caudal skeleton/musculatur&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;e&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;. Moreover, &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;the &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;covariation&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; pattern&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt; between these two &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;structures&amp;lt;/span&amp;gt; &amp;lt;span lang="EN-US"&amp;gt;is &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;remarkably similar &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;in sharks and &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;mosasaur&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;ian&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;s. &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;Based on these findings&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;, we then develop a predictive model that reconstructs the tail fin in mosasaurian taxa without known soft tissues. &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;Our model indicates that all hydropedal forms possessed a bilobed, hypocercal (downturned) fluke, while plesiopedal species lacked a well-developed fleshy dorsal lobe. The variation in fluke morphologies between the four different evolutionary linages of derived mosasaurians (mosasaurines, halisaurines, &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;plioplatecarpines&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;, and tylosaurines) suggests multiple independent origins of a bilobed tail fin. This study thus highlights the complexity of aquatic adaptations in mosasaurians, and demonstrates the utility of predictive models when reconstructing the life appearance of extinct animals.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17154012</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17154012</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17154011</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Convergence in aquatic locomotion: reconstructing mosasaurian (Squamata: Mosasauria) tail fins from osteological correlates and covariation with extant sharks</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241436</identifier>
+        <datestamp>2025-10-01T08:48:51Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Salehi Sarbijan, Morteza</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span&amp;gt;The role of oil shocks as factors in economic growth of a country is important. With little reflection on the Iran economic structure and other major oil exporter countries that have a strong bond to the proceeds of oil sales&amp;lt;span dir="RTL" lang="AR-SA"&amp;gt;، &amp;lt;/span&amp;gt;this is a strong suspicion that the origin of the oil shock is caused by economic shocks. Purpose of this article is determining and solving of Iran cycles and effect of oil price fluctuation on these cycles using Markov switching model. In line with the main objective of research, extracting of oil price shocks by using Markov switching model and estimation long run relation by using the pattern accumulation Johansen Juselius estimated by using of quarterly data 1988(1) - 2008(2). The results suggest that hypothesis of symmetry of positive and negative oil shocks on production have been rejected. So we can infer that the effects of negative and positive shocks on production are different.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241436</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241436</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>International Journal of Management, Accounting and Economics</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241435</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>International Journal of Management, Accounting and Economics, 1(2), 113-125, (2025-10-01)</dc:source>
+          <dc:subject>Oil Price Shocks</dc:subject>
+          <dc:subject>Gross Domestic Product</dc:subject>
+          <dc:subject>Markov Switching Model</dc:subject>
+          <dc:subject>Johansen Juselius</dc:subject>
+          <dc:subject>Iran</dc:subject>
+          <dc:title>Asymmetric Effects of Oil Price Shocks on Gross Domestic Product in Iran Using the Markov Switching Model</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17242045</identifier>
+        <datestamp>2025-10-01T10:13:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ryan, Niamh</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Please find attached a zip folder which contains the R scripts for the 4 completed models leading to the metasummary of results and basis for heatmap and l spline plots. Publication is being submitted awaiting review .&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17242045</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17242045</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17242044</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Pre- and postnatal maternal psychological distress and the metabolomic profile of human milk. R script analytic codes and scripts.</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:16964326</identifier>
+        <datestamp>2025-10-01T00:03:01Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Zeneli, Myrto</dc:creator>
+          <dc:creator>González Pardo, Aurelio Jose</dc:creator>
+          <dc:creator>Denk, Thorsten</dc:creator>
+          <dc:creator>Datas, Alejandro</dc:creator>
+          <dc:date>2025-08-27</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;We introduce a conceptual solar-powered latent heat thermophotovoltaic (TPV) battery coupled with beam-down concentrated solar optics for ultra-high temperature (~1157&amp;lt;sup&amp;gt;o&amp;lt;/sup&amp;gt;C) energy storage and conversion. Designed with a modular architecture, the system allows for scalability and flexibility, enabling configurations that meet diverse energy demands. Operating in four distinct modes &amp;mdash; charging, discharging, simultaneous charging/discharging, and storage &amp;mdash; the system addresses critical challenges associated with modular solar thermal power systems. Minimizing lateral heat and solar-aperture re-emission losses, and selecting TPV cells with bandgaps tailored to the emitter temperature are key elements for an optimized system efficiency. Furthermore, the system's dimensions significantly influence the optical, thermal and conversion performance, affecting radiation distribution, thermal insulation losses, and overall efficiency. Through a multi-physics analysis, the proposed concept seems promising in terms of several metrics, including round-trip efficiency and charging/discharging times, paving, thus, the way as a competitive solution for next-generation solar applications.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.16964326</dc:identifier>
+          <dc:identifier>oai:zenodo.org:16964326</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.16964325</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:rights>Apache License 2.0</dc:rights>
+          <dc:rights>http://www.apache.org/licenses/LICENSE-2.0</dc:rights>
+          <dc:subject>Latent heat thermophotovoltaic battery</dc:subject>
+          <dc:subject>Concentrated solar power</dc:subject>
+          <dc:subject>silicon alloys</dc:subject>
+          <dc:subject>ultra-high temperature energy storage and conversion</dc:subject>
+          <dc:subject>optical-thermal-electrical modelling</dc:subject>
+          <dc:subject>high temperature thermal emitters</dc:subject>
+          <dc:title>A dispatchable latent heat solar thermophotovoltaic battery</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17245607</identifier>
+        <datestamp>2025-10-01T17:23:30Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Arnold, Jason</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;We provide a proof for the absolute convergence of the phase space cluster expansion for a lattice-regularized Yang-Mills theory with a compact, simple Lie group. The theory&amp;lt;br&amp;gt;is mapped to a statistical mechanical system of interacting polymers, and we prove convergence&amp;lt;br&amp;gt;for sufficiently small bare couplings using the Koteck&amp;yacute;-Preiss criterion. The core of the proof is&amp;lt;br&amp;gt;a combinatorial bound on the sum over all Feynman diagram topologies, which circumvents the&amp;lt;br&amp;gt;factorial growth of naive perturbation theory. As a result, and under a standard assumption of&amp;lt;br&amp;gt;vacuum stability, we establish uniform bounds on the connected Schwinger functions, controlled&amp;lt;br&amp;gt;by a weighted norm on the space of continuum action functionals. This result provides a key&amp;lt;br&amp;gt;analytic tool for the non-perturbative construction of the quantum theory.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17245607</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17245607</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245606</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Yang-Mills Theory</dc:subject>
+          <dc:subject>Quantum Field Theory</dc:subject>
+          <dc:subject>Constructive Quantum Field Theory</dc:subject>
+          <dc:subject>Renormalization Group</dc:subject>
+          <dc:subject>Mathematical Physics</dc:subject>
+          <dc:subject>Theoretical Physics</dc:subject>
+          <dc:subject>Gauge Theory</dc:subject>
+          <dc:title>Convergence Of The Phase Space Cluster Expansion For Lattice Yang-Mills Theory</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:16364107</identifier>
+        <datestamp>2025-10-01T09:23:11Z</datestamp>
+        <setSpec>user-wooc2025</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:contributor>Heibi, Ivan</dc:contributor>
+          <dc:contributor>Di Giambattista, Chiara</dc:contributor>
+          <dc:contributor>Peroni, Silvio</dc:contributor>
+          <dc:creator>Bartlewski, Julia</dc:creator>
+          <dc:creator>Broschinski, Christoph</dc:creator>
+          <dc:creator>Deinzer, Gernot</dc:creator>
+          <dc:creator>Lang, Cornelia</dc:creator>
+          <dc:creator>Pieper, Dirk</dc:creator>
+          <dc:creator>Schweighofer, Bianca</dc:creator>
+          <dc:creator>Sippl, Colin</dc:creator>
+          <dc:creator>Stein, Lisa-Marie</dc:creator>
+          <dc:creator>Wagner, Alexander</dc:creator>
+          <dc:creator>Weisheit, Silke</dc:creator>
+          <dc:date>2025-10</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This paper was presented at the &amp;lt;strong&amp;gt;Workshop on Open Citations and Open Scholarly Metadata (WOOC 2025)&amp;lt;/strong&amp;gt;, held in Bologna on &amp;lt;strong&amp;gt;28&amp;ndash;29 May 2025&amp;lt;/strong&amp;gt;. It is included in the official workshop proceedings and contributes to ongoing discussions around open infrastructures, citation data, and scholarly metadata interoperability.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.16364107</dc:identifier>
+          <dc:identifier>oai:zenodo.org:16364107</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/wooc2025/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.16364106</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>WOOC-2025, Workshop on Open Citations &amp; Open Scholarly Metadata 2025, Bologna, Italy, 28-29 May, 2025</dc:source>
+          <dc:title>Cost for research – how cost data of research can be included in open metadata to be reused and evaluated</dc:title>
+          <dc:type>info:eu-repo/semantics/conferenceProceedings</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240979</identifier>
+        <datestamp>2025-10-01T22:07:27Z</datestamp>
+        <setSpec>user-seahi-publications-20</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Obi-Obiorah, Hilda Uche</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240979</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240979</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/seahi-publications-20/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240978</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Rule Of Law And Administrative Discretion In Nigeria: A Jurisprudential And Comparative Appraisal</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240891</identifier>
+        <datestamp>2025-10-01T07:40:47Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Thomas Hitch</dc:creator>
+          <dc:creator>tclavel</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Updated for POCPu&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240891</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240891</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/thh32/Protologger/tree/1.1</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.4068096</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>thh32/Protologger: V1.1</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:16367023</identifier>
+        <datestamp>2025-10-01T09:31:40Z</datestamp>
+        <setSpec>user-wooc2025</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:contributor>Heibi, Ivan</dc:contributor>
+          <dc:contributor>Di Giambattista, Chiara</dc:contributor>
+          <dc:contributor>Peroni, Silvio</dc:contributor>
+          <dc:creator>Duran-Silva, Nicolau</dc:creator>
+          <dc:creator>Accuosto, Pablo</dc:creator>
+          <dc:creator>Grimau, Berta</dc:creator>
+          <dc:creator>Bovenzi, Nicandro</dc:creator>
+          <dc:creator>Przybyła, Piotr</dc:creator>
+          <dc:creator>Saggion, Horacio</dc:creator>
+          <dc:date>2025-10</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This paper was presented at the &amp;lt;strong&amp;gt;Workshop on Open Citations and Open Scholarly Metadata (WOOC 2025)&amp;lt;/strong&amp;gt;, held in Bologna on &amp;lt;strong&amp;gt;28&amp;ndash;29 May 2025&amp;lt;/strong&amp;gt;. It is included in the official workshop proceedings and contributes to ongoing discussions around open infrastructures, citation data, and scholarly metadata interoperability.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.16367023</dc:identifier>
+          <dc:identifier>oai:zenodo.org:16367023</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/wooc2025/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.16367022</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>WOOC-2025, Workshop on Open Citations &amp; Open Scholarly Metadata 2025, Bologna, Italy, 28-29 May, 2025</dc:source>
+          <dc:title>Heterogeneous affiliation metadata enrichment with AffilGood</dc:title>
+          <dc:type>info:eu-repo/semantics/conferenceProceedings</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17116814</identifier>
+        <datestamp>2025-10-01T15:45:37Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Kirchhoff, Jan</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This dataset contains an anonymized, publication-ready Excel table summarizing stakeholder interviews (n=17) on economic frameworks and pricing models for AI-enabled diagnostic decision support systems (DDSS) in healthcare. The sample covers clinical and non-clinical decision makers across Germany, Austria, and Switzerland (DACH). The table preserves the original structure used in the manuscript. Identifying details have been minimized in accordance with GDPR and ethical safeguards. This dataset supports the manuscript &amp;ldquo;Economic Frameworks for AI in Diagnostics: A Qualitative Study of Stakeholder Perspectives.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17116814</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17116814</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17116813</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Interview-Based Stakeholder Data for Pricing Diagnostic AI Decision Support Systems</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17243513</identifier>
+        <datestamp>2025-10-01T13:04:01Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Stepperud-Antonsen, Amalie</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This paper proposes a unifying scaffold for conditions usually treated as unrelated&amp;mdash;MS, ME/CFS, EDS/CCI, migraine, IBS, endometriosis, autism, Alzheimer&amp;rsquo;s, and trauma syndromes. Across them recur the same signatures: impaired glymphatic/CSF clearance, pressure fluctuations from structure or hormones, autonomic drift (sleep/orthostasis), and network &amp;ldquo;hyperprecision&amp;rdquo; in predictive processing. The model ties these together as flow&amp;ndash;pressure&amp;ndash;prediction dynamics, with falsifiable biomarkers (DTI-ALPS, perivascular-space burden, phase-contrast CSF flow, HRV entropy) and clean experimental designs. Rather than offer cures, it reframes chronic &amp;ldquo;mystery illnesses&amp;rdquo; as different bottlenecks on a shared skeleton&amp;mdash;testable, mechanistic, and open to falsification.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17243513</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17243513</dc:identifier>
+          <dc:identifier>other:https://leathepolymath.com/theories</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17243512</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>glymphatic system; cerebrospinal fluid; intracranial pressure; craniocervical instability; Chiari malformation; multiple sclerosis; chronic fatigue syndrome; Ehlers-Danlos syndrome; migraine; endometriosis; irritable bowel syndrome; Alzheimer's disease; autism; trauma; predictive processing; autonomic dysfunction; sleep; hyperprecision</dc:subject>
+          <dc:title>Flow, Pressure, and Prediction: A Unifying Hypothesis Linking CSF–Glymphatic Dynamics, Autonomic Drift, and Network Hyperprecision Across Chronic Syndromes</dc:title>
+          <dc:type>info:eu-repo/semantics/preprint</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17238947</identifier>
+        <datestamp>2025-10-01T00:20:46Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>rpauly18</dc:creator>
+          <dc:creator>ssolson</dc:creator>
+          <dc:creator>Katherine Klise</dc:creator>
+          <dc:creator>Kelley Ruehl</dc:creator>
+          <dc:creator>James McVey</dc:creator>
+          <dc:creator>Adam Keester</dc:creator>
+          <dc:creator>Chris-Ivanov</dc:creator>
+          <dc:creator>Ryan Coe</dc:creator>
+          <dc:creator>Carlos A. Michelén Ströfer</dc:creator>
+          <dc:creator>Bax</dc:creator>
+          <dc:creator>Matthew Boyd</dc:creator>
+          <dc:creator>Emily Browning</dc:creator>
+          <dc:creator>Andrew Simms</dc:creator>
+          <dc:creator>Mark Bruggemann</dc:creator>
+          <dc:creator>Calum Kenny</dc:creator>
+          <dc:creator>aidanbharath</dc:creator>
+          <dc:creator>Cesar</dc:creator>
+          <dc:creator>Dylan Mayes</dc:creator>
+          <dc:creator>Maxwell Levin</dc:creator>
+          <dc:creator>Sean Pluemer</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;h1&amp;gt;MHKiT v1.0.0&amp;lt;/h1&amp;gt;
+&amp;lt;h2&amp;gt;New Features&amp;lt;/h2&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Sound Exposure Level by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/388&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add discharge function to MHKiT by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/385&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;h2&amp;gt;Functionality enhancements&amp;lt;/h2&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Fix for corrupted Nortek files by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/372&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Update integral length scale function by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/376&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fix ever-changing RDI RiverPro depth bin ranges by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/378&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Allow clean functions to handle _avg variables by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/377&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;IEC TS 62600 updates by @akeeste in https://github.com/MHKiT-Software/MHKiT-Python/pull/382&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;MLER explanation updates/corrections by @rgcoe in https://github.com/MHKiT-Software/MHKiT-Python/pull/393&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Improve Nortek2 index file creator functions by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/397&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Read Sentinel V specific data packets by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/396&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Short list of VMDAS updates by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/405&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Allow user to specify universal Kolmogorov constant for TKE dissipation rate function by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/406&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Nortek Dual Profile Dataset Rotation by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/414&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;h2&amp;gt;Source code improvements&amp;lt;/h2&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Lint Tidal by @ssolson in https://github.com/MHKiT-Software/MHKiT-Python/pull/386&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Lint river module by @ssolson in https://github.com/MHKiT-Software/MHKiT-Python/pull/389&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Lint hindcast by @ssolson in https://github.com/MHKiT-Software/MHKiT-Python/pull/398&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Modernize Package Configuration by @ssolson in https://github.com/MHKiT-Software/MHKiT-Python/pull/400&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Configure specific warnings by @ssolson in https://github.com/MHKiT-Software/MHKiT-Python/pull/401&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;h2&amp;gt;Bug fixes&amp;lt;/h2&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Avoid failing to scan very large files by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/371&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Acoustics SPL bugfix by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/379&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;DOLfYN/RDI: Set  &amp;lt;code&amp;gt;fs&amp;lt;/code&amp;gt; to NaN when typical calculation methods yield error (#408) by @simmsa in https://github.com/MHKiT-Software/MHKiT-Python/pull/409&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;h2&amp;gt;Testing and Continuous Integration Updates&amp;lt;/h2&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Fix Jupyter Notebook tests running Python 3.13 by @ssolson in https://github.com/MHKiT-Software/MHKiT-Python/pull/380&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;CI Test Clean Up: Mock USGS, Acoustic Tolerances by @ssolson in https://github.com/MHKiT-Software/MHKiT-Python/pull/404&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Speed up tests with concurrency checks to prevent duplicate workflows on PRs from develop into main or from main into develop by @akeeste&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Define MPLBACKEND to decrease intermittent matplotlib errors in tests by @akeeste&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;h2&amp;gt;Documentation and Examples&amp;lt;/h2&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Add WEC-Sim power performance example  by @akeeste in https://github.com/MHKiT-Software/MHKiT-Python/pull/395&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Update dolfyn function docstrings and associated notebooks by @jmcvey3 in https://github.com/MHKiT-Software/MHKiT-Python/pull/412&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Update examples by @akeeste in https://github.com/MHKiT-Software/MHKiT-Python/pull/417&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Update installation instructions in README.md by @akeeste&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Adjust acoustics test tolerances by @akeeste in https://github.com/MHKiT-Software/MHKiT-Python/pull/420&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Full Changelog&amp;lt;/strong&amp;gt;: https://github.com/MHKiT-Software/MHKiT-Python/compare/v0.9.0...v1.0.0&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17238947</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17238947</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/MHKiT-Software/MHKiT-Python/tree/v1.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.3924683</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>BSD 3-Clause "New" or "Revised" License</dc:rights>
+          <dc:rights>https://opensource.org/licenses/BSD-3-Clause</dc:rights>
+          <dc:title>MHKiT-Software/MHKiT-Python: v1.0.0</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:12779898</identifier>
+        <datestamp>2025-10-01T10:29:46Z</datestamp>
+        <setSpec>user-mebiosys</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Zálešák, Martin</dc:creator>
+          <dc:creator>Klimeš, Lubomír</dc:creator>
+          <dc:creator>Charvát, Pavel</dc:creator>
+          <dc:creator>Špiláček, Michal</dc:creator>
+          <dc:date>2024-05-24</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;In the design of heat exchangers (HXs), an obvious effort is to maximise the heat transfer efficiency and performance while keeping the dimensions and costs of HXs as low as possible. Extended surfaces are a common technique for heat transfer enhancement, leading to an enlarged surface for the interaction of heat transfer fluids. Fins represent the most frequent extended surfaces used in the HX design. In the past, the shape of fins used in HXs was rather simple due to the limited capabilities of the available production technology. However, the rapid development of additive manufacturing (AM) and 3D printing has opened new possibilities in design and production. The AM allows for the production of HXs comprising heat transfer surfaces with a complex topology, which can possess a very high surface-to-volume ratio. In this respect, triply periodic minimal surfaces (TPMS) seem to be very promising. Gyroids and lidinoids are typical examples of such TPMS. Computer simulations are a common approach in the design of HXs. Simulations of HXs with such complex surfaces are, however, challenging. In the case of computational fluid dynamics (CFD) tools, the necessary input is the computational mesh, which is closely related to the domain geometry. Nonetheless, the creation of the domain geometry adopting TMPS is rather demanding as TMPS are defined by implicit mathematical relationships and standard computer-aided design (CAD) modellers cannot be utilised for this purpose. The study therefore presents an assessment and comparison of available computer tools for the implicit modelling and preparation of the TPMS-based geometry with implicit modelling. The results indicate that both commercial as well open-source tools exist for this purpose, enabling different levels of flexibility and user-friendliness.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.12779898</dc:identifier>
+          <dc:identifier>oai:zenodo.org:12779898</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.3303/CET24114039</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.15082407</dc:relation>
+          <dc:relation>https://zenodo.org/communities/mebiosys/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.12779897</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Implicit modelling</dc:subject>
+          <dc:subject>Additive manufacturing</dc:subject>
+          <dc:subject>Intricate geometry</dc:subject>
+          <dc:subject>Triply periodic minimal surfaces</dc:subject>
+          <dc:title>Complex 3D-printed heat transfer surfaces: An assessment and comparison of tools for implicit geometry modelling</dc:title>
+          <dc:type>info:eu-repo/semantics/preprint</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17245922</identifier>
+        <datestamp>2025-10-01T18:47:42Z</datestamp>
+        <setSpec>user-biosyslit</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Pellegrini, Marco O. O.</dc:creator>
+          <dc:creator>Cornejo, Xavier</dc:creator>
+          <dc:creator>Morais, Isa Lucia De</dc:creator>
+          <dc:creator>De Almeida, Rafael F.</dc:creator>
+          <dc:creator>Michelan, Thaisa S.</dc:creator>
+          <dc:date>2025-09-25</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;&amp;lt;i&amp;gt;Commelina obliqua&amp;lt;/i&amp;gt; Vahl&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Figs 10&amp;ndash;11; Table 3&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina obliqua&amp;lt;/i&amp;gt; Vahl (Vahl 1806: 172). &amp;ndash; &amp;lt;i&amp;gt;Commelina erecta&amp;lt;/i&amp;gt; var. &amp;lt;i&amp;gt;obliqua&amp;lt;/i&amp;gt; (Vahl) C.B.Clarke (Clarke 1881: 181).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelinopsis glabrata&amp;lt;/i&amp;gt; D.R.Hunt (Hunt 1981: 195). &amp;ndash; &amp;lt;i&amp;gt;Commelina rufipes&amp;lt;/i&amp;gt; var. &amp;lt;i&amp;gt;glabrata&amp;lt;/i&amp;gt; (D.R.Hunt) Faden &amp;amp; D.R.Hunt (Faden &amp;amp; Hunt 1987: 122). &amp;ndash; &amp;lt;b&amp;gt;Type:&amp;lt;/b&amp;gt; TRINIDAD AND TOBAGO &amp;ndash; &amp;lt;b&amp;gt;Trinidad&amp;lt;/b&amp;gt; &amp;bull; Irois Forest district under cacao trees in quantities; 25 Jan. 1928; fl., fr.; &amp;lt;i&amp;gt;W. E. Broadway 6716&amp;lt;/i&amp;gt;; holotype: K [K000363259]!; isotype: BM [BM000938214]!. &amp;lt;b&amp;gt;Syn&amp;lt;/b&amp;gt;. &amp;lt;b&amp;gt;nov&amp;lt;/b&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Tradescantia portoricensis&amp;lt;/i&amp;gt; Bello (Bello 1883: 122). &amp;ndash; &amp;lt;b&amp;gt;Type:&amp;lt;/b&amp;gt; PUERTO RICO &amp;bull; Dorado forest; 28 Mar. 1966; fl., fr.; &amp;lt;i&amp;gt;R. O. Woodbury s.n.&amp;lt;/i&amp;gt;; neotype: UPR [UPR no. 06057]!, designated by Santiago-Valent&amp;iacute;n &amp;lt;i&amp;gt;et al.&amp;lt;/i&amp;gt; (2015). &amp;lt;b&amp;gt;Syn&amp;lt;/b&amp;gt;. &amp;lt;b&amp;gt;nov&amp;lt;/b&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Etymology&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;From the Latin ʻ &amp;lt;i&amp;gt;obl&amp;imacr;qua&amp;lt;/i&amp;gt; ʼ (meaning ʻslanting, awry, obliqueʼ), in reference to its oblique and asymmetrical leaf-blade base.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Type material&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;COUNTRY UNKNOWN &amp;bull; s.loc., cultivated in France, ex Horto Celsii; s.dat.; fl.; &amp;lt;i&amp;gt;Ventenat s.n.&amp;lt;/i&amp;gt;; lectotype: C [C10009563]!, designated by Hunt (1994).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Selected material examined&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;North America&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;MEXICO &amp;ndash; &amp;lt;b&amp;gt;Oaxaca&amp;lt;/b&amp;gt; &amp;bull; Itsmo de Tehuantepec, Juchit&amp;aacute;n de Zaragoza, La Ventosa; 16 May 2014; fl.; &amp;lt;i&amp;gt;F. S&amp;aacute;nchez L. &amp;amp; P. Trujillo V. 815&amp;lt;/i&amp;gt;; MEXU, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;West Indies&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;CUBA &amp;ndash; &amp;lt;b&amp;gt;Oriente&amp;lt;/b&amp;gt; &amp;bull; Sierra de Cristal, banks of Lebisa River; 27 Dec. 1955; fl.; &amp;lt;i&amp;gt;A.H. Liogier &amp;amp; M. L&amp;oacute;pez Figueiras 4618&amp;lt;/i&amp;gt;; MO, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;DOMINICAN REPUBLIC &amp;ndash; &amp;lt;b&amp;gt;Saman&amp;aacute;&amp;lt;/b&amp;gt; &amp;bull; La Vaca, N of Los Cacaos, Saman&amp;aacute; Peninsula; 15 Mar. 1969; fl., fr.; &amp;lt;i&amp;gt;A.H. Liogier 14417&amp;lt;/i&amp;gt;; MO, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;GRENADA &amp;ndash; &amp;lt;b&amp;gt;Saint George&amp;lt;/b&amp;gt; &amp;bull; Mt. Gilbert, NE of Mt. Maitland; 4&amp;ndash;10 Mar. 1979; fl., fr.; &amp;lt;i&amp;gt;R.A. Howard &amp;amp; E.S. Howard 18794&amp;lt;/i&amp;gt;; NY.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;PUERTO RICO &amp;ndash; &amp;lt;b&amp;gt;Utuado&amp;lt;/b&amp;gt; &amp;bull; Bo. Don Alonzo; 9 Jan. 1999; fl.; &amp;lt;i&amp;gt;P. Acevedo-Rodr&amp;iacute;guez 10534&amp;lt;/i&amp;gt;; JBSD, MAPR, NY, UPRRP, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;TRINIDAD AND TOBAGO &amp;ndash; &amp;lt;b&amp;gt;Trinidad&amp;lt;/b&amp;gt; &amp;bull; St. George, Mount Tucuche; 9 Mar. 2006; fl., fr.; &amp;lt;i&amp;gt;P.J.M. Maas et al. 9745&amp;lt;/i&amp;gt;; U, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Central America&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;BELIZE &amp;ndash; &amp;lt;b&amp;gt;Belize&amp;lt;/b&amp;gt; &amp;bull; Bermudian Landing, Belize River; 25 May 1981; fr.; &amp;lt;i&amp;gt;C. Whitefoord 3031&amp;lt;/i&amp;gt;; BM, MO, NO.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;COSTA RICA &amp;ndash; &amp;lt;b&amp;gt;Lim&amp;oacute;n&amp;lt;/b&amp;gt; &amp;bull; Canton de Talamanca, Fila Carbon, W of Cahuita; 13 Feb. 1991; fl.; &amp;lt;i&amp;gt;P.J.M. Maas 7905&amp;lt;/i&amp;gt;; MO, U, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;EL SALVADOR &amp;ndash; &amp;lt;b&amp;gt;Ahuachap&amp;aacute;n&amp;lt;/b&amp;gt; &amp;bull; Sierra de Apaneca, in the region of Finca Colima; 17&amp;ndash;19 Jan. 1922; fr.; &amp;lt;i&amp;gt;P.C. Standley 20203&amp;lt;/i&amp;gt;; F, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;GUATEMALA &amp;ndash; &amp;lt;b&amp;gt;Huehuetenango&amp;lt;/b&amp;gt; &amp;bull; forested slopes in the vicinity of Ixcan, Sierra de los Cuchmantanes; 27 Jul. 1942; fl.; &amp;lt;i&amp;gt;J.A. Steyermark 49432&amp;lt;/i&amp;gt;; F.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;HONDURAS &amp;ndash; &amp;lt;b&amp;gt;Cort&amp;eacute;s&amp;lt;/b&amp;gt; &amp;bull; Near Agua Azul; 27 Dec. 1947; fr.; &amp;lt;i&amp;gt;L.O. Williams &amp;amp; A. Molina R. 11353&amp;lt;/i&amp;gt;; US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;NICARAGUA &amp;ndash; &amp;lt;b&amp;gt;Granada&amp;lt;/b&amp;gt; &amp;bull; Volc&amp;aacute;n Mombacho, Hacienda Las Delicias, ca 10 km al SE de ciudad Granada; 11 Oct. 1983; fr.; S. &amp;lt;i&amp;gt;Vega &amp;amp; A. Grijalva 36&amp;lt;/i&amp;gt;; MO, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;PANAMA &amp;ndash; &amp;lt;b&amp;gt;Panam&amp;aacute;&amp;lt;/b&amp;gt; &amp;bull; Near Fort Randolph, Canal Zone; 28 Dec 1923; fl.; &amp;lt;i&amp;gt;P.C. Standley 28649&amp;lt;/i&amp;gt;; F, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;South America&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;BOLIVIA &amp;ndash; &amp;lt;b&amp;gt;Beni&amp;lt;/b&amp;gt; &amp;bull; Yacuma, Estacion Biologica Beni Entrada El Triunfo; 4 Jun. 1988; fl.; &amp;lt;i&amp;gt;E. Villanueva &amp;amp; R. Foster 761&amp;lt;/i&amp;gt;; LPB, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;BRAZIL &amp;ndash; &amp;lt;b&amp;gt;Bahia&amp;lt;/b&amp;gt; &amp;bull; Ilh&amp;eacute;us, ca 22 Km na estrada Ilh&amp;eacute;us/Serra Grande; 10 Aug. 1994; fl., fr.; &amp;lt;i&amp;gt;A.M.V. de Carvalho et al. 4573&amp;lt;/i&amp;gt;; CEPEC, HUEFS, NY, RB.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;COLOMBIA &amp;ndash; &amp;lt;b&amp;gt;Meta&amp;lt;/b&amp;gt; &amp;bull; 20 km SE of Villa Vicencia; 17 Mar. 1939; fr.; &amp;lt;i&amp;gt;A.H. Alston 7575&amp;lt;/i&amp;gt;; BM, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;ECUADOR &amp;ndash; &amp;lt;b&amp;gt;Guayas&amp;lt;/b&amp;gt; &amp;bull; Balao, in silvis gregaris; Dec. 1891; fl.; &amp;lt;i&amp;gt;H.F.A. von Eggers 14141&amp;lt;/i&amp;gt;; L, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;FRENCH GUIANA &amp;ndash; &amp;lt;b&amp;gt;Maripasoula&amp;lt;/b&amp;gt; &amp;bull; Mont Galbao, secteur Est., Cr&amp;egrave;te Nord-Sud; 14 Jan. 1986; fr.; &amp;lt;i&amp;gt;J.J. Granville et al. 8687&amp;lt;/i&amp;gt;; BR, CAY, MG, MO, NY, P, U, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;GUYANA &amp;ndash; &amp;lt;b&amp;gt;East Berbice-Corentyne&amp;lt;/b&amp;gt; &amp;bull; Corentyne River; Sep. 1879; fl.; &amp;lt;i&amp;gt;E.F. Thurn s.n.&amp;lt;/i&amp;gt;; P [P01795525, P01795526].&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;PERU &amp;ndash; &amp;lt;b&amp;gt;San Mart&amp;iacute;n&amp;lt;/b&amp;gt; &amp;bull; Mariscal C&amp;aacute;ceres, Dtto. Tocache Nuevo, Quebrada Ishichimi, cerca al Fundo del Sr. Luis Lude&amp;ntilde;a; 9 Nov. 1980; fl., fr.; &amp;lt;i&amp;gt;J. Schunke-Vigo 12409&amp;lt;/i&amp;gt;; RB, US 2ex.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;SURINAME &amp;ndash; &amp;lt;b&amp;gt;Sipaliwini&amp;lt;/b&amp;gt; &amp;bull; Large island in Litani River, 6 km upstream from its confluence with Marowini River to form Lawa River; 1 Apr. 1998; fl., fr.; &amp;lt;i&amp;gt;B. Hammel et al. 21225&amp;lt;/i&amp;gt;; MO, U 2ex.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;VENEZUELA &amp;ndash; &amp;lt;b&amp;gt;Delta Amacuro&amp;lt;/b&amp;gt; &amp;bull; Mountain area ca 13 km by road ESE of the town of Sierra Imata; 4&amp;ndash;6 Apr. 1979; fr.; &amp;lt;i&amp;gt;G. Davidse &amp;amp; A.C. Gonz&amp;aacute;lez 16612&amp;lt;/i&amp;gt;; MO, US, VEN.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Description&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Herbs&amp;lt;/i&amp;gt; 30&amp;ndash;120 cm tall, ascending to scrambling, perennial, robust, terrestrial or paludal. &amp;lt;i&amp;gt;Roots&amp;lt;/i&amp;gt; fibrous, thin. &amp;lt;i&amp;gt;Rhizome&amp;lt;/i&amp;gt; short. &amp;lt;i&amp;gt;Stems&amp;lt;/i&amp;gt; monomorphic, ascending, branched; internodes 0.6&amp;ndash;5.8 cm long, distally shorter, green, glabrous, sometimes with a line of acicular hairs opposite to the leaves, hairs hyaline or rusty to rusty-brown. &amp;lt;i&amp;gt;Leaves&amp;lt;/i&amp;gt; distichously-alternate, evenly distributed along the stem, pseudopetiolate; sheaths 0.3&amp;ndash;2.6 cm long, light green, generally suffused or speckled or longitudinally striated with magenta to red to vinaceous, sometimes completely magenta to red to vinaceous, glabrous, sometimes with a sparse setose line of hairs opposite to the leaves, hairs acicular, light brown to rusty, margin upright, glabrous to sparsely setose, hairs acicular, light brown to rusty; pseudopetiole 1.2&amp;ndash;4.6 mm long; blades (1.3&amp;ndash;1.9&amp;ndash;)4.5&amp;ndash;19.4 &amp;times; (0.5&amp;ndash;0.7&amp;ndash;) 1.3&amp;ndash;5 cm, lanceolate to ovate, sometimes elliptic, straight, thinly chartaceous to chartaceous, adaxially dark green to green, abaxially light green, adaxially glabrous to scabrid with prickle-hairs, abaxially glabrous, base asymmetric to strongly asymmetric, one side cuneate the other round, margin slightly revolute, glabrous to scabrid with prickle-hairs, apex acuminate to long-acuminate; midvein conspicuous, adaxially canaliculate, abaxially prominently obtuse, secondary veins 2&amp;ndash;3 pairs, adaxially conspicuous, abaxially conspicuous, becoming more conspicuous on both sides when dry. &amp;lt;i&amp;gt;Synflorescence&amp;lt;/i&amp;gt; composed of a solitary main florescence, restricted to the apex of the stems. &amp;lt;i&amp;gt;Inflorescences&amp;lt;/i&amp;gt; terminal or apparently so, peduncle 0.2&amp;ndash;1 cm long, shorter than &amp;frac12; length of the spathe, straight, glabrous to puberulous with hook-hairs, sometimes with a line of acicular hairs opposite to the spathe, hairs hyaline; spathe 1.9&amp;ndash;4.5 &amp;times; 2.4&amp;ndash;4.8 cm, very widely ovate to depressed ovate, patent to the peduncle, pale greenish-white to greenish-white to pale greenish-yellow, sometimes margin magenta to vinaceous, internally conspicuously mucilaginous, base only basally connate, splitting open and marcescent in fruit, subcordate, externally glabrous to ciliate with hook-hairs, hairs hyaline, margin flat, apex acuminate, slightly falcate, veins 5&amp;ndash;6 pairs, conspicuous, becoming more conspicuous when dry; upper cincinnus developed, 2&amp;ndash;6-flowered, flowers mainly staminate, rarely bisexual, peduncle 1.1&amp;ndash;2.3 cm long, exserted, decurved at pre-anthesis and anthesis, sometimes strongly decurved to J-shaped at post-anthesis and fruit, sparsely to densely puberulous with minute hook-hairs, hairs hyaline; lower cincinnus 6&amp;ndash;10-flowered, flowers mainly bisexual, sometimes staminate, peduncle 0.6&amp;ndash;1.4 cm long, thickened in fruit, glabrous to sparsely puberulous with minute hook-hairs. &amp;lt;i&amp;gt;Flowers&amp;lt;/i&amp;gt; chasmogamous, strongly zygomorphic, enantiostylous (style dislocated to the opposite side to the medial stamen); floral buds 1.9&amp;ndash;6.3 &amp;times; 2.3&amp;ndash;7.1 mm, obovoid, light green to pale greenish-yellow to white, glabrous; pedicel 2.1&amp;ndash;4.5 mm long, deflexed in bud and at anthesis, reflexed and elongating in fruit, light green to pale greenish-yellow, sparsely puberulous to puberulous with minute hook-hairs, hairs hyaline; sepals hyaline, early deciduous in fruit, dorsal sepal 4.3&amp;ndash;5.2 &amp;times; 2.4&amp;ndash;3.5 mm, elliptic, concave, glabrous, apex acute, lower sepals 5.3&amp;ndash;6.7 &amp;times; 2.7&amp;ndash;4.9 mm, shortly-clawed, connate up to mid-length, oblique-obovate, concave, glabrous, apex obtuse to round; paired petals 1&amp;ndash;1.3 &amp;times; 0.8&amp;ndash;1 cm, clawed, claw 4.5&amp;ndash;5.6 mm long, white, limb 5.4&amp;ndash;6.9 &amp;times; 7.9&amp;ndash;9.6 mm, widely rhombic-reniform to reniform, white, base asymmetric, cordate, apex obtuse to slightly emarginate, medial petal 5.9&amp;ndash;7.1 &amp;times; 0.7&amp;ndash;1.2 mm, sessile, lanceolate, entire, margin revolute at mid-length forming a medial constriction, concolourous with the paired petals, opaque, glabrous on both sides, apex acute to acuminate; staminodes (2&amp;ndash;)3, medial staminode equal to the laterals, rarely medial staminode completely absent or greatly reduced and lacking the antherode, filaments 3.7&amp;ndash;4.8 mm long, straight to arcuate-decurved, white, base sometimes pale greenish-yellow, antherodes 1.2&amp;ndash;2.7 &amp;times; 0.5&amp;ndash;1.4 mm, narrowly hastate, pale yellow, minute pollen sacs between the upper and lower lobes present, non-polliniferous or producing very few grains, not apiculate between the upper lobes, upper lobes conspicuous, oblong, smaller than the lower, lower lobes oblanceolate; lateral filaments 5.9&amp;ndash;8.2 mm long, very gently sigmoid to gently sigmoid, geniculate distal to the middle, apex recurved, white, base sometimes pale greenish-yellow, anthers 1.4&amp;ndash;3 &amp;times; 0.7&amp;ndash;1.6 mm, held near the antherodes, elliptic to ovate, yellow, connective pale yellow to yellow, pollen pale yellow, drying yellow; medial filament 3.7&amp;ndash;5.1 mm long, arcuate-decurved to gently sigmoid, apex recurved to strongly recurved, white, base sometimes pale greenish-yellow, anther 2.4&amp;ndash;3.8 &amp;times; 1.5&amp;ndash;2.2 mm, held near the medial petal, widely sagittate, straight to slightly curved, pale yellow to yellow, connective saddle-shaped, pale yellow to yellow, anther sacs not appressed to each other, pollen pale yellow to yellow, drying yellow; ovary 1.2&amp;ndash;1.4 &amp;times; 1&amp;ndash;1.3 mm, 3-carpellate, 5-ovulate, ellipsoid to widely ellipsoid, white to pale greenish-yellow, smooth, densely puberulous with glandular microhairs, style 5.3&amp;ndash;7.1 mm long, exceeding the stamens, gently sigmoid to sigmoid, base cylindric, apex strongly recurved, white, base sometimes pale greenish-yellow, deciduous in fruit, stigma truncate, white. &amp;lt;i&amp;gt;Capsules&amp;lt;/i&amp;gt; 6&amp;ndash;9 per spathe, 5.3&amp;ndash;7.1 &amp;times; 4.2&amp;ndash;5.8 mm, widely ellipsoid to widely oblongoid, short-stipitate, stipe 0.3&amp;ndash;0.9 mm long, fruit wall thin, crustaceous, apex round, generally apiculate due to the persistent style base, not constricted between the seeds, pearly-white to silvery when mature, shiny, smooth, 3-locular, indehiscent, dorsal locule 1-seeded, ventral locules 2-seeded. &amp;lt;i&amp;gt;Seeds&amp;lt;/i&amp;gt; monomorphic, 2.6&amp;ndash;4.3 &amp;times; 1.9&amp;ndash;3 mm, the dorsal seed slightly larger than the ventral ones, all seeds adnate to the fruit wall and septa forming a dispersal unit, ellipsoid to triangular-ellipsoid, dorsally slightly flattened, ventrally pyramidal, not cleft towards the embryotega, dark grey to black, testa inconspicuously foveolate, non-farinose, embryotega lateral, inconspicuous, with a prominent apicule, hilum linear, longer than &amp;frac12; the length of the seed.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Distribution&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina obliqua&amp;lt;/i&amp;gt; is widely distributed, extending from Mexico and the West Indies to Bolivia and Northeastern and Central-Western Brazil (Fig. 11). The specimens cited by Pellegrini &amp;amp; Forzza (2017) for Southeastern Brazil (State of Rio de Janeiro) actually represent &amp;lt;i&amp;gt;C. scabrata&amp;lt;/i&amp;gt; and, thus, are excluded from this species&amp;rsquo; distribution range.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Ecology&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;It is found growing in the understory of rainforests and seasonally dry forests.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Phenology&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;It was found in bloom from March to December and with fruits from November to April.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Vernacular names&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Trapoeraba branca (Brazil), manobi-morot&amp;iacute; (Brazil), andac&amp;aacute;-morot&amp;iacute; (Brazil), Anda ka&amp;rsquo;a morot&amp;icirc; (Brazil &amp;ndash; Guarani), zapupa (El Salvador).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Conservation&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina obliqua&amp;lt;/i&amp;gt; presents wide EOO (19 023 054 km 2) and AOO (ca 3624 km 2) and does not meet the thresholds for criterium B. There is no information on its populational trends or its current threats. Thus, following the IUCN (2012) criteria and the IUCN Standards and Petitions Committee (2024) recommendations, we suggest it should be considered as Least Concern (LC, criterium B).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Nomenclatural remarks&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;The name &amp;lt;i&amp;gt;Commelina obliqua&amp;lt;/i&amp;gt; has, up until now, been erroneously applied to the blue-flowered species correctly named &amp;lt;i&amp;gt;C. robusta&amp;lt;/i&amp;gt;. This confusion is rooted in Hunt (1981, 1983), which was posteriorly reinforced by Faden &amp;amp; Hunt (1987) and has survived up to now. Faden &amp;amp; Hunt (1987) reduced the genera &amp;lt;i&amp;gt;Athyrocarpus&amp;lt;/i&amp;gt;, &amp;lt;i&amp;gt;Commelinopsis&amp;lt;/i&amp;gt; and &amp;lt;i&amp;gt;Phaeosphaerion&amp;lt;/i&amp;gt; to synonyms of &amp;lt;i&amp;gt;Commelina&amp;lt;/i&amp;gt; based on the difficulty of differentiating these genera in the absence of fruiting material. Despite this being true and the gem-fruited species having evolved independently many times in &amp;lt;i&amp;gt;Commelina&amp;lt;/i&amp;gt; (Pellegrini &amp;lt;i&amp;gt;et al.&amp;lt;/i&amp;gt; in prep.), the gem-fruited species can be differentiated from closely related species based on vegetative, inflorescence and floral characters (see identification key). For instance, &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; can be differentiated from &amp;lt;i&amp;gt;C. robusta&amp;lt;/i&amp;gt; based on its pseudopetiolate leaves (vs sessile in &amp;lt;i&amp;gt;C. robusta&amp;lt;/i&amp;gt;), leaf-blade margin slightly revolute (vs flat), apex acuminate to long-acuminate (vs obtuse to acute), spathe slightly falcate (vs straight), only basally connate and subcordate (vs connate on the basal half to almost completely connate and truncate), much lighter than the leaves in vivo (vs the same colour as the leaves), the fused base splitting open in fruit (vs remaining fused), petals white (vs light blue to blue to sky blue or pale lilac to lilac), medial staminode aborted (vs present), and stigma trilobate (vs truncate).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Regarding fruit and seed morphology, &amp;lt;i&amp;gt;C. robusta&amp;lt;/i&amp;gt; can be differentiated from &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; based on its fruits being sessile, dehiscent, constricted between the seeds and tan-coloured or off-white when mature (vs short-stipitate, indehiscent, not constricted between the seeds, crustaceous and pearly-white to silvery when mature in &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt;), seeds dimorphic, ellipsoid, ventrally flattened, not adnate to the fruit wall and septa and each dispersed individually (vs monomorphic, triangular, ventrally pyramidal, all adnate to the fruit wall and septa and forming a dispersal unit), and testa ornate (vs inconspicuously foveolate). While analysing the type specimen of &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt;, it became clear that it possesses pseudopetiolate leaves, leaf-blades with slightly revolute margins and long-acuminate apex, spathe slightly falcate, only basally connate with a subcordate base, petals white, and medial staminode aborted. Based on the aforementioned vegetative, inflorescence and floral characters, it was possible to confirm the type specimen of &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; to be conspecific with the plants currently treated under &amp;lt;i&amp;gt;C. rufipes&amp;lt;/i&amp;gt; var. &amp;lt;i&amp;gt;glabrata&amp;lt;/i&amp;gt;. Thus, as the oldest validly published name at the species rank, &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; is the correct name for the glabrous-leafed, white-flowered, white-fruited species of Neotropical &amp;lt;i&amp;gt;Commelina&amp;lt;/i&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Remarks&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina obliqua&amp;lt;/i&amp;gt; is morphologically most similar to &amp;lt;i&amp;gt;C. pseudomonosperma&amp;lt;/i&amp;gt; and &amp;lt;i&amp;gt;C. rufipes&amp;lt;/i&amp;gt; due to their leaf-blade margin being slightly revolute, spathe only basally connate, much lighter than the leaves in vivo, the fused base splitting open in fruit, pedicels sparsely puberulous to puberulous with minute hook-hairs, medial staminode aborted, style persistent in fruit, stigma truncate, fruits short-stipitate, indehiscent, not constricted between the seeds, crustaceous, pearly-white to silvery when mature; seeds monomorphic, triangular, ventrally pyramidal, all adnate to the fruit wall and septa and forming a dispersal unit, testa smooth (Table 3). Recently, &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; has erroneously been reduced to a synonym of &amp;lt;i&amp;gt;C. rufipes&amp;lt;/i&amp;gt; based on their leaf-sheaths with rusty setose marginal hairs, white flowers, and indehiscent white fruits (Hassemer 2020). However, &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; is readily differentiated from &amp;lt;i&amp;gt;C. rufipes&amp;lt;/i&amp;gt; by its leaf-sheaths glabrous, margin glabrous to setose, hairs light brown to rusty (vs hirsute throughout, hairs rusty to rusty-brown in &amp;lt;i&amp;gt;C. rufipes&amp;lt;/i&amp;gt;), blades lanceolate to ovate, sometimes elliptic, lustrous, thinly chartaceous to chartaceous (vs lanceolate to elliptic-lanceolate, opaque, membranous), adaxially glabrous to scabrid with prickle-hairs and abaxially glabrous (vs hispid on both sides, hairs hyaline, sparsely hirsute along the midvein and near the base, hairs rusty to rusty-brown), base asymmetric to strongly asymmetric, one side cuneate the other round (vs symmetric, cuneate to obtuse), apex acuminate to long-acuminate (vs acute), spathe very widely ovate to depressed ovate, glabrous, rarely with occasional hook-hairs (vs ovate to widely ovate, hispid with hyaline acicular hairs, sometimes with some rusty hirsute hairs), and medial petal lanceolate (vs very narrowly elliptic to narrowly elliptic) (Table 3). Therefore, &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; is reestablished by us as an accepted species based on consistent morphological characters. Furthermore, if the species in this complex were to be treated as conspecific, the name &amp;lt;i&amp;gt;C. obliqua&amp;lt;/i&amp;gt; would take precedence over &amp;lt;i&amp;gt;C. rufipes&amp;lt;/i&amp;gt; by around 50 years, requiring it to become the accepted name for these taxa.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>Published as part of &amp;lt;i&amp;gt;Pellegrini, Marco O. O., Cornejo, Xavier, Morais, Isa Lucia De, De Almeida, Rafael F. &amp;amp; Michelan, Thaisa S., 2025, We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies, pp. 1-94 in European Journal of Taxonomy 1020&amp;lt;/i&amp;gt; on pages 34-40, DOI: 10.5852/ejt.2025.1020.3073, &amp;lt;a href="http://zenodo.org/record/17206695"&amp;gt;http://zenodo.org/record/17206695&amp;lt;/a&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17245922</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17245922</dc:identifier>
+          <dc:identifier>http://treatment.plazi.org/id/03FC3925FFC3FF8C41BC071E90BEFC13</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5852/ejt.2025.1020.3073</dc:relation>
+          <dc:relation>http://zenodo.org/record/17206695</dc:relation>
+          <dc:relation>http://publication.plazi.org/id/FFC5415DFFE2FFA543380118944FFFB7</dc:relation>
+          <dc:relation>https://biodiversitypmc.sibils.org/collections/plazi/03FC3925FFC3FF8C41BC071E90BEFC13</dc:relation>
+          <dc:relation>https://www.gbif.org/species/302295161</dc:relation>
+          <dc:relation>https://www.checklistbank.org/dataset/312479/taxon/03FC3925FFC3FF8C41BC071E90BEFC13.taxon</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245870</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17206709</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245980</dc:relation>
+          <dc:relation>http://table.plazi.org/id/DF2AD8BBFFCAFF8D438203A69123FD6D</dc:relation>
+          <dc:relation>https://zenodo.org/communities/biosyslit/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245921</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:source>We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies, pp. 1-94 in European Journal of Taxonomy, 1020, 34-40, (2025-09-25)</dc:source>
+          <dc:subject>Biodiversity</dc:subject>
+          <dc:subject>Taxonomy</dc:subject>
+          <dc:subject>Plantae</dc:subject>
+          <dc:subject>Tracheophyta</dc:subject>
+          <dc:subject>Liliopsida</dc:subject>
+          <dc:subject>Commelinales</dc:subject>
+          <dc:subject>Commelinaceae</dc:subject>
+          <dc:subject>Commelina</dc:subject>
+          <dc:subject>Commelina obliqua</dc:subject>
+          <dc:title>Commelina obliqua Vahl (Vahl 1806</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240571</identifier>
+        <datestamp>2025-10-01T07:11:30Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Dr. Hemlata Namdev Kavare</dc:creator>
+          <dc:date>2025-09-05</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240571</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240571</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240570</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>INFRASTRUCTURE DEVELOPMENT AND PUBLIC-PRIVATE PARTNERSHIP (PPP)</dc:title>
+          <dc:type>info:eu-repo/semantics/bookPart</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246968</identifier>
+        <datestamp>2025-10-01T21:34:55Z</datestamp>
+        <setSpec>user-dockstore</setSpec>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>fabio-cunial</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;h1&amp;gt;callset_integration_phase2&amp;lt;/h1&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246968</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246968</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://dockstore.org/aliases/workflow-versions/10.5281-zenodo.17246968</dc:relation>
+          <dc:relation>https://dockstore.org/workflows/github.com/fabio-cunial/callset_integration_phase2/DownloadAssembly:string</dc:relation>
+          <dc:relation>https://dockstore.org/api/ga4gh/trs/v2/tools/%23workflow%2Fgithub.com%2Ffabio-cunial%2Fcallset_integration_phase2%2FDownloadAssembly/versions/string/PLAIN-WDL/descriptor/DownloadAssembly.wdl</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dockstore/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17080975</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>github.com/fabio-cunial/callset_integration_phase2/DownloadAssembly</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <resumptionToken expirationDate="2026-12-23T21:21:13Z" cursor="50" completeListSize="3810">.eJxVkNtuozAURf_Fr5OOfIEUeEs6gZQEOtBgg18qY5ObHYISUqBV_32YTlVpjrbOeVlaOtrv4FpVCnjwp3s_xdixHcexLNed2hPQiF0FPDIBuhOX3RV472B7OZ-ABzDE9h2CdxBtIPQ-8-Nzgwm41e3B_M9g4tnumG_mVLVCiVb8vlTbQz_CZ3F4URJ8TMBVXs7GvBzGn4AfmFuBe8QDui2we1MBtZTvIsWM_lX7iOehTYO9KTU3KojPs56_CRQuFWnEE_X3CVadCOI3lvPVUxCns7_TDdJmFpPHokuXWcd0n8kARQJSyDHaxosmVD2fl5k9sKxvqEm12sQkrefwuZ6R2N9_eVbYv3eYqguSsfAxoeEzY9BS2k6iZdOKRdiNnkTgfU7hfrWh8arId7BgtE2zZlrkhvzz8MtV7dhGm8cy6B8i3WQiQCtBfD9axOv4KAnvFvP1sjHlydXlgDo53nUe6jIPzdjLwJdRK0_0WJJQywENnMWv8pS06ihv0YPVgY8_NqmYYg.ayw60Q.LCNFpUA2lkoTA4UVOcpipJY-kYU</resumptionToken>
+  </ListRecords>
+</OAI-PMH>

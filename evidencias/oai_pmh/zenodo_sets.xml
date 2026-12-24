@@ -1,0 +1,658 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-23T21:16:19Z</responseDate>
+  <request verb="ListSets">https://zenodo.org/oai2d</request>
+  <ListSets>
+    <set>
+      <setSpec>user-harmonic-radar</setSpec>
+      <setName>Harmonic Radar</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Radar using a non-linear element with the radar receiver at a multiple of the transmitter frequency.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-eliminatinewq</setSpec>
+      <setName>Eliminating Flies</setName>
+    </set>
+    <set>
+      <setSpec>user-sciencedomain-international</setSpec>
+      <setName>Sciencedomain international</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p style="text-align: justify;"&gt;
+	&lt;strong&gt;SCIENCEDOMAIN&lt;em&gt; international&lt;/em&gt; (SDI)&lt;/strong&gt; publishes high-quality, &lt;a href="http://www.sciencedomain.org/page.php?id=sdi-general-editorial-policy#SDI_Peer_review_mechanism"&gt;OPEN&amp;nbsp;peer reviewed&lt;/a&gt;, OPEN access international journals in various sectors of science, technology and medicine (STM). Fast and Open access principle of SDI help to promote rapid propagation of most up-to-date research findings to the researchers worldwide without any financial barrier.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-elife</setSpec>
+      <setName>eLife journal collection. </setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+&lt;p style="margin: 0px 0px 1.25em; padding: 0px; border: 0px; outline: 0px; vertical-align: baseline; color: rgb(109, 110, 112); font-family: Helvetica, Arial, Verdana, sans-serif; line-height: 18px; -webkit-text-size-adjust: none;"&gt;
+	&amp;nbsp;eLife is a&amp;nbsp;&lt;a href="http://www.elifesciences.org/about/background/" style="margin: 0px; padding: 0px; vertical-align: baseline; background-color: transparent; color: rgb(34, 160, 216); text-decoration: none; -webkit-transition: color 0.25s ease-in; transition: color 0.25s ease-in;" target="_blank" title="Background"&gt;joint initiative&lt;/a&gt;&amp;nbsp;of the Howard Hughes Medical Institute, the Max Planck Society, and the Wellcome Trust.&amp;nbsp;&lt;/p&gt;
+&lt;p style="margin: 0px 0px 1.25em; padding: 0px; border: 0px; outline: 0px; vertical-align: baseline; color: rgb(109, 110, 112); font-family: Helvetica, Arial, Verdana, sans-serif; line-height: 18px; -webkit-text-size-adjust: none;"&gt;
+	The&amp;nbsp;&lt;em style="margin: 0px; padding: 0px; border: 0px; outline: 0px; vertical-align: baseline; background-color: transparent;"&gt;eLife&lt;/em&gt;&amp;nbsp;journal is a platform for extending the reach and influence of new discoveries and to showcase new approaches to the presentation, use, and assessment of research. This zenodo community is for research objects connected to eLife articles.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-wiredrivenparallelrobots</setSpec>
+      <setName>Wire-driven parallel robots</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	Community that is interested in the study, analysis and applications of wire-driven parallel robots (known also as cable robots)&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-yroc2013</setSpec>
+      <setName>Young Radiation Oncologists Conference 2013</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	The presentations presented at Young Radiation Oncologists Conference 2013.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-nicpb</setSpec>
+      <setName>NICPB produced research</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	NICPB produced research - all fields&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-lis-in-africa</setSpec>
+      <setName>Library and Information Science in Africa</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	Library and Information Science in Africa&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-ibonanova</setSpec>
+      <setName>Institut Bonanova</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p style="margin: 0px; padding: 0px 0px 1.25em; border: 0px; outline: 0px; font-size: 0.8125em; font-family: Verdana, Helvetica, Arial, sans-serif; vertical-align: baseline; line-height: 1.25em; color: rgb(51, 51, 51);"&gt;
+	Bonanova Institute is a public center, specialized in health education and healthcare in Vocational Training.&amp;nbsp;&lt;/p&gt;
+&lt;p style="margin: 0px; padding: 0px 0px 1.25em; border: 0px; outline: 0px; font-size: 0.8125em; font-family: Verdana, Helvetica, Arial, sans-serif; vertical-align: baseline; line-height: 1.25em; color: rgb(51, 51, 51);"&gt;
+	Our studies&lt;br /&gt;
+	&lt;br /&gt;
+	&lt;span style="background-color: rgb(231, 240, 249); font-size: 1em; line-height: 1.25em;"&gt;Initial vocational training&lt;/span&gt;&lt;/p&gt;
+&lt;p style="margin: 0px; padding: 0px 0px 1.25em; border: 0px; outline: 0px; font-size: 0.8125em; font-family: Verdana, Helvetica, Arial, sans-serif; vertical-align: baseline; line-height: 1.25em; color: rgb(51, 51, 51);"&gt;
+	Level 3 (ISCED)&lt;/p&gt;
+&lt;ul style="margin: 0px 0px 1em; padding-right: 0px; padding-left: 0px; border: 0px; outline: 0px; font-size: 0.8125em; font-family: Verdana, Helvetica, Arial, sans-serif; vertical-align: baseline; list-style: none; color: rgb(51, 51, 51);"&gt;
+	&lt;li style="margin: 0px; padding: 0.5em 0px 0.5em 20px; border: 0px; outline: 0px; font-style: inherit; font-size: 12px; font-family: inherit; vertical-align: baseline; background-image: url(http://www.institutbonanova.cat/media/css/images/kland1.png); line-height: 1.25; background-position: 5px 0.75em; background-repeat: no-repeat no-repeat;"&gt;
+		&lt;a href="http://todofp.es/dctm/todofp/europass/titulos-grado-medio/cuidados-auxiliares-enfermeria-ingles-10-marzo-2011.pdf?documentId=0901e72b809cc080" style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline; color: rgb(153, 153, 153); text-decoration: none; cursor: pointer;"&gt;&lt;strong style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline;"&gt;Assistant Nurse&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
+	&lt;li style="margin: 0px; padding: 0.5em 0px 0.5em 20px; border: 0px; outline: 0px; font-style: inherit; font-size: 12px; font-family: inherit; vertical-align: baseline; background-image: url(http://www.institutbonanova.cat/media/css/images/kland1.png); line-height: 1.25; background-position: 5px 0.75em; background-repeat: no-repeat no-repeat;"&gt;
+		&lt;a href="http://www.todofp.es/todofp/formacion/que-y-como-estudiar/oferta-formativa/familias/servicios-socioculturales/atencion-dependencia.html" style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline; color: rgb(153, 153, 153); text-decoration: none; cursor: pointer;"&gt;&lt;strong style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline;"&gt;Dependent Care Nursing&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 style="margin: 0.5em 0px 1em; padding: 0.5em 0.75em; border: 0px; outline: 0px; font-size: 1em; font-family: Verdana, Helvetica, Arial, sans-serif; vertical-align: baseline; line-height: 1.25em; background-color: rgb(231, 240, 249); color: rgb(51, 51, 51); border-top-left-radius: 5px; border-top-right-radius: 5px; border-bottom-right-radius: 5px; border-bottom-left-radius: 5px;"&gt;
+	Short cycles Vocational Training&lt;/h2&gt;
+&lt;p style="margin: 0px; padding: 0px 0px 1.25em; border: 0px; outline: 0px; font-size: 0.8125em; font-family: Verdana, Helvetica, Arial, sans-serif; vertical-align: baseline; line-height: 1.25em; color: rgb(51, 51, 51);"&gt;
+	Level 5 (ISCED)&lt;/p&gt;
+&lt;ul style="margin: 0px 0px 1em; padding-right: 0px; padding-left: 0px; border: 0px; outline: 0px; font-size: 0.8125em; font-family: Verdana, Helvetica, Arial, sans-serif; vertical-align: baseline; list-style: none; color: rgb(51, 51, 51);"&gt;
+	&lt;li style="margin: 0px; padding: 0.5em 0px 0.5em 20px; border: 0px; outline: 0px; font-style: inherit; font-size: 12px; font-family: inherit; vertical-align: baseline; background-image: url(http://www.institutbonanova.cat/media/css/images/kland1.png); line-height: 1.25; background-position: 5px 0.75em; background-repeat: no-repeat no-repeat;"&gt;
+		&lt;a href="http://todofp.es/dctm/todofp/europass/titulos-grado-superior/laboratorio-de-diagnostico-clinico-ingles.pdf?documentId=0901e72b806138a7" style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline; color: rgb(153, 153, 153); text-decoration: none; cursor: pointer;"&gt;&lt;strong style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline;"&gt;Medical/Biomedical laboratory technician&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
+	&lt;li style="margin: 0px; padding: 0.5em 0px 0.5em 20px; border: 0px; outline: 0px; font-style: inherit; font-size: 12px; font-family: inherit; vertical-align: baseline; background-image: url(http://www.institutbonanova.cat/media/css/images/kland1.png); line-height: 1.25; background-position: 5px 0.75em; background-repeat: no-repeat no-repeat;"&gt;
+		&lt;a href="http://todofp.es/dctm/todofp/europass/titulos-grado-superior/anatomia-patologica-y-citologia-ingles.pdf?documentId=0901e72b80613877" style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline; color: rgb(153, 153, 153); text-decoration: none; cursor: pointer;"&gt;&lt;strong style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline;"&gt;Anatomicopathalogical and cytological technician&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
+	&lt;li style="margin: 0px; padding: 0.5em 0px 0.5em 20px; border: 0px; outline: 0px; font-style: inherit; font-size: 12px; font-family: inherit; vertical-align: baseline; background-image: url(http://www.institutbonanova.cat/media/css/images/kland1.png); line-height: 1.25; background-position: 5px 0.75em; background-repeat: no-repeat no-repeat;"&gt;
+		&lt;a href="http://todofp.es/dctm/todofp/europass/titulos-grado-superior/imagen-para-el-diagnostico-ingles.pdf?documentId=0901e72b8061389f" style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline; color: rgb(153, 153, 153); text-decoration: none; cursor: pointer;"&gt;&lt;strong style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline;"&gt;Radiographer&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
+	&lt;li style="margin: 0px; padding: 0.5em 0px 0.5em 20px; border: 0px; outline: 0px; font-style: inherit; font-size: 12px; font-family: inherit; vertical-align: baseline; background-image: url(http://www.institutbonanova.cat/media/css/images/kland1.png); line-height: 1.25; background-position: 5px 0.75em; background-repeat: no-repeat no-repeat;"&gt;
+		&lt;a href="http://todofp.es/dctm/todofp/europass/titulos-grado-superior/radioterapia-ingles.pdf?documentId=0901e72b806138be" style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline; color: rgb(153, 153, 153); text-decoration: none; cursor: pointer;"&gt;&lt;strong style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline;"&gt;Radiotherapist&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
+	&lt;li style="margin: 0px; padding: 0.5em 0px 0.5em 20px; border: 0px; outline: 0px; font-style: inherit; font-size: 12px; font-family: inherit; vertical-align: baseline; background-image: url(http://www.institutbonanova.cat/media/css/images/kland1.png); line-height: 1.25; background-position: 5px 0.75em; background-repeat: no-repeat no-repeat;"&gt;
+		&lt;a href="http://todofp.es/dctm/todofp/europass/titulos-grado-superior/documentacion-sanitaria-ingles.pdf?documentId=0901e72b80613894" style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline; color: rgb(153, 153, 153); text-decoration: none; cursor: pointer;"&gt;&lt;strong style="margin: 0px; padding: 0px; border: 0px; outline: 0px; font-style: inherit; font-family: inherit; vertical-align: baseline;"&gt;Medical record and health information technician&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+	&lt;span style="font-size: 0.8125em; line-height: 1.25em;"&gt;We are part of the consortium for health care and education &amp;nbsp;Parc de Salut Mar de Barcelona. That consortium includes Hospital del Mar, Hospital de l&amp;rsquo;Esperan&amp;ccedil;a and different centers for elderly and mental diseases. The consortium also includes, research centers and university studies of health sciences and life that are affiliated to Universitat Aut&amp;ograve;noma de Barcelona and Universitat Pompeu Fabra.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;
+	&lt;span style="font-size: 0.8125em; line-height: 1.25em;"&gt;We have trained professionals to work in the health sector, biomedical and health care since 1979. Such a sector is one of the most dynamics and important for the wellbeing of our society.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;
+	&lt;span style="font-size: 0.8125em; line-height: 1.25em;"&gt;Our teachers, collaborations with companies, the updating and adaptation to technological and social reality, makes Institute Bonanova the best option for employment in hospitals, health centers, social health, mental health, radiology, radiotherapy, and laboratories, etc... &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;
+	&lt;span style="font-size: 0.8125em; line-height: 1.25em;"&gt;web: www.institutbonanova.cat&lt;/span&gt;&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-eui</setSpec>
+      <setName>European University Institute</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;The European University Institute located in Florence, is an international doctoral and postdoctoral research institute, established by the EC Member States in 1976, specialising in economics, political and social sciences, law and history.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-2231-2919</setSpec>
+      <setName>British Journal of Pharmaceutical Research</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	British Journal of Pharmaceutical Research (BJPR) (ISSN: 2231-2919) is dedicated to publish research papers, reviews, and short communications in all areas of pharmaceutical Science including pharmaceutical drugs, community pharmacy, hospital pharmacy, clinical pharmacy, compounding pharmacy, consultant pharmacy, internet pharmacy, veterinary pharmacy, nuclear pharmacy, military pharmacy, pharmacy informatics, pharmaceutics, medicinal chemistry, pharmacognosy, pharmacotherapy, pharmacodynamics, pharmacokinetics, clinical pharmacology, neuropharmacology, psychopharmacology, pharmacogenetics, pharmacogenomics, pharmacoepidemiology, toxicology, theoretical pharmacology, posology, pharmacognosy, behavioral pharmacology, environmental pharmacology, medicine development and safety testing, drug legislation and safety. The journal also encourages the submission of useful reports of negative results. This is a quality controlled, &lt;a href="http://www.sciencedomain.org/page.php?id=sdi-general-editorial-policy#SDI_Peer_review_mechanism"&gt;OPEN&amp;nbsp;peer reviewed&lt;/a&gt;, open access INTERNATIONAL journal.&lt;/p&gt;
+&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;
+	British Journal of Pharmaceutical Research will have 4 issues per year. Each issue will be running issue and all officially accepted manuscripts will be immediately published online. Running issue concept gives the authors the benefit of &amp;#39;Zero Waiting Time&amp;#39; for the officially accepted manuscripts to be published.&lt;/p&gt;
+&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;
+	&lt;strong&gt;Disclaimer:&lt;/strong&gt; This international journal has no connection with any scholarly society or association or any specific geographic location or any country. This is an independent journal run by SCIENCEDOMAIN international.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-arvados</setSpec>
+      <setName>Arvados</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	&lt;strong&gt;Arvados&lt;/strong&gt; is an open-source platform for&amp;nbsp;storing, organizing, analyzing, and sharing biomedical big-data beginning with genomic data. &amp;nbsp;We encourage archival of any scientific work related to Arvados and especially encourage items &lt;strong&gt;using&lt;/strong&gt;&amp;nbsp;Arvados.&amp;nbsp;&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-ceri</setSpec>
+      <setName>Centre for Epidemic Response and Innovation</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'Centre for Epidemic Response and Innovation'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-emi</setSpec>
+      <setName>European Middleware Initiative</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'European Middleware Initiative'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-wave-medicine</setSpec>
+      <setName>Wave Medicine</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'Wave Medicine'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-dcac-2023</setSpec>
+      <setName>International Conference on Digital Culture and Audiovisual Challenges (DCAC-2023)</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'International Conference on Digital Culture and Audiovisual Challenges (DCAC-2023)'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-fairmobility</setSpec>
+      <setName>Fair Mobility</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'Fair Mobility'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-recosal</setSpec>
+      <setName>RecoSal</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'RecoSal'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-wrgwe</setSpec>
+      <setName>Wollo university</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'Wollo university'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-2231-4776</setSpec>
+      <setName>Annual Review &amp; Research in Biology</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	The aim of Annual Review &amp;amp; Research in Biology (ARRB) (ISSN: 2231-4776) is to publish high quality critical reviews, research articles, mini-reviews and short communications with broad areas of Aerobiology, &amp;nbsp;Agriculture, Anatomy, Astrobiology, Biochemistry, Bioengineering, Bioinformatics, Biomathematics or Mathematical Biology, Biomechanics, Biomedical research, Biophysics, Biotechnology, Building biology, Botany, Cell biology, Conservation Biology, Cryobiology, Developmental biology, Ecology, Embryology, Entomology, Environmental Biology, Epidemiology, Ethology, Evolutionary Biology, Genetics, Herpetology, Histology, Ichthyology, Integrative biology, Limnology,&amp;nbsp; Mammalogy, Marine Biology, Microbiology, Molecular Biology, Mycology, Neurobiology, Oceanography, Oncology, Ornithology, Population biology, Population ecology, Population genetics, Paleontology, Pathobiology or pathology, Parasitology, Pharmacology, Physiology, Psychobiology, Sociobiology, Structural biology, Virology and&amp;nbsp; Zoology. This is a quality controlled, peer-reviewed, open access INTERNATIONAL journal.&lt;/p&gt;
+&lt;p&gt;
+	A special thrust will be given on developmental biology. It covers&amp;nbsp;molecular genetics of development, control of gene expression, computer simulation of cellular development, structure, function, and organization of the cell, development and evolution of the cell, cell interactions and cell-matrix interactions, mechanisms of differentiation, embryonal development, growth factors and oncogenes, regulation of stem cell populations,&amp;nbsp;metamorphosis, regeneration, gametogenesis and fertilization, developmental endocrinology, plant evolutionary developmental biology, cell signaling networks, evolution of developmental control.&lt;/p&gt;
+&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;
+	Annual Review &amp;amp; Research in Biology will have 4 issues per year. Each issue will be running issue and all officially accepted manuscripts will be immediately published online. Running issue concept gives the authors the benefit of &amp;#39;Zero Waiting Time&amp;#39; for the officially accepted manuscripts to be published.&lt;/p&gt;
+&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;
+	&lt;strong&gt;Disclaimer:&lt;/strong&gt; &lt;em&gt;&amp;lsquo;Annual Review &amp;amp; Research in Biology&amp;rsquo; will be continued as &amp;lsquo;Annual Research &amp;amp; Review in Biology&amp;rsquo; from Vol 4: Issue 1. This journal has no connection with any society or association, related to Biology and allied fields. This journal was not and is not associated with Annual Reviews, Inc. Authors and visitors are kindly requested to note that ARRB is an independent journal run by SDI.&lt;/em&gt;&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-2320-0227</setSpec>
+      <setName>Journal of Scientific Research and Reports</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	Journal of Scientific Research and Reports&amp;nbsp;(ISSN: 2320&amp;ndash;0227) aims to publish high quality papers (&lt;a href="http://www.sciencedomain.org/page.php?id=general-guideline-for-authors#Type_of_papers"&gt;Click here for Types of paper&lt;/a&gt;) in all areas of &amp;lsquo;scientific research&amp;rsquo;. By not excluding papers on the basis of subject area, this journal facilitates the research and wishes to publish papers as long as they are technically correct and scientifically motivated. The journal also encourages the submission of useful reports of negative results. This is a quality controlled, &lt;a href="http://www.sciencedomain.org/page.php?id=sdi-general-editorial-policy#SDI_Peer_review_mechanism"&gt;OPEN&amp;nbsp;peer reviewed&lt;/a&gt;, open access INTERNATIONAL journal.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-zoellner</setSpec>
+      <setName>KARL FRIEDRICH ZOELLNER and the historical dimension of astronomical photometry A collection of papers on the History of Photometry</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;KARL FRIEDRICH &lt;em&gt;&lt;strong&gt;ZOELLNER&lt;/strong&gt;&lt;/em&gt; and the historical dimension of astronomical photometry A collection of papers on the History of Photometry.&lt;/p&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Sterken,&amp;nbsp;C.; Staubermann,&amp;nbsp;K.&amp;nbsp;B.&lt;/p&gt;
+
+&lt;p&gt;The Journal of Astronomical Data (JAD), Volume 6, Number 7, 2000.&lt;/p&gt;
+
+&lt;blockquote&gt;This book results from presentations and discussions of a group of astronomers and historians during a one-day workshop held at Archenhold Observatory, Berlin-Treptow, on April 4, 1997. This meeting was the first forum in a series dedicated to historical aspects of observational astrophysics in the nineteenth and early twentieth century. The basic principle of these meetings is to reflect during one or more days on the work and personality of a single individual or of a group of persons, at the same time avoiding the really dominant figures that typify the age. By focusing on key people who epitomize a way of thinking and working that has formed many of the ideas by which we do astrophysical research today, we also attempt to evoke the scientific spirit of the era under consideration. In 1858, the German physicist Karl Friedrich Zoellner introduced a new type of astronomical photometer which became a bestseller in the second half of the nineteenth century and which led him to the first German professorship in astrophysics. His type of photometer allowed most accurate photometric measurements and was used at several observatories for almost half a century. This book outlines four major themes. The first part describes the observing instruments that were used by Zoellner and his contemporaries: photometers and spectrographs that complemented his original design, but also competed with his most versatile prototype photometer. The description also includes an account of technical aspects associated with the replication of such a photometer today. The second part analyses the astrophysical data that were obtained with Zoellner&amp;#39;s tools, and extracts information hidden in the published data --- scientific information as well as diverse aspects related to the observer himself. These nineteenth-century data are now published for the first time on a modern magnitude scale and are directly accessible in tabular form, and are thus fully applicable to archeophotometric studies. The third part of the book illustrates some aspects of Zoellner&amp;#39;s personal life, his correspondence, and the relationship to his direct colleagues. It follows Zoellner during the last years of his life when he experienced severely strained relationships with the scientific establishment of his time. The last part reviews a number of scientific studies made on the most enigmatic personality that Zoellner certainly was, and also gives a bibliography of all works by Karl Friedrich Zoellner which were published during his lifetime or which appeared posthumously. Edited by C. STERKEN and K.B. STAUBERMANN&lt;/blockquote&gt;
+
+&lt;blockquote&gt;&amp;nbsp;&lt;/blockquote&gt;
+
+&lt;blockquote&gt;&amp;nbsp;&lt;/blockquote&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-digitalmedievalistjournal</setSpec>
+      <setName>Digital Medievalist Journal</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;This is the preprint and data library for the Digital Medievalist Journal, http://journal.digitalmedievalist.org/&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-wego6preis</setSpec>
+      <setName>WEGO 6 hohle der löwen</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'WEGO 6 hohle der löwen'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-wikimedia</setSpec>
+      <setName>Wikimedia</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	Collection of papers related to Wikimedia projects (i.e. Wikipedia), mass collaboration and online communities.&amp;nbsp;&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-trc</setSpec>
+      <setName>Textile Reinforced Concrete (TRC)</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Textile-reinforced concrete is a type of reinforced concrete.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-dprk-health</setSpec>
+      <setName>Papers on North Korean Health</setName>
+    </set>
+    <set>
+      <setSpec>user-deltares</setSpec>
+      <setName>Deltares</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Research done by Deltares&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-uzh</setSpec>
+      <setName>University of Zurich</setName>
+    </set>
+    <set>
+      <setSpec>user-ijbhss</setSpec>
+      <setName>International Journal of Business, Human and Social Sciences</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Name of the publisher &amp;nbsp;: Science Press&lt;br /&gt;
+Status of Publication &amp;nbsp;: Current serial (c) Start date of publication or projected start date for pre-publications : 200701&lt;br /&gt;
+Frequency: Monthly (m)&lt;br /&gt;
+Language &amp;nbsp;: English (eng)&lt;br /&gt;
+Medium &amp;nbsp;: Print (ta)&lt;br /&gt;
+ISSN 2517-9411&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-jlis_it</setSpec>
+      <setName>JLIS.it</setName>
+    </set>
+    <set>
+      <setSpec>user-utu</setSpec>
+      <setName>University of Turku</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;University of Turku, Finland&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-ivo_grigorov</setSpec>
+      <setName>Ivo Grigorov`s Publications</setName>
+    </set>
+    <set>
+      <setSpec>user-dipp2014</setSpec>
+      <setName>Digital Presentation and Preservation of Cultural and Scientific Heritage</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;The Fourth International Conference on&lt;strong&gt;&lt;em&gt; &lt;/em&gt;Digital Presentation and Preservation of Cultural and Scientific Heritage&lt;strong&gt;&amp;mdash;&lt;/strong&gt;DiPP2014 &lt;/strong&gt;aims at presenting innovative results, research projects and applications in the field of digitisation, documentation, archiving, representation and preservation of global and national tangible and intangible cultural and scientific heritage. The main focus is to provide open access to digitised cultural heritage and to set up sustainable policies for its continuous digital preservation and conservation. The priority area is the digital presentation and preservation of cultural and historical objects under conditions of risk, including those from the Veliko Tarnovo region. The forum will demonstrate innovative technologies and prototypes, including digital repositories, digital archives, virtual museums and digital libraries, which result from established practices and achievements in the field. Representatives of public and specialised libraries, museums, galleries, archives, centres, both national and foreign research institutions and universities are invited to participate and exchange experiences, ideas, knowledge and best practices of the field.&lt;/p&gt;
+
+&lt;p&gt;The Fourth International Conference on&lt;strong&gt;&lt;em&gt; &lt;/em&gt;Digital Presentation and Preservation of Cultural and Scientific Heritage&lt;strong&gt;&amp;mdash;&lt;/strong&gt;DiPP2014 &lt;/strong&gt;(September 18&amp;ndash;21, 2014, Veliko Tarnovo, Bulgaria) is organized under the &lt;strong&gt;UNESCO patronage&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;DiPP2014 Conference: &lt;/strong&gt;September 18&amp;ndash;21, 2014&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Location of the Event: &lt;/strong&gt;Regional Museum of History and P.R. Slaveykov Regional Public Library&amp;nbsp; in Veliko Tarnovo, Bulgaria&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Working language of the conference: &lt;/strong&gt;English&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-kieker</setSpec>
+      <setName>Kieker</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Uploads connected to the Kieker monitoring and analysis framework.&lt;/p&gt;
+
+&lt;p&gt;http://kieker-monitoring.net&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-qsort</setSpec>
+      <setName>Q-SORT </setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;&lt;strong&gt;Q-SORT - A New Era in Electron Microscopy&lt;/strong&gt;&lt;br /&gt;
+&lt;br /&gt;
+Q-SORT introduces a revolutionary concept whereby the transmission electron microscope (TEM) is employed as a so-called Quantum Sorter, i.e. a device that is able to pick out and display detailed information about electron quantum states. This in turn provides researchers with precious new information about the sample being examined.&lt;/p&gt;
+
+&lt;p&gt;The project -which includes applications in physics, biology, and biochemistry- is expected to have a wide-ranging impact due to the ubiquitous adoption of TEM and STEM across many disciplines. Indeed, strong interdisciplinarity, featuring a multi-year collaboration between physicists and biologists, is one of Q-SORT&amp;rsquo;s defining traits. The project features a strong international consortium with potential industrial applications.&lt;/p&gt;
+
+&lt;p&gt;Q-SORT also has foundational value in physics as it fosters its own kind of sparse-sensing approach to TEM, advancing the field in the direction of quantum measurement. Intuitively, sparse sensing is analogous to how we recognise familiar people from just a few small details: it means that only a few measurements are taken compared to traditional approaches, yet these are still sufficient to extract all the relevant information. A similar thing happens when we recognise relatives just from their silhouette or profile or any other small detail - we don&amp;rsquo;t need to see their full face to identify them.&lt;/p&gt;
+
+&lt;p&gt;The scientific coordinator and principal investigator of Q-SORT is Vincenzo Grillo, a senior research fellow at CNR - the Italian National Research Council and recipient of the prestigious Humboldt Foundation&amp;#39;s Bessel Research Award for his work on beam shaping.&lt;/p&gt;
+
+&lt;p&gt;The project also features an international advisory board led by Ebrahim Karimi (University of Ottawa), who has a long-standing collaboration with the principal investigator, Vincenzo Grillo.&lt;/p&gt;
+
+&lt;p&gt;The Q-SORT consortium comprises the following European institutions:&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;CNR-NANO (Project scientific coordinator) - IT&lt;/li&gt;
+	&lt;li&gt;Forschungszentrum J&amp;uuml;lich, Ernst Ruska-Centre for Microscopy and Spectroscopy with Electrons - - DE&lt;/li&gt;
+	&lt;li&gt;Thermo Fisher Scientific - NL&lt;/li&gt;
+	&lt;li&gt;The Max Planck Institute for the Science of Light - DE&lt;/li&gt;
+	&lt;li&gt;University of Glasgow, Department of Physics and Astronomy - UK&lt;/li&gt;
+	&lt;li&gt;QED Film &amp;amp; Stage Productions Ltd. - UK&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;University of Modena and Reggio Emilia, Department of Physics, Informatics, and Mathematics - IT&lt;/p&gt;
+
+&lt;p&gt;Maastricht University, Maastricht MultiModal Molecular Imaging Institute - NL&lt;/p&gt;
+
+&lt;p&gt;A policy based on equal opportunities and gender balance informs the entire project.&lt;br /&gt;
+___________________________&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Start Date: &lt;/strong&gt;1 October 2017&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;End Date:&lt;/strong&gt; &amp;nbsp;31 March 2021&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Funding Body: European Commission&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Research Executive Agency&amp;nbsp;Unit A5 - Fostering Novel Ideas: FET-Open&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Funding:&lt;/strong&gt; 3 million Euros&lt;br /&gt;
+&lt;br /&gt;
+&lt;strong&gt;Q-SORT | &amp;nbsp;GA 7766970 | H2020-FETOPEN-2016-2017 &amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-docshyr</setSpec>
+      <setName>ДокШир</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;ДокШир створено задля безперешкодного поширення ініціатив руху Відкритого доступу серед українських фахівців бібліотечної справи.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-backstreetboysmerch</setSpec>
+      <setName>Backstreet Boys Merch</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>Records belonging to the community 'Backstreet Boys Merch'</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-softeng-at-oicr</setSpec>
+      <setName>Software Engineering at OICR</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;This community curates software produced by software engineering at OICR including the SeqWare collection of tools for managing bioinformatics pipelines and Bindle, a tool used to provision SeqWare clusters in various clouds.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-lisa7-slides</setSpec>
+      <setName>Library and Information Services in Astronomy 7 Presentations</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Presentation slides from the conference &amp;quot;Library and Information Services in Astronomy&amp;quot; VII held at the Astronomical Observatory of Capodimonte, Naples, Italy, June 17-20, 2014.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-ijeees</setSpec>
+      <setName>International Journal of Earth, Energy and Environmental Sciences</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Name of the publisher &amp;nbsp;: Science Press&lt;br /&gt;
+Status of Publication &amp;nbsp;: Current serial (c) Start date of publication or projected start date for pre-publications : 200701&lt;br /&gt;
+Frequency: Monthly (m)&lt;br /&gt;
+Language &amp;nbsp;: English (eng)&lt;br /&gt;
+Medium &amp;nbsp;: Print (ta)&lt;br /&gt;
+ISSN 2517-942X&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-crater2018</setSpec>
+      <setName>Presentations of the CRATER2018 workshop at GSSI</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Cosmic RAy Transport and Energetic Radiations, GSSI L&amp;#39;Aquila,&amp;nbsp;from&amp;nbsp;May 28 to&amp;nbsp;June 1 2018&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-digital-preservation-curation-stewardship</setSpec>
+      <setName>Digital Preservation/Curation/Stewardship of Documents and Records</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	Digital Preservation/Curation/Stewardship of Documents and Records&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-lucasgroup</setSpec>
+      <setName>LUCAS repository</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;The Laboratory for Urban Complexity And Sustainability data repository.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-renaissance</setSpec>
+      <setName>Renaissance Benchmark Results Repository</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;The repository serves to archive measurement results from the &lt;a href="https://github.com/renaissance-benchmarks"&gt;Renaissance benchmark suite&lt;/a&gt;.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-2231-086x</setSpec>
+      <setName>International Journal of Biochemistry Research &amp; Review</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;
+	International Journal of Biochemistry Research &amp;amp; Review (ISSN: 2231-086X) publishes original research papers, review articles and short communications on all areas of Biochemistry. This is a quality controlled, peer-reviewed, open access INTERNATIONAL journal.&lt;/p&gt;
+&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;
+	Subject matters include structures, functions and dynamics of metabolic pathways, cellular components such as proteins, carbohydrates, lipids, nucleic acids and other biologically active molecules, applied biochemistry, biochemistry of cell metabolism and the endocrine system, bioenergetics, biochemical mechanisms, the genetic code (DNA, RNA), protein synthesis, cell membrane transport and signal transduction, industrial applications of biochemistry like food and chemical toxicology.&lt;/p&gt;
+&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;
+	International Journal of Biochemistry Research &amp;amp; Review will have 4 issues per year. Each issue will be running issue and all officially accepted manuscripts will be immediately published online. State-of-the-art running issue concept gives authors the benefit of &amp;#39;Zero Waiting Time&amp;#39; for the officially accepted manuscripts to be published. This journal has no connection with any society or association, related to Biochemistry and allied fields. This is an independent journal run by SDI.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-2278-0998</setSpec>
+      <setName>British Journal of Education, Society &amp; Behavioural Science</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;div style="min-height:460px;"&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&lt;strong&gt;&lt;span style="font-size: small;"&gt;&lt;span style="font-family: Arial;"&gt;British Journal of Education, Society &amp;amp; Behavioural Science&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span style="font-size: small;"&gt;&lt;strong&gt;&lt;span style="font-family: Arial;"&gt; (BJESBS) &lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;(ISSN: 2278 &amp;ndash; 0998), publishes manuscripts with valuable insight to research, ideas and strategies of &lt;span style="font-size: small;"&gt;&lt;span style="font-family: Arial;"&gt;Education, Society &amp;amp; Behavioural Science&lt;/span&gt;&lt;/span&gt;. The journal also encourages the submission of useful reports of negative results. This is a quality controlled, &lt;a href="http://www.sciencedomain.org/page.php?id=sdi-general-editorial-policy#SDI_Peer_review_mechanism"&gt;OPEN&amp;nbsp;peer reviewed&lt;/a&gt;, open access INTERNATIONAL journal. &lt;span style="font-size: 10pt; line-height: 115%; font-family: Arial,sans-serif;"&gt;This journal aims to publish &lt;/span&gt;&lt;span style="font-size: 10pt; line-height: 115%; font-family: Arial,sans-serif;"&gt;high quality papers (&lt;a href="http://www.sciencedomain.org/page.php?id=general-guideline-for-authors#Type_of_papers"&gt;Click here for Types of paper&lt;/a&gt;) in all below mentioned areas. &lt;/span&gt;&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&amp;nbsp;&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		Study areas include:&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&amp;nbsp; &amp;nbsp; &amp;nbsp; - all aspects of educational research, training technology, educational policy and management.&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&amp;nbsp; &amp;nbsp;&amp;nbsp; - all aspects of social research, anthropology, archaeology, criminology, economics, government, linguistics, international relations, political science, sociology, geography, history, law, etc.&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&amp;nbsp; &amp;nbsp;&amp;nbsp; - all aspects of behavioural science research, neural decision sciences, communication science, psychology, cognitive science, organization theory, psychobiology, social neuroscience, anthropology, organizational behaviour, organization studies, social networks, etc.&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&amp;nbsp;&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&lt;span style="font-size: 10pt; line-height: 115%;"&gt;Due to interdisplinary nature of this journal, it &lt;/span&gt;includes reports of case studies, experiments and surveys, discussions of conceptual and methodological issues and of underlying assumptions in research, accounts of research in progress. By not excluding papers on the basis of subject area, this journal facilitates the research and wishes to publish papers as long as they are technically correct and scientifically motivated.&amp;nbsp;&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&lt;br /&gt;
+		This journal will have 4 issues per year. Each issue will be running issue and all officially accepted manuscripts will be immediately published online. State-of-the-art running issue concept gives authors the benefit of &amp;#39;Zero Waiting Time&amp;#39; for the officially accepted manuscripts to be published.&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&amp;nbsp;&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&lt;strong&gt;Disclaimer:&lt;/strong&gt; This international journal has no connection with any scholarly society or association or any specific geographic location or any country. This is an independent journal run by SCIENCEDOMAIN international.&lt;strong&gt; &lt;/strong&gt;&lt;/p&gt;
+	&lt;p style="text-align: justify;"&gt;
+		&amp;nbsp;&lt;/p&gt;
+	&lt;p style="text-align: left;"&gt;
+		&lt;span style="font-size: small;"&gt;&lt;span style="font-family: Arial;"&gt;Publication history: Previously known as &lt;/span&gt;&lt;/span&gt;&lt;a href="http://www.sciencedomain.org/journal-home.php?id=17"&gt;&lt;span style="font-size: small;"&gt;&lt;span style="font-family: Arial;"&gt;British Journal of Educational Research&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;span style="font-size: small;"&gt;&lt;span style="font-family: Arial;"&gt;, continued as &lt;a href="http://www.sciencedomain.org/journal-home.php?id=21"&gt;British Journal of Education, Society &amp;amp; Behavioural Science&lt;/a&gt; (BJESBS).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;
+	&amp;nbsp;&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-cfa_postdoc_symposium_2013</setSpec>
+      <setName>CfA Post-Doc Symposium 2013</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;This is a collection of the scientific talks given by the Post-Docs at the Harvard-Smithsonian Center for Astrophysics (CfA) at the annual Post-Doc symposium 2013, that was held on 10/25/2013.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-researchtools</setSpec>
+      <setName>Research Tools Box By: Dr. Nader Ale Ebrahim</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;This Topic is designed to assist students to aim at reducing the search time by increasing their knowledge to more effectively use the &amp;quot;Research Tools&amp;quot; which is available through the Net.&lt;/p&gt;
+
+&lt;p&gt;Created by Nader Ale Ebrahim&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <set>
+      <setSpec>user-pedestrians</setSpec>
+      <setName>Pedestrian research data</setName>
+      <setDescription>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/">
+          <dc:description>&lt;p&gt;Open data related to pedestrian research.&lt;/p&gt;
+</dc:description>
+        </oai_dc:dc>
+      </setDescription>
+    </set>
+    <resumptionToken expirationDate="2026-12-23T21:18:21Z" cursor="0" completeListSize="50807">eyJzZWVkIjowLjI2MDc3Mzc1NDg3OTEzOSwicGFnZSI6Miwia3dhcmdzIjp7fX0.ayw6JQ.K1Nf3F9fclZ_C6FntoYaUunNfiQ</resumptionToken>
+  </ListSets>
+</OAI-PMH>

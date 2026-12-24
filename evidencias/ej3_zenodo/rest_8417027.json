@@ -1,0 +1,125 @@
+{
+  "created": "2023-10-07T14:01:43.746051+00:00",
+  "modified": "2023-10-08T14:27:00.697701+00:00",
+  "id": 8417027,
+  "conceptrecid": "8414826",
+  "doi": "10.5281/zenodo.8417027",
+  "conceptdoi": "10.5281/zenodo.8414826",
+  "doi_url": "https://doi.org/10.5281/zenodo.8417027",
+  "metadata": {
+    "title": "Hydrological dataset of Selected Rivers in South Eastern Nigeria",
+    "doi": "10.5281/zenodo.8417027",
+    "publication_date": "2023-10-06",
+    "description": "<p>The dataset was obtained from NASA/MERRA-2, which spans from 1981-2019. The hydrological properties are&nbsp;relative humidity (H), atmospheric pressure (P), wind speed (S), rainfall (F), radiation (R), air temperature (Ta), earth-skin temperature (Ts), and discharge (Q).</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Hydrological Dataset",
+        "affiliation": null
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "8414826"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Hydrological dataset of Selected Rivers in South Eastern Nigeria",
+  "links": {
+    "self": "https://zenodo.org/api/records/8417027",
+    "self_html": "https://zenodo.org/records/8417027",
+    "preview_html": "https://zenodo.org/records/8417027?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.8417027",
+    "self_doi": "https://doi.org/10.5281/zenodo.8417027",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8417027",
+    "reserve_doi": "https://zenodo.org/api/records/8417027/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/8414826",
+    "parent_html": "https://zenodo.org/records/8414826",
+    "parent_doi": "https://doi.org/10.5281/zenodo.8414826",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8414826",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8417027/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8417027/sequence/default",
+    "files": "https://zenodo.org/api/records/8417027/files",
+    "media_files": "https://zenodo.org/api/records/8417027/media-files",
+    "latest": "https://zenodo.org/api/records/8417027/versions/latest",
+    "latest_html": "https://zenodo.org/records/8417027/latest",
+    "versions": "https://zenodo.org/api/records/8417027/versions",
+    "draft": "https://zenodo.org/api/records/8417027/draft",
+    "access_links": "https://zenodo.org/api/records/8417027/access/links",
+    "access_grants": "https://zenodo.org/api/records/8417027/access/grants",
+    "access_users": "https://zenodo.org/api/records/8417027/access/users",
+    "access_request": "https://zenodo.org/api/records/8417027/access/request",
+    "access": "https://zenodo.org/api/records/8417027/access",
+    "communities": "https://zenodo.org/api/records/8417027/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/8417027/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/8417027/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/8417027/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/8417027/quota-increase",
+    "requests": "https://zenodo.org/api/records/8417027/requests"
+  },
+  "updated": "2023-10-08T14:27:00.697701+00:00",
+  "recid": "8417027",
+  "revision": 2,
+  "files": [
+    {
+      "id": "da3d71e9-2992-4ed1-b288-fa44e5e6bb82",
+      "key": "Regression code generation.txt",
+      "size": 5198,
+      "checksum": "md5:30924e34baba4f09aa56772ea3111df0",
+      "links": {
+        "self": "https://zenodo.org/api/records/8417027/files/Regression%20code%20generation.txt/content"
+      }
+    },
+    {
+      "id": "cd7e7e3d-60c3-4359-9714-6104c43a34c9",
+      "key": "Predicting code generation.txt",
+      "size": 5139,
+      "checksum": "md5:a7a999c28d8fa5cb86d86d381a033192",
+      "links": {
+        "self": "https://zenodo.org/api/records/8417027/files/Predicting%20code%20generation.txt/content"
+      }
+    },
+    {
+      "id": "43a15523-f95d-4f0a-a220-3ef700046905",
+      "key": "Rivers's Dataset.xlsx",
+      "size": 119785,
+      "checksum": "md5:a9cf79c2af88b50a86ee1dbfa0303ed1",
+      "links": {
+        "self": "https://zenodo.org/api/records/8417027/files/Rivers's%20Dataset.xlsx/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "593934"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 484,
+    "unique_downloads": 418,
+    "views": 4610,
+    "unique_views": 1309,
+    "version_downloads": 430,
+    "version_unique_downloads": 368,
+    "version_unique_views": 894,
+    "version_views": 2679
+  },
+  "state": "done",
+  "submitted": true
+}

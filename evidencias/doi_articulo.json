@@ -1,89 +1,15 @@
 {
   "ficha": {
-    "tipo_recurso": "DOI artículo",
-    "identificador": "10.1038/s41597-025-06128-9",
-    "url_resolucion": "https://doi.org/10.1038/s41597-025-06128-9",
-    "cadena_http": [
-      {
-        "status": 302,
-        "url": "https://doi.org/10.1038/s41597-025-06128-9",
-        "location": "https://www.nature.com/articles/s41597-025-06128-9"
-      },
-      {
-        "status": 303,
-        "url": "https://www.nature.com/articles/s41597-025-06128-9",
-        "location": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9"
-      },
-      {
-        "status": 302,
-        "url": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9",
-        "location": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9&code=8812e9f4-a629-4358-8a0a-edda0beef0d1"
-      },
-      {
-        "status": 302,
-        "url": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41597-025-06128-9&code=8812e9f4-a629-4358-8a0a-edda0beef0d1",
-        "location": "https://www.nature.com/articles/s41597-025-06128-9"
-      },
-      {
-        "status": 200,
-        "url": "https://www.nature.com/articles/s41597-025-06128-9",
-        "location": null
-      }
-    ],
-    "destino_final": "https://www.nature.com/articles/s41597-025-06128-9",
-    "agencia_registro": [
-      {
-        "DOI": "10.1038/s41597-025-06128-9",
-        "RA": "Crossref"
-      }
-    ],
-    "valores_handle_doi": {
-      "responseCode": 1,
-      "handle": "10.1038/s41597-025-06128-9",
-      "values": [
-        {
-          "index": 1,
-          "type": "URL",
-          "data": {
-            "format": "string",
-            "value": "https://www.nature.com/articles/s41597-025-06128-9"
-          },
-          "ttl": 86400,
-          "timestamp": "2025-11-19T12:57:10Z"
-        },
-        {
-          "index": 700050,
-          "type": "700050",
-          "data": {
-            "format": "string",
-            "value": "20251119125700966"
-          },
-          "ttl": 86400,
-          "timestamp": "2025-11-19T12:57:10Z"
-        },
-        {
-          "index": 100,
-          "type": "HS_ADMIN",
-          "data": {
-            "format": "admin",
-            "value": {
-              "handle": "0.na/10.1038",
-              "index": 200,
-              "permissions": "111111110010"
-            }
-          },
-          "ttl": 86400,
-          "timestamp": "2025-11-19T12:57:10Z"
-        }
-      ]
-    },
-    "api": "Crossref REST: https://api.crossref.org/works/10.1038/s41597-025-06128-9",
-    "tipo_comprobado": "journal-article",
-    "titulo": "Global health data precarity: Safeguarding the Demographic and Health Survey program as a global public good",
-    "version": null,
-    "revista": "Scientific Data"
+    "Tipo de recurso": "DOI artículo",
+    "Identificador": "10.1038/s41597-025-06128-9",
+    "URL de resolución": "https://doi.org/10.1038/s41597-025-06128-9",
+    "Cadena HTTP": "302 → 303 → 302 → 302 → 200",
+    "Destino final": "https://www.nature.com/articles/s41597-025-06128-9",
+    "API consultada": "https://api.crossref.org/works/10.1038/s41597-025-06128-9",
+    "Título / nombre": "Global health data precarity: Safeguarding the Demographic and Health Survey program as a global public good",
+    "Versión": "—"
   },
-  "respuesta_crossref": {
+  "respuesta_api": {
     "status": "ok",
     "message-type": "work",
     "message-version": "1.0.0",

@@ -1,80 +1,15 @@
 {
   "ficha": {
-    "tipo_recurso": "DOI software",
-    "identificador": "10.5281/zenodo.8092754",
-    "url_resolucion": "https://doi.org/10.5281/zenodo.8092754",
-    "cadena_http": [
-      {
-        "status": 302,
-        "url": "https://doi.org/10.5281/zenodo.8092754",
-        "location": "https://zenodo.org/record/8092754"
-      },
-      {
-        "status": 301,
-        "url": "https://zenodo.org/record/8092754",
-        "location": "/records/8092754"
-      },
-      {
-        "status": 200,
-        "url": "https://zenodo.org/records/8092754",
-        "location": null
-      }
-    ],
-    "destino_final": "https://zenodo.org/records/8092754",
-    "agencia_registro": [
-      {
-        "DOI": "10.5281/zenodo.8092754",
-        "RA": "DataCite"
-      }
-    ],
-    "valores_handle_doi": {
-      "responseCode": 1,
-      "handle": "10.5281/zenodo.8092754",
-      "values": [
-        {
-          "index": 100,
-          "type": "HS_ADMIN",
-          "data": {
-            "format": "admin",
-            "value": {
-              "handle": "10.admin/codata",
-              "index": 300,
-              "permissions": "111111111111"
-            }
-          },
-          "ttl": 86400,
-          "timestamp": "2023-06-28T23:24:15Z"
-        },
-        {
-          "index": 1,
-          "type": "URL",
-          "data": {
-            "format": "string",
-            "value": "https://zenodo.org/record/8092754"
-          },
-          "ttl": 86400,
-          "timestamp": "2023-06-28T23:24:15Z"
-        }
-      ]
-    },
-    "api": "DataCite REST: https://api.datacite.org/dois/10.5281/zenodo.8092754",
-    "tipo_comprobado": "Software",
-    "titulo": "pandas-dev/pandas: Pandas",
-    "version": "v2.0.3",
-    "relaciones": [
-      {
-        "relationType": "IsSupplementTo",
-        "relatedIdentifier": "https://github.com/pandas-dev/pandas/tree/v2.0.3",
-        "relatedIdentifierType": "URL"
-      },
-      {
-        "relationType": "IsVersionOf",
-        "relatedIdentifier": "10.5281/zenodo.3509134",
-        "relatedIdentifierType": "DOI"
-      }
-    ]
+    "Tipo de recurso": "DOI software",
+    "Identificador": "10.5281/zenodo.8092754",
+    "URL de resolución": "https://doi.org/10.5281/zenodo.8092754",
+    "Cadena HTTP": "302 → 301 → 200",
+    "Destino final": "https://zenodo.org/records/8092754",
+    "API consultada": "https://api.datacite.org/dois/10.5281/zenodo.8092754",
+    "Título / nombre": "pandas-dev/pandas: Pandas",
+    "Versión": "v2.0.3"
   },
-  "respuesta_datacite": {
+  "respuesta_api": {
     "data": {
       "id": "10.5281/zenodo.8092754",
       "type": "dois",
