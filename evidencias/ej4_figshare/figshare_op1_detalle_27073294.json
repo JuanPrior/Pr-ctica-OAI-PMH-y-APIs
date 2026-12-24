@@ -1,0 +1,139 @@
+{
+  "files": [
+    {
+      "id": 49307626,
+      "name": "I_MONTE_CARLO_CAMPANIA_IWC.m",
+      "size": 7224,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49307626",
+      "supplied_md5": "eb637be6470233e5ff24069e16e4c47d",
+      "computed_md5": "eb637be6470233e5ff24069e16e4c47d",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 49307629,
+      "name": "PonticelliTransect_vG-RetentionFunction.xlsx",
+      "size": 18904,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49307629",
+      "supplied_md5": "47ea6c2f99193c774020fd35e0312a42",
+      "computed_md5": "47ea6c2f99193c774020fd35e0312a42",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 49307632,
+      "name": "SoilWaterStorage_Pos10-21.xlsx",
+      "size": 11854,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49307632",
+      "supplied_md5": "e4db5da312813aeeb3b97fcba39d63fe",
+      "computed_md5": "e4db5da312813aeeb3b97fcba39d63fe",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 49307638,
+      "name": "Confidence intervals_MAT",
+      "size": 260364680,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49307638",
+      "supplied_md5": "2b3b2125cbbd1d8d446f90c47b4c6abb",
+      "computed_md5": "2b3b2125cbbd1d8d446f90c47b4c6abb",
+      "mimetype": "application/csv"
+    },
+    {
+      "id": 49307887,
+      "name": "dati interpolati_MAT",
+      "size": 166049892,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49307887",
+      "supplied_md5": "40787060cd0bcebf04505fdb9c82f3b3",
+      "computed_md5": "40787060cd0bcebf04505fdb9c82f3b3",
+      "mimetype": "application/csv"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 19710883,
+      "full_name": "Paolo Nasta",
+      "first_name": "Paolo",
+      "last_name": "Nasta",
+      "is_active": true,
+      "url_name": "Paolo_Nasta",
+      "orcid_id": "0000-0001-9654-566X"
+    },
+    {
+      "id": 19724635,
+      "full_name": "Nunzio Romano",
+      "first_name": "Nunzio",
+      "last_name": "Romano",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-7276-6994"
+    },
+    {
+      "id": 19724641,
+      "full_name": "Caterina Mazzitelli",
+      "first_name": "Caterina",
+      "last_name": "Mazzitelli",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0003-2231-8872"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/_b_Root-zone_water-storage_capacity_and_uncertainty_b_b_An_intrinsic_factor_affecting_agroecosystem_resilience_to_drought_b_/27073294",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">Mapping ecosystem function indicators helps identify areas susceptible to drought, heat stress, and reduced agricultural production. This information can be used to prioritize areas for targeted interventions to tackle adverse climatic conditions and changes in land use. Root-zone water-storage capacity (<i>S</i><sub><em>R</em></sub>) is a commonly used variable of agroecosystem functioning, representing the maximum value of water stored within the root zone and accessible to vegetation for its productive growth. Mapping <i>S</i><sub><em>R</em></sub> over large spatial scales is only feasible through an oversimplification of real-world conditions. Under such circumstances, we propose to resort to soil-hydraulic-energy indices, namely the integral mean water capacity (IMWC) and the integral energy (IE) and an effective root-zone depth (<i>z</i><sub><em>R</em></sub>). Accordingly, more efficient and environmentally sensitive, albeit still simplistic, determination of the root-zone water-storage capacity is computed as <i>S</i><sub><em>R</em></sub><sub>,IMWC</sub> = <i>z</i><sub><em>R</em></sub>´IMWC, and validated against soil moisture measurements carried out along a transect. Subsequently, the <i>S</i><sub><em>R</em></sub><sub>,IMWC</sub> indicator was mapped in Campania, a 13,700 km<sup>2</sup> region in southern Italy. This study also addressed the issue of the propagation of epistemic uncertainty in input soil hydraulic parameters to the output response variable IMWC. This was accomplished using a Monte Carlo simulation technique that generated several equiprobable stochastic realizations from the multivariate set of data inputs. Finally, we assessed the potential utility of the integral capacity energy (ICE) composite indicator, computed as the ratio IMWC/IE in %, as a scoring parameter to identify Priority Intervention Areas (PIAs) where resilience to environmental challenges, including water scarcity, drought events, and post-fire conditions, could be enhanced.</p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 2,
+  "status": "public",
+  "size": 426452554,
+  "created_date": "2024-09-23T07:30:45Z",
+  "modified_date": "2024-09-23T07:30:45Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "ecosystem services, soil moisture, integral mean water content, digital soil mapping, Monte Carlo analysis, hazard assessment"
+  ],
+  "keywords": [
+    "ecosystem services, soil moisture, integral mean water content, digital soil mapping, Monte Carlo analysis, hazard assessment"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Nasta, Paolo; Romano, Nunzio; Mazzitelli, Caterina (2024). Root-zone water-storage capacity and uncertainty:An intrinsic factor affecting agroecosystem resilience to drought. figshare. Dataset. https://doi.org/10.6084/m9.figshare.27073294.v2",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 27073294,
+  "title": "<b>Root-zone water-storage capacity and uncertainty:</b><b>An intrinsic factor affecting agroecosystem resilience to drought</b>",
+  "doi": "10.6084/m9.figshare.27073294.v2",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/27073294",
+  "published_date": "2024-09-23T07:30:45Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/27073294",
+  "url_public_api": "https://api.figshare.com/v2/articles/27073294",
+  "url_private_html": "https://figshare.com/account/articles/27073294",
+  "url_public_html": "https://figshare.com/articles/dataset/_b_Root-zone_water-storage_capacity_and_uncertainty_b_b_An_intrinsic_factor_affecting_agroecosystem_resilience_to_drought_b_/27073294",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

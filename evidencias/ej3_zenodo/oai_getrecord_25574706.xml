@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-23T22:08:24Z</responseDate>
+  <request verb="GetRecord" identifier="oai:zenodo.org:25574706" metadataPrefix="oai_dc">https://zenodo.org/oai2d</request>
+  <GetRecord>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:25574706</identifier>
+        <datestamp>2026-12-23T22:00:15Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Gomes de Assis, Gilmara</dc:creator>
+          <dc:creator>Nunes da Fonseca e Silva, Jaio</dc:creator>
+          <dc:creator>de Melo Anastácio, Lívia</dc:creator>
+          <dc:creator>dos Santos Fernandes, Jullie</dc:creator>
+          <dc:creator>Mesquita Soares, Themis Cristina</dc:creator>
+          <dc:creator>de Sena Anchieta Rodrigues, Matheus</dc:creator>
+          <dc:creator>Cordeiro de Sousa, Maria Bernardete</dc:creator>
+          <dc:creator>de Araújo Tinôco Cabral, Breno Guilherme</dc:creator>
+          <dc:creator>Moreira Silva Dantas, Paulo</dc:creator>
+          <dc:date>2026-12-23</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Supplementary materials and data package for a systematic review and multilevel meta-analysis of follicular&amp;ndash;luteal phase differences in cognitive performance in naturally cycling eumenorrheic adults (42 studies qualitative; 22 studies, 64 estimates quantitative). Protocol registered in PROSPERO CRD420251178722. Manuscript under preparation for submission.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.25574706</dc:identifier>
+          <dc:identifier>oai:zenodo.org:25574706</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://osf.io/fy2jh</dc:relation>
+          <dc:relation>other:CRD420251178722</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.25574705</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>menstrual cycle</dc:subject>
+          <dc:subject>cognition</dc:subject>
+          <dc:subject>meta-analysis</dc:subject>
+          <dc:subject>eumenorrheic women</dc:subject>
+          <dc:subject>estradiol</dc:subject>
+          <dc:subject>progesterone</dc:subject>
+          <dc:title>Cognitive Performance Across the Menstrual Cycle: A Systematic Review and Multilevel Meta-analysis of Follicular–Luteal Phase Differences — supplementary materials</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+  </GetRecord>
+</OAI-PMH>

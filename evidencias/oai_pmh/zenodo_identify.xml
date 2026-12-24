@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-23T21:16:19Z</responseDate>
+  <request verb="Identify">https://zenodo.org/oai2d</request>
+  <Identify>
+    <repositoryName>Zenodo</repositoryName>
+    <baseURL>https://zenodo.org/oai2d</baseURL>
+    <protocolVersion>2.0</protocolVersion>
+    <adminEmail>info@zenodo.org</adminEmail>
+    <earliestDatestamp>2014-02-03T14:41:33Z</earliestDatestamp>
+    <deletedRecord>no</deletedRecord>
+    <granularity>YYYY-MM-DDThh:mm:ssZ</granularity>
+  </Identify>
+</OAI-PMH>

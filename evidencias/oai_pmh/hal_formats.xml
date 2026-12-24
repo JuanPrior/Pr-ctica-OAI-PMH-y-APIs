@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/oai/xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-23T21:16:22Z</responseDate>
+  <request verb="ListMetadataFormats">http://api.archives-ouvertes.fr/oai/hal/</request>
+  <ListMetadataFormats>
+    <metadataFormat>
+      <metadataPrefix>oai_dc</metadataPrefix>
+      <schema>http://www.openarchives.org/OAI/2.0/oai_dc.xsd</schema>
+      <metadataNamespace>http://www.openarchives.org/OAI/2.0/oai_dc/</metadataNamespace>
+    </metadataFormat>
+    <metadataFormat>
+      <metadataPrefix>oai_dcterms</metadataPrefix>
+      <schema>http://dublincore.org/schemas/xmls/qdc/dcterms.xsd</schema>
+      <metadataNamespace>http://purl.org/dc/terms/</metadataNamespace>
+    </metadataFormat>
+    <metadataFormat>
+      <metadataPrefix>oai_openaire</metadataPrefix>
+      <schema>https://www.openaire.eu/schema/repo-lit/4.0/openaire.xsd</schema>
+      <metadataNamespace>http://namespace.openaire.eu/schema/oaire/</metadataNamespace>
+    </metadataFormat>
+    <metadataFormat>
+      <metadataPrefix>oai_datacite</metadataPrefix>
+      <schema>https://schema.datacite.org/meta/kernel-4.7/metadata.xsd</schema>
+      <metadataNamespace>http://datacite.org/schema/kernel-4</metadataNamespace>
+    </metadataFormat>
+    <metadataFormat>
+      <metadataPrefix>xml-tei</metadataPrefix>
+      <schema>https://hal.archives-ouvertes.fr/documents/aofr.xsd</schema>
+      <metadataNamespace>http://hal.archives-ouvertes.fr</metadataNamespace>
+    </metadataFormat>
+  </ListMetadataFormats>
+</OAI-PMH>

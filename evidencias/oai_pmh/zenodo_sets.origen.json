@@ -1,0 +1,9 @@
+{
+  "url_solicitada": "https://zenodo.org/oai2d?verb=ListSets",
+  "url_final": "https://zenodo.org/oai2d?verb=ListSets",
+  "estado_http": 200,
+  "content_type": "text/xml; charset=utf-8",
+  "fecha_http": "Wed, 23 Dec 2026 21:16:21 GMT",
+  "guardada_utc": "2026-12-23T21:17:46.985813+00:00",
+  "origen": "petición en vivo"
+}

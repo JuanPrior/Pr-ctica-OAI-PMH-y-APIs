@@ -1,23 +1,15 @@
 {
   "ficha": {
-    "tipo_recurso": "ROR (organización)",
-    "identificador": "059hsda18",
-    "url_resolucion": "https://ror.org/059hsda18",
-    "cadena_http": [
-      {
-        "status": 429,
-        "url": "https://ror.org/059hsda18",
-        "location": null
-      }
-    ],
-    "destino_final": "https://ror.org/059hsda18",
-    "api": "ROR API v2: https://api.ror.org/v2/organizations/059hsda18",
-    "tipo_comprobado": "company, funder",
-    "titulo": "Apple (United States)",
-    "version": null,
-    "estado": "active"
+    "Tipo de recurso": "ROR",
+    "Identificador": "059hsda18",
+    "URL de resolución": "https://ror.org/059hsda18",
+    "Cadena HTTP": "429",
+    "Destino final": "https://ror.org/059hsda18",
+    "API consultada": "https://api.ror.org/v2/organizations/059hsda18",
+    "Título / nombre": "Apple (United States)",
+    "Versión": "—"
   },
-  "respuesta_ror": {
+  "respuesta_api": {
     "admin": {
       "created": {
         "date": "2018-11-14",

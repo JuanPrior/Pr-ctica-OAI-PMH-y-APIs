@@ -1,0 +1,171 @@
+{
+  "created": "2026-12-23T22:00:15.598888+00:00",
+  "modified": "2026-12-23T22:00:15.891131+00:00",
+  "id": 25574706,
+  "conceptrecid": "25574705",
+  "doi": "10.5281/zenodo.25574706",
+  "conceptdoi": "10.5281/zenodo.25574705",
+  "doi_url": "https://doi.org/10.5281/zenodo.25574706",
+  "metadata": {
+    "title": "Cognitive Performance Across the Menstrual Cycle: A Systematic Review and Multilevel Meta-analysis of Follicular–Luteal Phase Differences — supplementary materials",
+    "doi": "10.5281/zenodo.25574706",
+    "publication_date": "2026-12-23",
+    "description": "<p>Supplementary materials and data package for a systematic review and multilevel meta-analysis of follicular&ndash;luteal phase differences in cognitive performance in naturally cycling eumenorrheic adults (42 studies qualitative; 22 studies, 64 estimates quantitative). Protocol registered in PROSPERO CRD420251178722. Manuscript under preparation for submission.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Gomes de Assis, Gilmara",
+        "affiliation": null,
+        "orcid": "0000-0002-7198-3601"
+      },
+      {
+        "name": "Nunes da Fonseca e Silva, Jaio",
+        "affiliation": null
+      },
+      {
+        "name": "de Melo Anastácio, Lívia",
+        "affiliation": null
+      },
+      {
+        "name": "dos Santos Fernandes, Jullie",
+        "affiliation": null
+      },
+      {
+        "name": "Mesquita Soares, Themis Cristina",
+        "affiliation": null
+      },
+      {
+        "name": "de Sena Anchieta Rodrigues, Matheus",
+        "affiliation": null
+      },
+      {
+        "name": "Cordeiro de Sousa, Maria Bernardete",
+        "affiliation": null
+      },
+      {
+        "name": "de Araújo Tinôco Cabral, Breno Guilherme",
+        "affiliation": null
+      },
+      {
+        "name": "Moreira Silva Dantas, Paulo",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "menstrual cycle",
+      "cognition",
+      "meta-analysis",
+      "eumenorrheic women",
+      "estradiol",
+      "progesterone"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://osf.io/fy2jh",
+        "relation": "isPartOf",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "CRD420251178722",
+        "relation": "references",
+        "resource_type": "other",
+        "scheme": "other"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "25574705"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Cognitive Performance Across the Menstrual Cycle: A Systematic Review and Multilevel Meta-analysis of Follicular–Luteal Phase Differences — supplementary materials",
+  "links": {
+    "self": "https://zenodo.org/api/records/25574706",
+    "self_html": "https://zenodo.org/records/25574706",
+    "preview_html": "https://zenodo.org/records/25574706?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.25574706",
+    "self_doi": "https://doi.org/10.5281/zenodo.25574706",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25574706",
+    "reserve_doi": "https://zenodo.org/api/records/25574706/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/25574705",
+    "parent_html": "https://zenodo.org/records/25574705",
+    "parent_doi": "https://doi.org/10.5281/zenodo.25574705",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25574705",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:25574706/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:25574706/sequence/default",
+    "files": "https://zenodo.org/api/records/25574706/files",
+    "media_files": "https://zenodo.org/api/records/25574706/media-files",
+    "latest": "https://zenodo.org/api/records/25574706/versions/latest",
+    "latest_html": "https://zenodo.org/records/25574706/latest",
+    "versions": "https://zenodo.org/api/records/25574706/versions",
+    "draft": "https://zenodo.org/api/records/25574706/draft",
+    "access_links": "https://zenodo.org/api/records/25574706/access/links",
+    "access_grants": "https://zenodo.org/api/records/25574706/access/grants",
+    "access_users": "https://zenodo.org/api/records/25574706/access/users",
+    "access_request": "https://zenodo.org/api/records/25574706/access/request",
+    "access": "https://zenodo.org/api/records/25574706/access",
+    "communities": "https://zenodo.org/api/records/25574706/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/25574706/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/25574706/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/25574706/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/25574706/quota-increase",
+    "requests": "https://zenodo.org/api/records/25574706/requests"
+  },
+  "updated": "2026-12-23T22:00:15.891131+00:00",
+  "recid": "25574706",
+  "revision": 4,
+  "files": [
+    {
+      "id": "3776c875-b5ed-444d-b228-58a3e29f6214",
+      "key": "CMM2_SUPPLEMENTARY_FIGURES_SUBMISSION.docx",
+      "size": 8050336,
+      "checksum": "md5:f85c0c88c6895154ab07236b7c2c9f61",
+      "links": {
+        "self": "https://zenodo.org/api/records/25574706/files/CMM2_SUPPLEMENTARY_FIGURES_SUBMISSION.docx/content"
+      }
+    },
+    {
+      "id": "235a3646-6567-4fea-904a-a5bc4d985bd3",
+      "key": "CMM2_SUPPLEMENTARY_TABLES_SUBMISSION.docx",
+      "size": 61470,
+      "checksum": "md5:56ef2633d35ea5fde63942d9eedb691a",
+      "links": {
+        "self": "https://zenodo.org/api/records/25574706/files/CMM2_SUPPLEMENTARY_TABLES_SUBMISSION.docx/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "89866"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

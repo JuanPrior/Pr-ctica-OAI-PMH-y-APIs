@@ -1,0 +1,1523 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-23T21:19:11Z</responseDate>
+  <request verb="ListRecords" from="2025-10-01T00:00:00Z" until="2025-10-01T23:59:59Z" metadataPrefix="oai_dc">https://zenodo.org/oai2d</request>
+  <ListRecords>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241838</identifier>
+        <datestamp>2025-10-01T09:47:41Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Hagelskjær, Oskar</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Certificates of analyses (COAs) of samples 1-5. The COAs contain comperehensive morphological data on all individual particles in the twenty investigated subsamples.&amp;nbsp; &amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241838</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241838</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241837</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Supporting information 1 (SI1)</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240779</identifier>
+        <datestamp>2025-10-01T07:31:09Z</datestamp>
+        <setSpec>user-biosyslit</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Nazarov, Shokhruz</dc:creator>
+          <dc:creator>Xu, Ying</dc:creator>
+          <dc:creator>Jiang, Li-Yun</dc:creator>
+          <dc:creator>Qiao, Ge-Xia</dc:creator>
+          <dc:date>2025-09-29</dc:date>
+          <dc:description>Figure 11 Specimen No. 25927-1-1: apterous viviparous female of Indomasonaphis rumicis (Chakrabarti &amp;amp; Raychaudhuri): A. Dorsal view of head; B. Antenna; C. Mesosternal furca; D. Ultimate rostral segment; E. Hind tarsus; F. Marginal seta of abdominal tergite I; G. Siphunculus; H. Cauda. Scale bars: 0.10 mm.</dc:description>
+          <dc:identifier>https://doi.org/10.3897/zookeys.1253.157130.figure11</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240779</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.3897/zookeys.1253.157130</dc:relation>
+          <dc:relation>https://zenodo.org/record/17240746</dc:relation>
+          <dc:relation>https://zenodo.org/communities/biosyslit/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Aphidinae</dc:subject>
+          <dc:subject>clavate siphunculi</dc:subject>
+          <dc:subject>DNA barcode</dc:subject>
+          <dc:subject>key</dc:subject>
+          <dc:subject>new record</dc:subject>
+          <dc:subject>new species</dc:subject>
+          <dc:subject>taxonomy</dc:subject>
+          <dc:title>Figure 11 from: Nazarov S, Xu Y, Jiang L-Y, Qiao G-X (2025) A new species and two new records of Indomasonaphis Verma, 1971 (Hemiptera, Aphididae) from China. ZooKeys 1253: 343-362. https://doi.org/10.3897/zookeys.1253.157130</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17245880</identifier>
+        <datestamp>2025-10-01T18:47:20Z</datestamp>
+        <setSpec>user-biosyslit</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Pellegrini, Marco O. O.</dc:creator>
+          <dc:creator>Cornejo, Xavier</dc:creator>
+          <dc:creator>Morais, Isa Lucia De</dc:creator>
+          <dc:creator>De Almeida, Rafael F.</dc:creator>
+          <dc:creator>Michelan, Thaisa S.</dc:creator>
+          <dc:date>2025-09-25</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;&amp;lt;i&amp;gt;Commelina efoveolata&amp;lt;/i&amp;gt; (C.B.Clarke) L.M.Campb.&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Figs 5&amp;ndash;6; Table 1&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina efoveolata&amp;lt;/i&amp;gt; (C.B.Clarke) L.M.Campb. (Campbell in Hokche &amp;lt;i&amp;gt;et al.&amp;lt;/i&amp;gt; 2008: 714). &amp;ndash; &amp;lt;i&amp;gt;Commelina efoveolatum&amp;lt;/i&amp;gt; (C.B.Clarke) L.M.Campb. (Campbell in Hokche et al. 2008: 714), orth. var. &amp;ndash; &amp;lt;i&amp;gt;Phaeosphaerion efoveolatum&amp;lt;/i&amp;gt; C.B.Clarke (Clarke 1881: 136). &amp;ndash; &amp;lt;i&amp;gt;Phaeosphaerion efoveolatum&amp;lt;/i&amp;gt; C.B.Clarke var. &amp;lt;i&amp;gt;efoveolatum&amp;lt;/i&amp;gt; (Clarke 1881: 136). &amp;ndash; &amp;lt;i&amp;gt;Athyrocarpus efoveolatus&amp;lt;/i&amp;gt; (C.B.Clarke) Kuntze (Kuntze 1898: 319).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Etymology&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;The epithet is a combination of the Latin prefix ʻ &amp;lt;i&amp;gt;&amp;emacr;-&amp;lt;/i&amp;gt; ʼ (meaning ʻoppositionʼ) + ʻ &amp;lt;i&amp;gt;fovea&amp;lt;/i&amp;gt; ʼ (meaning ʻhole, pit, cavityʼ) + the suffix ʻ &amp;lt;i&amp;gt;-ole&amp;lt;/i&amp;gt; ʼ (indicating a diminutive) + the suffix ʻ &amp;lt;i&amp;gt;-&amp;amacr;tum&amp;lt;/i&amp;gt; ʼ (indicating the possession of a particular feature), in reference to its seeds lacking foveolas, distinguishing it from &amp;lt;i&amp;gt;C. leiocarpa&amp;lt;/i&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Type material&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;VENEZUELA &amp;ndash; &amp;lt;b&amp;gt;Aragua&amp;lt;/b&amp;gt; &amp;bull; prope Colonia Tovar, valley of San Carlos; 1854&amp;ndash;1855; fl., fr.; &amp;lt;i&amp;gt;A. Fendler 1555&amp;lt;/i&amp;gt;; lectotype: GH [GH00029569]!, designated by Hassemer (2020); isolectotype: K [K000363241]!.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Selected material examined&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Central America&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;COSTA RICA &amp;ndash; &amp;lt;b&amp;gt;San Jos&amp;eacute;&amp;lt;/b&amp;gt; &amp;bull; vicinity of El General; Nov. 1936; fl.; &amp;lt;i&amp;gt;A.F. Skutch 2893&amp;lt;/i&amp;gt;; K.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;HONDURAS &amp;ndash; &amp;lt;b&amp;gt;El Para&amp;iacute;so&amp;lt;/b&amp;gt; &amp;bull; slopes above Yuscar&amp;aacute;n, Montserrat; 25 Nov. 1958; fl.; &amp;lt;i&amp;gt;J.G. Hawkes et al. 2051&amp;lt;/i&amp;gt;; K.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;NICARAGUA &amp;ndash; &amp;lt;b&amp;gt;Matagalpa&amp;lt;/b&amp;gt; &amp;bull; Finca La Castilla, plantaciones de caf&amp;eacute;; 21 Jan. 1982; fl., fr.; &amp;lt;i&amp;gt;D. Castro 2353&amp;lt;/i&amp;gt;; HNMN, K, MO, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;PANAMA &amp;ndash; &amp;lt;b&amp;gt;Panam&amp;aacute;&amp;lt;/b&amp;gt; &amp;bull; Canal Zone, Corozal; 18 Dec. 1923; fl.; &amp;lt;i&amp;gt;P.C. Standley 27343&amp;lt;/i&amp;gt;; F, US.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;South America&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;COLOMBIA &amp;ndash; &amp;lt;b&amp;gt;Magdalena&amp;lt;/b&amp;gt; &amp;bull; Santa Marta; 1898&amp;ndash;1899.; fl., fr.; &amp;lt;i&amp;gt;H.H. Smith 2289&amp;lt;/i&amp;gt;; BR, CM, K, MO, P, VT.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;VENEZUELA &amp;ndash; &amp;lt;b&amp;gt;Distrito Federal&amp;lt;/b&amp;gt; &amp;bull; Cerro Avila, Quebrada Chacaito; 23 Dec. 1975; fl.; &amp;lt;i&amp;gt;B. Manara s.n.&amp;lt;/i&amp;gt;; K [K003932703], VEN.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Description&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Herbs&amp;lt;/i&amp;gt; 30&amp;ndash;150 cm tall, scrambling to scrambling-fruticose, perennial, medium-sized to robust, terrestrial or rupicolous. &amp;lt;i&amp;gt;Roots&amp;lt;/i&amp;gt; tuberous, cylindric. &amp;lt;i&amp;gt;Rhizome&amp;lt;/i&amp;gt; short. &amp;lt;i&amp;gt;Stems&amp;lt;/i&amp;gt; dimorphic, fibrous, branched from the base or almost so, primary branches scrambling to ascending, rooting only at the base, secondary branches longer than the primary branches, scrambling or twining, apex suberect to ascending; internodes 1.1&amp;ndash; 11.2 cm long, distally shorter, green, sometimes suffused with dark red to vinaceous, sparsely pilose with acicular hairs, hairs hyaline. &amp;lt;i&amp;gt;Leaves&amp;lt;/i&amp;gt; distichously-alternate, evenly distributed along the upper part of the stem, pseudopetiolate; sheaths 0.3&amp;ndash;1.8 cm long, light green suffused with dark red to vinaceous, sparsely to densely hispid, hairs acicular, hyaline, margin upright, sparsely to densely hispid, hairs acicular, hyaline; pseudopetiole inconspicuous to up to 4.5 mm long; blades 1.5&amp;ndash;12.4 &amp;times; 0.6&amp;ndash;3.1 cm, narrowly elliptic to elliptic to lanceolate, straight, membranous to thinly chartaceous, adaxially dark green, abaxially light green, adaxially sparsely to densely hispid, hairs acicular, hyaline, abaxially sparsely to densely hispid, hairs generally congested along the midvein, acicular, hyaline, base asymmetric, obtuse to round, margin flat, scabrid or ciliate with a mixture of prickle- and acicular hairs, hyaline to light brown, apex acuminate to long-acuminate; midvein conspicuous, adaxially impressed, abaxially prominently obtuse, secondary veins 3&amp;ndash;4 pairs, adaxially conspicuous, abaxially inconspicuous, becoming conspicuous on both sides when dry. &amp;lt;i&amp;gt;Synflorescence&amp;lt;/i&amp;gt; composed of a solitary main florescence, restricted to the apex of the stems and forming a dense second-degree synflorescence. &amp;lt;i&amp;gt;Inflorescences&amp;lt;/i&amp;gt; leaf-opposed, peduncle 0.9&amp;ndash;4.3 cm long, the same length or longer than &amp;frac12; length of the spathe, pendulous, pilose with acicular hairs, with a line of minute acicular hairs opposed to the spathe, hairs hyaline; spathe 1.8&amp;ndash;4.5 &amp;times; 1.3&amp;ndash;3.2 cm, cordate, continuous to the peduncle and pointing downwards, internally inconspicuously mucilaginous, base free, cordate, externally sparsely to densely hispid, hairs acicular, hyaline to light brown, apex acuminate, slightly falcate, veins 4&amp;ndash;5 pairs, inconspicuous, becoming conspicuous when dry; upper cincinnus vestigial, flowerless, peduncle inconspicuous or up to 2.3 mm long, included, gently recurved at pre-anthesis and anthesis, recurved and exserted at post-anthesis and fruit, glabrous with some odd hook-hairs towards the apex, hairs hyaline; lower cincinnus 1&amp;ndash;3-flowered, flowers mainly bisexual, rarely staminate, peduncle 0.8&amp;ndash;1.7 cm long, thickened in fruit, sparsely puberulous with minute hook-hairs. &amp;lt;i&amp;gt;Flowers&amp;lt;/i&amp;gt; chasmogamous, zygomorphic, enantiostylous (style gently dislocated to the opposite side to the medial stamen); floral buds 3.5&amp;ndash;7.4 &amp;times; 2.1&amp;ndash;5.7 mm, obovoid, light green or white to pale lilac-blue to light blue, pilose with acicular hairs, hairs hyaline; pedicel 2.8&amp;ndash;7.5 mm long, deflexed in bud and at anthesis, reflexed and elongating in fruit, light green, sparsely puberulous with minute hook-hairs, hairs hyaline; sepals light green, opaque, early deciduous in fruit, dorsal sepal 3.8&amp;ndash;6.1 &amp;times; 2.4&amp;ndash;4.5 mm, elliptic to narrowly triangular, concave, pilose along the midvein with acicular hairs, hairs hyaline, apex acute, lower sepals 4.4&amp;ndash;6.3 &amp;times; 3.6&amp;ndash;4.2 mm, sessile, free, widely elliptic, concave, glabrous, apex obtuse; paired petals 0.8&amp;ndash;1.4 &amp;times; 0.8&amp;ndash;1.2 cm, clawed, claw 2.3&amp;ndash;5.8 mm long, white, limb 5.8&amp;ndash;7.9 &amp;times; 8.7&amp;ndash;11.6 mm, widely reniform to widely rhombic-reniform, white to pale lilac-blue to light blue, base asymmetric, subtruncate, apex obtuse, medial petal 4.8&amp;ndash;7.4 &amp;times; 4.8&amp;ndash;7.2 mm, shortly-clawed, claw 0.2&amp;ndash;0.5 mm long, white, limb 4.6&amp;ndash; 6.9 &amp;times; 4.8&amp;ndash;7.2 mm, widely sagittate, entire, concave, opaque, concolourous with the paired petals, opaque, glabrous on both sides, apex obtuse to round; staminodes 2, medial staminode completely absent, filaments 2.4&amp;ndash;4.6 mm long, straight to arcuate-decurved, white, base light green, antherodes 0.5&amp;ndash;0.8 &amp;times; 0.9&amp;ndash;1.4 mm, X-shaped, yellow, minute pollen sacs between the upper and lower lobes present, non-polliniferous or producing very few grains, not apiculate between the upper lobes, upper lobes conspicuous, spathulate to obovate, smaller than the lower, lower lobes spathulate to obovate; lateral filaments 5.2&amp;ndash;7.1 mm long, gently sigmoid, geniculate distal to the middle, apex recurved, white, base light green, anthers 1.1&amp;ndash;1.7 &amp;times; 0.6&amp;ndash;0.9 mm, held near the antherodes and medial anther, sagittate, yellow, connective pale yellow to yellow, pollen pale yellow, drying yellow; medial filament 3.1&amp;ndash;4.4 mm long, straight to gently arcuate-recurved, apex decurved, white, base light green, anther 3.5&amp;ndash;4.7 &amp;times; 1.2&amp;ndash;1.9 mm, held near the antherodes and lateral anthers, linear-hastate, strongly curved, yellow, connective hastate, yellow, anther sacs appressed to each other for the upper &amp;frac23;, basal third with divergent anther sacs, pollen pale yellow, drying yellow; ovary 2.3&amp;ndash;3.5 &amp;times; 1.2&amp;ndash;2.3 mm, 3-carpellate, 5-ovulate, ellipsoid to widely ellipsoid, green, smooth, glabrous, style 4.8&amp;ndash;7.1 mm long, twice as long as the stamens, sigmoid, base tapering into the ovary, apex recurved, white, base light green, persistent in fruit, stigma truncate, tan-coloured to brownish-mauve. &amp;lt;i&amp;gt;Capsules&amp;lt;/i&amp;gt; 1&amp;ndash;3 per spathe, 5.2&amp;ndash;8.4 &amp;times; 4.8&amp;ndash;8.2 mm, subglobose to globose, sessile, fruit wall thick, apex apiculate due to the persistent style base, not constricted between the seeds when mature, dark burgundy to atro-vinaceous to black when mature, glaucous, smooth, 3-locular, indehiscent, dorsal locule 1-seeded, indehiscent, ventral locules 2-seeded, indehiscent. &amp;lt;i&amp;gt;Seeds&amp;lt;/i&amp;gt; monomorphic, 3&amp;ndash;4.2 &amp;times; 3.2&amp;ndash;3.6 mm, free from the capsule wall, widely triangular to triangular-ellipsoid, dorsally flattened, ventrally flattened, slightly cleft towards the embryotega, dark grey to black, testa rugose, densely farinose, farinae white, embryotega semilateral to semidorsal, inconspicuous, without a prominent apicule, hilum linear, on a strong ridge, ca the same length as the seed.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Distribution&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina efoveolata&amp;lt;/i&amp;gt; ranges from southern Honduras to Colombia and Venezuela (Fig. 6).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Ecology&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;It grows in the understory of montane forests of Central America and northern South America.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Phenology&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;It was found in bloom and fruits from November to January.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Vernacular name&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Canutillo morado (Venezuela).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Conservation&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina efoveolata&amp;lt;/i&amp;gt; presents a wide EOO (1 042 015 km 2) but a considerably narrow AOO (ca 444 km 2). This difference can be explained by the relatively small number of known records. Almost all known collections were made before 1990, with few extant populations confirmed by photographic records (iNaturalist observations 101449082; 106104484; 101678538; 247428520; 99267736). There is no further information on its populational trends. However, the montane forests of Central and northern South America are currently threatened by deforestation and urban growth. Thus, following the IUCN (2012) criteria and the IUCN Standards and Petitions Committee (2024) recommendations, we suggest &amp;lt;i&amp;gt;C. efoveolata&amp;lt;/i&amp;gt; be assessed as Vulnerable [VU, B2b(iii, iv, v), c(iii, iv)].&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;b&amp;gt;Remarks&amp;lt;/b&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;i&amp;gt;Commelina efoveolata&amp;lt;/i&amp;gt; has been historically considered a synonym of &amp;lt;i&amp;gt;C. leiocarpa&amp;lt;/i&amp;gt;, exclusively due to their indehiscent, glaucous and dark-coloured fruits. Campbell (2008) transferred &amp;lt;i&amp;gt;Phaeosphaerion efoveolatum&amp;lt;/i&amp;gt; C.B.Clarke to &amp;lt;i&amp;gt;Commelina&amp;lt;/i&amp;gt; as distinct from &amp;lt;i&amp;gt;C. leiocarpa&amp;lt;/i&amp;gt; but provided no explanation or rationale for that decision. Nonetheless, both species are morphologically distinct (Figs 5, 9), with their distribution overlapping slightly only in Honduras and Nicaragua (Fig. 6). They differ in stem branching pattern and pubescence (branched from the base or almost so, sparsely to densely hispid with acicular hairs in &amp;lt;i&amp;gt;C. efoveolata&amp;lt;/i&amp;gt; vs branched in the upper half or upper third, scabrid with a mixture of prickle- and hook-hairs in &amp;lt;i&amp;gt;C. leiocarpa&amp;lt;/i&amp;gt;), leaf-blade pubescence (adaxially sparsely to densely hispid with acicular hairs, abaxially sparsely to densely hispid with acicular hairs, hairs generally congested along the midvein vs adaxially glabrous to scabrid with a mixture of prickle- and hook-hairs, sometimes also sparsely pilose along the midvein, abaxially scabrid with a mixture of prickle- and hook-hairs and pilose along the midvein), leaf-blade margin (ciliate with a mixture of prickle- and acicular hairs vs papillose), spathe pubescence (externally sparsely to densely hispid with acicular hairs, margin scabrid or ciliate with prickle- or acicular hairs vs externally glabrous to scabrid with a mixture of prickle- and hook-hairs), sepal pubescence (dorsal sepal pilose along the midvein vs glabrous), petal colouration (white to light blue vs sky blue), antherodes colouration and morphology (yellow, upper lobes conspicuous, lower lobes spathulate to obovate vs white, upper lobes absent, lower lobes filiform), mature fruit colouration (dark burgundy to atro-vinaceous to black vs dark blue to bluish-black to black), and seed morphology (not cleft towards the embryotega, testa shallowly rugose vs cleft towards the embryotega, testa foveolate) (Table 1). Thus, we reestablish &amp;lt;i&amp;gt;C. efoveolata&amp;lt;/i&amp;gt; as an accepted and morphologically diagnosable species.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>Published as part of &amp;lt;i&amp;gt;Pellegrini, Marco O. O., Cornejo, Xavier, Morais, Isa Lucia De, De Almeida, Rafael F. &amp;amp; Michelan, Thaisa S., 2025, We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies, pp. 1-94 in European Journal of Taxonomy 1020&amp;lt;/i&amp;gt; on pages 21-25, DOI: 10.5852/ejt.2025.1020.3073, &amp;lt;a href="http://zenodo.org/record/17206695"&amp;gt;http://zenodo.org/record/17206695&amp;lt;/a&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17245880</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17245880</dc:identifier>
+          <dc:identifier>http://treatment.plazi.org/id/03FC3925FFF6FFBD42CC03579123F85F</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5852/ejt.2025.1020.3073</dc:relation>
+          <dc:relation>http://zenodo.org/record/17206695</dc:relation>
+          <dc:relation>http://publication.plazi.org/id/FFC5415DFFE2FFA543380118944FFFB7</dc:relation>
+          <dc:relation>https://biodiversitypmc.sibils.org/collections/plazi/03FC3925FFF6FFBD42CC03579123F85F</dc:relation>
+          <dc:relation>https://www.gbif.org/species/302295145</dc:relation>
+          <dc:relation>https://www.checklistbank.org/dataset/312479/taxon/03FC3925FFF6FFBD42CC03579123F85F.taxon</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17235203</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17206703</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245868</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245976</dc:relation>
+          <dc:relation>http://table.plazi.org/id/DF2AD8BBFFECFFAB438203359176FDFE</dc:relation>
+          <dc:relation>https://zenodo.org/communities/biosyslit/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245879</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:source>We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies, pp. 1-94 in European Journal of Taxonomy, 1020, 21-25, (2025-09-25)</dc:source>
+          <dc:subject>Biodiversity</dc:subject>
+          <dc:subject>Taxonomy</dc:subject>
+          <dc:subject>Plantae</dc:subject>
+          <dc:subject>Tracheophyta</dc:subject>
+          <dc:subject>Liliopsida</dc:subject>
+          <dc:subject>Commelinales</dc:subject>
+          <dc:subject>Commelinaceae</dc:subject>
+          <dc:subject>Commelina</dc:subject>
+          <dc:subject>Commelina efoveolata</dc:subject>
+          <dc:title>Commelina efoveolata L. M. Campb.</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17244990</identifier>
+        <datestamp>2025-10-01T16:00:13Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Liu, Suhang</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p dir="auto"&amp;gt;Inherited non-invasive intracellular recording by machine learning-coupled microelectrodes-electroporation system.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="auto"&amp;gt;Herein, an &amp;ldquo;Inherited Non-invasive Intracellular Recording&amp;rdquo; methodology was proposed, which was based on the fusion of artificial intelligence with MEA-electroporation system (AI-MEA-EP) to enable prolonged monitoring of intracellular APs in cardiomyocytes. It utilized MEA-electroporation (MEA-EP) for minimally invasive collection of intracellular signals transiently (~1 min), as well as non-invasive recording of extracellular signals in long-term. The recorded extracellular APs were converted into corresponding intracellular APs by a CNN-LSTM-based AI model enhanced by model self-calibration. The intracellular APs detected by the AI-MEA-EP exhibited high consistency with those physically obtained through MEA-EP. It was demonstrated to monitor cardiac intracellular AP under drug treatments and glucose challenging during &amp;gt;5 consecutive days. This method offered unique solution to achieve prolonged intracellular for advancing cardiac research.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="auto"&amp;gt;Citation If you've found this work useful, please cite.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="auto"&amp;gt;Issues Please report issues directly to&amp;nbsp;&amp;lt;a href="mailto:xiexi27@mail.sysu.edu.cn"&amp;gt;xiexi27@mail.sysu.edu.cn&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17244990</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17244990</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17244989</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>AI-MEA-EP</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17144564</identifier>
+        <datestamp>2025-10-01T10:40:59Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Salvador, Beatriz</dc:creator>
+          <dc:creator>Buba, Yehezkel</dc:creator>
+          <dc:creator>Jarić, Ivan</dc:creator>
+          <dc:creator>Medina, Albert</dc:creator>
+          <dc:creator>Roll, Uri</dc:creator>
+          <dc:creator>Salingré, Shira</dc:creator>
+          <dc:creator>Vardi, Reut</dc:creator>
+          <dc:creator>Sbragaglia, Valerio</dc:creator>
+          <dc:date>2025-09-17</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Public interest in fish species of the Mediterranean, according to Google Search Volume (Google Trends).&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17144564</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17144564</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/ValeSbra/Public-Interest-Mediterranean-Fish/tree/v1.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17144563</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Public Interest Mediterranean Fishes</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241061</identifier>
+        <datestamp>2025-10-01T08:04:59Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ebinyo Ogbowei, Bernard Otonye Stephen and Sunday Abraye</dc:creator>
+          <dc:date>2023-03-30</dc:date>
+          <dc:description>INTERVIEW: A CONVERSATION WITH AN AFRICAN LITERARY ICON,
+GABRIEL OKARA</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241061</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241061</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241060</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Niger Delta Research Digest, (2023-03-30)</dc:source>
+          <dc:subject>A CONVERSATION WITH AN AFRICAN LITERARY ICON</dc:subject>
+          <dc:subject>GABRIEL OKARA</dc:subject>
+          <dc:title>A CONVERSATION WITH AN AFRICAN LITERARY ICON, GABRIEL OKARA</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240920</identifier>
+        <datestamp>2025-10-01T07:44:19Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Brian Etire</dc:creator>
+          <dc:date>2023-03-30</dc:date>
+          <dc:description>The Assistant District Officers, Sir S.P.L. Beaumont on his Intelligence Report,
+he presented in 1940 about the Odual (Isaka) Clan in Degema Division in Owerri
+Province had asserted that people of Kugbo were lazy and care free. This paper
+re-evaluates this assertion with redressing the erroneous claims by investigating
+into the occupations and industry of the Kugbo people from Pre-colonial Periods
+and 1940and secondary sources. This study reveals that contrary to the
+Eurocentric assertion, the people of Kugbo were quite industrious as they
+engaged in numerous subsistence economic activities from the Pre-colonial
+times before the advent of European 'intruders', These economic and
+agricultural activities includefarming fishing, trading, craftsmanship, palm-oil
+production, and blacksmithing, among others. The significance of this research
+lies in the vivid exposition of the agricultural and economic enterprises of the
+Niger Delta peoples as a rebuttal to erroneous Eurocentric documentation.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240920</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240920</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240919</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Niger Delta Research Digest, (2023-03-30)</dc:source>
+          <dc:subject>Eurocentric assertions</dc:subject>
+          <dc:subject>occupation</dc:subject>
+          <dc:subject>industry</dc:subject>
+          <dc:subject>economic activities</dc:subject>
+          <dc:subject>Kugbo people</dc:subject>
+          <dc:title>OCCUPATIONS AND INDUSTRY IN THE NIGER DELTA: A STUDY OF KUGBO KINGDOM FROM PRE-COLONIAL TIMES TO 1940</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17242630</identifier>
+        <datestamp>2025-10-01T11:20:33Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Bauer, Daniel</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>This FAIR workflow platform is developed as a solution for executing and sharing FAIR (Findable, Accessible, Interoperable, Reuseable) workflows across research domains. It allows to execute and reuse machine-actionable workflows and resulting data, encapsulated in Research Object Crates (RO-Crates) and advertised via FAIR Signposting.</dc:description>
+          <dc:description>If you use this software, please cite it using the metadata from this file.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17242630</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17242630</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/Senckenberg-DCBiodivIT/fair-workflow-platform/tree/v1.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17242629</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>MIT License</dc:rights>
+          <dc:rights>https://opensource.org/licenses/MIT</dc:rights>
+          <dc:subject>FAIR</dc:subject>
+          <dc:subject>workflow</dc:subject>
+          <dc:subject>RO-Crate</dc:subject>
+          <dc:subject>Signposting</dc:subject>
+          <dc:title>FAIR Workflow platform</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241634</identifier>
+        <datestamp>2025-10-01T09:11:55Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Graphic Era University</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p dir="ltr"&amp;gt;Understand the complete&amp;nbsp;&amp;lt;a href="https://geu.ac.in/blog/gate-exam-eligibility-criteria-age-limit-and-attempts-explained/"&amp;gt;eligibility for GATE examination&amp;lt;/a&amp;gt; including qualification requirements, age limit, and number of attempts. This guide provides clarity for engineering and science graduates aiming to appear in the national-level test. With insights from Graphic Era (Deemed to be University), get accurate details to plan your GATE preparation effectively.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241634</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241634</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241633</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Eligibility for GATE Examination: Criteria, Age &amp; Attempts</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17245989</identifier>
+        <datestamp>2025-10-01T18:10:17Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Marian Laughery</dc:creator>
+          <dc:creator>Bastian Stark</dc:creator>
+          <dc:creator>Ben Morledge-Hampton</dc:creator>
+          <dc:creator>Steven A. Roberts</dc:creator>
+          <dc:creator>John J. Wyrick</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17245989</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17245989</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245988</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Laughery_dCPDseq-sourcedata_final</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17245878</identifier>
+        <datestamp>2025-10-01T18:01:00Z</datestamp>
+        <setSpec>user-biosyslit</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Pellegrini, Marco O.O.</dc:creator>
+          <dc:creator>Cornejo, Xavier</dc:creator>
+          <dc:creator>Morais, Isa Lucia De</dc:creator>
+          <dc:creator>De Almeida, Rafael F.</dc:creator>
+          <dc:creator>Michelan, Thaisa S.</dc:creator>
+          <dc:date>2025-09-25</dc:date>
+          <dc:description>Fig. 14 (next page). Commelina robusta Kunth. A. Habit. B. Leaf-sheath. C–D. Leaf. C. Leaf-blade. D. Detail of the midvein on the abaxial side of the blade. E. Inflorescence with spathe cut in half showing the cincinni arrangement. F–G. Flower. F. Front view of a bisexual flower. G. Close-up of a staminate flower showing the androecium. H. Inflorescence with spathe cut in half showing immature fruits. I. Dorsal and ventral view of ventral locule seeds. Photos: A, C by J. Freitas (N.T.L. Pena et al. 174, VIES); B, D–I by M.O.O. Pellegrini (Pellegrini 2, RFA). Scale bars: A = 3 cm; B, D, H = 5 mm; C = 2 cm; E = 4 mm; F = 1.5 mm; G = 2 mm; I = 1 mm.</dc:description>
+          <dc:description>Published as part of &amp;lt;i&amp;gt;Pellegrini, Marco O.O., Cornejo, Xavier, Morais, Isa Lucia De, De Almeida, Rafael F. &amp;amp; Michelan, Thaisa S., 2025, We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies, pp. 1-94 in European Journal of Taxonomy 1020&amp;lt;/i&amp;gt; on page 52, DOI: 10.5852/ejt.2025.1020.3073, &amp;lt;a href="http://zenodo.org/record/17206695"&amp;gt;http://zenodo.org/record/17206695&amp;lt;/a&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17245878</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17245878</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5852/ejt.2025.1020.3073</dc:relation>
+          <dc:relation>lsid:urn:lsid:plazi.org:pub:FFC5415DFFE2FFA543380118944FFFB7</dc:relation>
+          <dc:relation>http://publication.plazi.org/id/FFC5415DFFE2FFA543380118944FFFB7</dc:relation>
+          <dc:relation>https://zenodo.org/record/17206695</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245926</dc:relation>
+          <dc:relation>http://treatment.plazi.org/id/03FC3925FFD3FF92414205989038F8B8</dc:relation>
+          <dc:relation>https://zenodo.org/communities/biosyslit/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245877</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>European Journal of Taxonomy, 1020, 1-94, (2025-09-25)</dc:source>
+          <dc:subject>Biodiversity</dc:subject>
+          <dc:subject>Taxonomy</dc:subject>
+          <dc:subject>Plantae</dc:subject>
+          <dc:subject>Tracheophyta</dc:subject>
+          <dc:subject>Liliopsida</dc:subject>
+          <dc:subject>Commelinales</dc:subject>
+          <dc:subject>Commelinaceae</dc:subject>
+          <dc:subject>Commelina</dc:subject>
+          <dc:title>Fig. 14 in We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17247120</identifier>
+        <datestamp>2025-10-01T22:19:48Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>EL DARAZI, Saadallah</dc:creator>
+          <dc:creator>Kaja, Khaled</dc:creator>
+          <dc:date>2025-10-02</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17247120</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17247120</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17247119</dc:relation>
+          <dc:rights>info:eu-repo/semantics/restrictedAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Compass computing PLAMR</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239404</identifier>
+        <datestamp>2025-10-01T03:30:20Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>claude</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;h1&amp;gt;軟體開發結合人工智慧:2025企業轉型關鍵要素與三大產業應用場景解析&amp;lt;/h1&amp;gt;
+
+&amp;lt;p&amp;gt;嗯,2025年,Gartner說有八成企業客服都交給AI跑了。CaiGunn AI機器人一上線,流程直接跳出來:先丟FAQ上去、再微調回應、最後搞三輪訓練檢查,好像誰都逃不掉這套啦。4,200元一個月,PChome 24h可以看最新價錢。有些人每天通勤很久,比如2小時吧,如果只想要靜態FAQ的話,可以選Botpress FAQ Chatbot方案,每月2,200元 - 就是單純Q&amp;amp;A型的,設定快,但沒支援動態同步,也不能做多平台串接。
+
+另外,如果還要多語言和後台資料自動同步,用CaiGunn Plus多語言版,6,500元一個月。大概能同時處理超過1,000個知識點,回應差不多10到15秒搞定,可是部門標註比較慢,有些異常分流機制還得自己另外設。其實比較合適那種預算每月5,000元以上又客訴量大的金融或電商公司用。啊對了,要再進階,可以考慮gptBots.ai客服機器人,每個月7,900元,自動幫你把奇怪問題分出來導真人處理。麻煩的是,一開始訓練花費會很高、驗證步驟蠻多,只推薦大量複雜客服的巨型電商平台。
+
+懶得搞多平台、只是追求回覆速度快就選Botpress。如果很在意語言、要資料庫同步跟完善分流,就只能選CaiGunn Plus或gptBots.ai了。總之,每次客服回應都壓15秒內才行,資料丟進去、測試集拉一組、異常分流這三件事,不做保證被罵慘,老實講這已經是2025年AI軟體開發規格的基本盤,不管累不累都不能跳過欸。&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;lt;a href="https://claude.ai/public/artifacts/c8b5dee2-ed26-454e-87ce-f4f1bbc9cbb2"&amp;gt;Here's a deeper dive over at [ 產業導入AI開發 會遇到什麼問題、企業數據驅動 為什麼重要 ]&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;lt;a href="https://claude.ai"&amp;gt;For further reading, check out over on [ claude ]&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;你看這數字超狂的啦!Infragistics 2024年AI決策者報告直接點名,73.0%科技圈高層坦白講:明年(就是2025)工作重心非AI莫屬 - 如果還在觀望不導入AI,那真的是落隊了,等於告訴競爭對手可以直接超你車!喔,另外,預算管得有多死?TrendForce 2024Q2台灣中型企業SaaS調查顯示,高達77.6%的IT主管乾脆直接畫底線,每個月採購不能破新台幣10萬元 - 選方案就變成你要瘋狂拆規格、ROI、CP值,有一點懶就會爆踩坑。}
+
+{欸補充!還有IDC Taiwan 2024年3月也做過統計,75.0%企業今年至少把AI硬塞進一個開發流程欸,而且55.1%主管主攻目標是『任務自動化』,講白一點就是怕人家跑更快自己被甩啊!所以各家產品強調API自由度、工時公開、還要多雲能混搭,都不是隨便說說。說實話,最關鍵其實藏在預算配比那塊,大概3成人不囉唆直接灑滿額,其它7成拼命卡50-100K上下,你只要懂得抓到對的類型與預算段,其實爆雷機率瞬間腰斬超有感。&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;哇,這件事你一定會覺得超酷的啦!IDC Taiwan在2024年3月有公開說,欸你知道嗎,現在已經有大概75%的台灣企業今年真的已經把AI「至少導入一條開發流程」了喔,雖然感覺操作起來其實不太難,但是…真的眉眉角角爆炸多,有時候會忽略掉細節然後就卡關。對了,想要在2025三個主要產業部門裡搞A/B測試的話,我覺得可以分幾個步驟像這樣下去玩(咦,其實也沒有很難但動作要快才跟得上):
+
+首先啦,你先抓出兩組要比賽的人馬,每組人數最低50人,直接從專案名單或公司通訊錄挑,不過分配的時候千萬要注意資深和新手最好都混合一下(這真的重要,不然資料會偏)。檢查時就看你的列表成員資料是不是填完整,而且都分好小組又已經上傳好了—這點一定要確認喔!
+
+接下來是,每一隊安裝自家的AI協作工具啦~全部人的系統都記得設定同樣一份流程任務,比如說設計、審核還有那種自動回覆規則等等,只能用SaaS平台預設好的操作介面,就是按那幾顆按鈕啦。到時候只要在系統主頁看到任務名稱後面出現綠色勾勾啟動,那就沒問題了齁。
+
+第三就是自己訂監控表,每天準時紀錄「完工率」、「平均協作反應時效」,還有欸欸,用Google Forms記得定期推週問卷給大家填使用滿意度,0到5分可以快選;如果某個階段延誤或是哪裡怪怪亮紅燈、黃燈啥的,監控畫面馬上跳警告通知!對,你的報表每週一定要抓齊所有數字,而且異常紅黃警示燈狀態絕對可以直接追蹤來源。
+
+再來很關鍵的是,要加入非技術背景單位測試嘛,例如像法務主管拉進雙重簽核程序,再依照各角色權限做階層管理,那責任交叉覆核比較不怕漏洞;如果發生什麼指標暴增暴跌,很誇張那種,就直接留言群組協調處理千萬別用電子郵件,一律即時聊天室刷一波才行~檢查點就是你必須有偵測並追回歷史爭議紀錄,加內稽複核清單全程追蹤沒錯。
+
+最後收尾也不能鬆懈啊,全程蒐集到的重要數據還有所有客訴案例整包給PM水平比對,要是哪邊結論看不懂或是感覺疑惑,大膽點直接打給IDC市調顧問熱線問清楚!最終成品:A/B兩組對照總整理報表生成PDF檔案,一鍵存檔備查完全沒問題!&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;💡 版本切片思路  
+1. 有經驗的夥伴都會把AI協作工作分成小步驟存下各階段結果,不是一口氣全部跑完。2. 重要點是每一版記錄都保留檔案,臨時發生bug,資深的人可以馬上調資料,看這3小時內修改哪裡出錯,也能回溯追責或精準微調。3. 嗯,新手基本只看最後成果,中間細節漏掉一大堆,萬一出問題很難查回去,比對修正也慢。4. 整體下來每次專案改起來,其實省時幅度大概有20%啦。
+
+💡 語境微調要訣  
+1. 說實話,那種厲害的專案管理者通常自己設計一套Prompt庫,把各部門講慣用語跟平常工作偏好的用詞全部搜集下來放進去,不靠默認預設語法而已。2. 新手常常就直接貼官方那幾行用詞,所以產出的內容比較不接地氣,也沒什麼在地習慣導向,回應本地需求機率低不少,大約差個三成效果吧。3. 很多團隊不太重視這塊流程建置,但老鳥反而最愛這一步,可以幫忙彌補剛開始模型回饋怪怪的適應問題。
+
+💡 負評處理SOP  
+1. 老練團隊不是只拼好評,而是會針對差評個別標註:把分數偏低案例挑出、細拆成「是哪個步驟卡關」。2. 嗯…一般初階管理就算平均值啦,但行家懂得從最低分一路往前倒推源頭,因此提早發現藏起來的流程斷裂點或人為疏漏,很有機會還沒全面惡化就提前做修正因應。3. 現場糾錯空間等於比單純依賴最終滿意度高大概60%。4. 搞不好你一星期前就解決主因了,而不是到指標全面爛才發現問題所在。
+
+💡 自動偵錯配置撇步  
+1. 欸,有經驗的都知道最好加裝自動紀錄異常腳本喔,就讓系統日誌自己擷取那種,比人工刷新檢查還快啦。2. 新人有時嫌麻煩偷懶但臨時出事容易補救不及,相較下老手三分鐘內抓取最新稽核數據完全不拖延。3. 總結一下,自動配置多花不了多少工夫,可是後續突發狀況拉開整組效率和穩定性的關鍵,其實就在這些基本配備上差很多吧。&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;★ 這幾招讓你 2025 軟體開發+AI 轉型,不用大動作也能小步快跑,團隊效率直接升級。
+
+1. 馬上試用 1 個 AI 生成工具,10 分鐘內出第一版專案報告,別怕亂試,2025 很多工具都強調快產出。 這樣會發現適合自己需求的 AI 工具,短時間省下查資料的力氣。(1 天內看你完成報告的速度有沒有提升 30%)
+2. 開始從團隊每週例會挑 3 個重複性任務,用 AI 幫忙處理,例如自動回覆或數據整理,實驗看看。 能減少重複勞力,讓大家把腦袋用在更有挑戰性的專案上。(2 週後比較團隊重複性工時有沒有下降 20%)
+3. 直接用 2025 年新出的低程式碼平台,前 5 個流程先搬上去,手動和自動比比看。 低程式碼可以讓非工程師也加入開發,協作更快,不用等工程師有空。(7 天後看這 5 個流程跑起來有沒有快一倍)
+4. 記得要每天花 5 分鐘試試 AI 協作工具,比如自動分派工作、討論紀錄即時生成,別只是聽別人說好用,自己玩過最有感。 這樣可以很快找到阻塞點,及早調整溝通方式,避免團隊失聯或資訊落差。(一週後檢查專案溝通紀錄完整度有沒有提升 50%)&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239404</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239404</dc:identifier>
+          <dc:language>zho</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239403</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>軟體開發 怎麼用AI提升效率</dc:subject>
+          <dc:subject>人工智慧 軟體專案協作好處</dc:subject>
+          <dc:subject>產業導入AI開發 會遇到什麼問題</dc:subject>
+          <dc:subject>企業數據驅動 為什麼重要</dc:subject>
+          <dc:subject>AI生成工具 怎麼選擇最適合</dc:subject>
+          <dc:title>軟體開發結合人工智慧:2025企業轉型關鍵要素與三大產業應用場景解析</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241714</identifier>
+        <datestamp>2025-10-01T09:21:07Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>yurui12138</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This is the first release.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241714</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241714</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/yurui12138/PT-RAG/tree/v1.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241713</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>yurui12138/PT-RAG: PT-RAG</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17244569</identifier>
+        <datestamp>2025-10-01T14:58:56Z</datestamp>
+        <setSpec>user-sgdhospital</setSpec>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Dr. Miguel Torres</dc:creator>
+          <dc:date>2025-08-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Resumen ejecutivo y resultados preliminares de un ensayo cl&amp;iacute;nico multic&amp;eacute;ntrico fase II sobre la eficacia de la radioterapia hipofraccionada en tumores s&amp;oacute;lidos abdominales.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17244569</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17244569</dc:identifier>
+          <dc:language>spa</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/sgdhospital/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17244568</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Ensayo Clínico</dc:subject>
+          <dc:subject>Investigación</dc:subject>
+          <dc:subject>Radioterapia</dc:subject>
+          <dc:subject>Tumores Sólidos</dc:subject>
+          <dc:subject>Hipofraccionada</dc:subject>
+          <dc:title>Informe intermedio - Ensayo de radioterapia avanzada 2025</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239988</identifier>
+        <datestamp>2025-10-01T05:52:06Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Christian, Arvitio</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239988</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239988</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239987</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>The Role of Technology in the Integration of Internet of Things and Artificial Intelligence in Smart Agriculture Practices in Developing Countries: A Bibliometric Analysis</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17244489</identifier>
+        <datestamp>2025-10-01T14:44:51Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>vmarcilio-silva</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;First Release&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17244489</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17244489</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/vmarcilio-silva/data_on_biodiversity_humanwellbeing_agriculturalproduction_SC_Brazil/tree/First</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17244488</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>vmarcilio-silva/data_on_biodiversity_humanwellbeing_agriculturalproduction_SC_Brazil: data_on_biodiversity_humanwellbeing_agriculturalproduction_SC_Brazil</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:15761293</identifier>
+        <datestamp>2025-10-01T11:49:57Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Rednyk, Serhiy</dc:creator>
+          <dc:creator>Dohnal, Petr</dc:creator>
+          <dc:creator>Hernández Alvarez, Octavio Emmanuel</dc:creator>
+          <dc:creator>Roučka, Štěpán</dc:creator>
+          <dc:creator>Plašil, Radek</dc:creator>
+          <dc:creator>Glosík, Juraj</dc:creator>
+          <dc:date>2025-06-28</dc:date>
+          <dc:description>&amp;lt;h1&amp;gt;H3+ + H2 ternary association raw experimental data&amp;lt;/h1&amp;gt;
+&amp;lt;p&amp;gt;Authors: S. Rednyk, P. Dohnal, O. E. Hernandez Alvarez, S. Roucka, R. Plasil, J. Glosik&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Charles University, Faculty of Mathematics and Physics, Department of Surface and Plasma Science&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Raw experimental data from a study of H3+ + H2 ternary association.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Published in: S. Rednyk, P. Dohnal, O. E. Hernandez Alvarez, S. Roucka, R. Plasil, J. Glosik, State specificity in association reaction of H3+ with H2, J. Chem. Phys. (2025), &amp;lt;a href="https://doi.org/10.1063/5.0288708" target="_blank" rel="noopener"&amp;gt;https://doi.org/10.1063/5.0288708&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.15761293</dc:identifier>
+          <dc:identifier>oai:zenodo.org:15761293</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.15761292</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>H3+ + H2 ternary association raw experimental data</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17036528</identifier>
+        <datestamp>2025-10-01T06:25:16Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>NIMMAHNRATANAKUL, LUNCHANAWAT</dc:creator>
+          <dc:date>2025-09-02</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span&amp;gt;This article explores Miacis, a small carnivorous mammal from the Paleocene&amp;ndash;Eocene (~62&amp;ndash;33 million years ago), regarded as the ancestral root of modern Carnivora. With its civet-like body, long tail, and arboreal lifestyle, Miacis was an omnivore feeding on insects, small animals, and fruits. Although not a dog itself, Miacis is the common ancestor of today&amp;rsquo;s quadrupedal carnivores, including the gray wolf (Canis lupus) and the domestic dog (Canis familiaris).&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17036528</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17036528</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17036475</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Miacis</dc:subject>
+          <dc:subject>Ancestral Carnivore</dc:subject>
+          <dc:subject>Canid Evolution</dc:subject>
+          <dc:title>Miacis - The Ancestor of Modern Carnivores, Including Wolves and Dogs</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246090</identifier>
+        <datestamp>2025-10-01T18:27:12Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Tharanitha, Sakthivel</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246090</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246090</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17246089</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>GROCERY INVENTORY &amp; SHOPPING ASSISTANT</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17243172</identifier>
+        <datestamp>2025-10-01T12:20:11Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Gianluca Christos Kikidis</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This is the online data repository accompanying the following manuscript:&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;strong&amp;gt;Transcriptomics and proteomics of projection neurons in a circuit linking hippocampus with dorsolateral prefrontal cortex in the human brain.&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17243172</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17243172</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17243171</dc:relation>
+          <dc:rights>info:eu-repo/semantics/restrictedAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Transcriptomics and proteomics of projection neurons in a circuit linking hippocampus with dorsolateral prefrontal cortex in the human brain</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240910</identifier>
+        <datestamp>2025-10-01T07:43:09Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>楊德倫</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Re-ranking Driven Knowledge Retrieval with AI Agents and Knowledge Graphs
+v1.0.0&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240910</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240910</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/telunyang/AgentKR/tree/v1.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240909</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>telunyang/AgentKR: Init for the preview version of AgentKR</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239950</identifier>
+        <datestamp>2025-10-01T05:42:47Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Kaur, Amritpreet</dc:creator>
+          <dc:creator>Sharma, Komal</dc:creator>
+          <dc:date>2025-09-30</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239950</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239950</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239949</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Factorial | Journal of Engineering, Management, and Technology, 1(1), (2025-09-30)</dc:source>
+          <dc:subject>Machine Learning</dc:subject>
+          <dc:subject>Supervised Learning</dc:subject>
+          <dc:subject>Semi-Supervised Learning</dc:subject>
+          <dc:subject>Unsupervised Learning</dc:subject>
+          <dc:subject>Artificial Intelligence</dc:subject>
+          <dc:subject>Artificial Neural Network</dc:subject>
+          <dc:title>Exploring Machine Learning Methods: A Detailed Survey</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240143</identifier>
+        <datestamp>2025-10-01T06:11:11Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Mohammed Lawal Shuaibu and Fidelis Achoba</dc:creator>
+          <dc:date>2017-12-01</dc:date>
+          <dc:description>This paper is an assessment of the gradual rise of the British owned Royal Niger Company
+(RNC) to power in the Niger-Benue confluence area and the schemes it devised in outwitting
+other European trading companies on the River Niger in the 19th century. Historical
+approaches were adopted as methodology for this paper. These included primary and
+secondary sources from archives and libraries. Relevant materials were carefully studied and
+analyzed using historical methods. The paper agrees that the discovery of the mouth of the
+Niger by Richard and John Landers in 1830, and the realization of the navigability of the river
+from the Gulf of Guinea to the interior galvanised Britain into scrambling for the ownership
+and control of the Niger-Benue confluence area. The paper unravels that the Eurocentric
+claims that Africans on the banks of the Niger knew little about the river than fishing on it
+before the arrival of the Europeans is no longer tenable. In the course of their exploration, the
+Lander Brothers came into contact with the lieutenants of the Attah Igala in the confluence
+area. The explorers acknowledged them as "the war chiefs of the river." The Attah Igala had
+chiefs on the river that were collecting duties and tolls on his behalf. It took the
+amalgamation of British companies in the area to be able to earn monopoly against other
+European companies. A charter signed with the RNC for it to deploy force to be able to take
+absolute control of the area from the local chiefs.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240143</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240143</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240142</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Niger Delta Research Digest, (2017-12-01)</dc:source>
+          <dc:subject>Niger-Benue confluence; Gulf of Guinea; Lander Brothers; Attah Igala; Royal Niger Company</dc:subject>
+          <dc:title>Inland Waterways Administration in Nigeria before 1900: A Review of Nautical Occupational Intergroup Relations</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239722</identifier>
+        <datestamp>2025-10-01T04:58:15Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Payton Ison</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Asari Brainstem proposes a conversation-level control plane for LLMs that enables mid-utterance expert switching while preserving persona, safety, and task context. We introduce two mechanisms—Multi-Granular Gating (MGG) and On-the-Fly Expert Switching (OFES)—plus a Session Working Memory (SWM) schema that carries lightweight, typed state across experts. The release includes a pdflatex-safe manuscript and an evaluation spec (MIDAS) to benchmark switch latency, expert appropriateness, persona consistency, and safety.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239722</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239722</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/paytonison/thalamus/tree/paper</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239721</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>paytonison/thalamus: Asari Brainstem: Dynamic Mid–Conversation Expert Switching for Conversational MoE Systems</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239658</identifier>
+        <datestamp>2025-10-01T04:52:06Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Priyanka Bhati</dc:creator>
+          <dc:date>2025-09-28</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;The debate on the Uniform Civil Code (UCC) occupies a central place in India&amp;rsquo;s constitutional and socio-legal discourse. Envisaged under Article 44 of the Directive Principles of State Policy, the UCC aims to establish a uniform set of secular civil laws applicable to all citizens without discrimination based on religion, caste, sex or community. Its primary objective is to promote equality, ensure gender justice, simplify the legal framework and strengthen the secular character of the nation, thereby harmonising the diverse personal laws that govern Indian society.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;The idea of the UCC has deep historical roots. During the colonial period, the British codified criminal and commercial laws but deliberately refrained from interfering with personal laws to prevent protests from religious communities. After independence, the Constituent Assembly debated the desirability of the UCC. Still, it ultimately retained it as a Directive Principle rather than a justiciable right, thereby striking a balance between national uniformity and religious autonomy. The judiciary has further shaped this discourse through landmark cases such as Mohammed Ahmed Khan v. Shah Bano Begum (1985), Sarla Mudgal v. Union of India (1995), and Shayara Bano v. Union of India (2017), which highlighted the tension between personal laws and constitutional guarantees of equality and dignity.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;Despite significant challenges such as cultural diversity, concerns of minorities, and political sensitivities, the prospects for a Uniform Civil Code (UCC) remain strong. Initiatives such as the Goa Civil Code and the Uttarakhand Uniform Civil Code Act (2024) suggest that a phased, consultative, and rights-based approach can pave a pragmatic path towards a uniform civil framework for all citizens.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239658</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239658</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Indian Journal of Modern Research and Reviews</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239657</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Indian Journal of Modern Research and Reviews, 3(9), 81-85, (2025-09-28)</dc:source>
+          <dc:subject>Uniform Civil Code; Personal Law; Gender Equality; Constitutional Directives; Religious Diversity; Legal Reform.</dc:subject>
+          <dc:title>Uniform Civil Code (UCC): Challenges and Prospects</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240553</identifier>
+        <datestamp>2025-10-01T07:21:24Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Asma Naimathullah,Nooruddin,Naseer Ahmed,Noor Ahmed</dc:creator>
+          <dc:date>2025-09-30</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240553</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240553</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240552</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Spectrum of Engineering Sciences, (2025-09-30)</dc:source>
+          <dc:title>DECODING MATHEMATICAL STRUGGLES AMONG 9TH, 10TH, AND INTERMEDIATE GIRL STUDENTS USING AI-BASED ANALYSIS</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17242962</identifier>
+        <datestamp>2025-10-01T11:53:51Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Alijonov Bahtiyor Xoshimovich Nabiyev Raximjon Rasuljon  o'g'li Komilov Javoxir Kozimjon o'g'li Mirkomilov Raxmonali Zokirjon o'g'li</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17242962</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17242962</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17242961</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>HARBIY TA'LIM VA YOSH AVLOD ONGIDA VATANPARVARLIK TUYG'USINI SHAKLLANTIRISH MASALALARI</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17071728</identifier>
+        <datestamp>2025-10-01T15:42:41Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>ÜNAL, Ezgi</dc:creator>
+          <dc:date>2025-09-07</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span&amp;gt;Gig işler, bilgi teknolojilerinde artan gelişmeler ve k&amp;uuml;reselleşmenin hız kazanması ile ortaya &amp;ccedil;ıkmış yeni istihdam modellerinden biri olarak ifade edilmektedir. Dijitalleşmenin işg&amp;uuml;c&amp;uuml; piyasalarına etkisi ile başlayan gig işler &amp;ouml;zellikle son d&amp;ouml;nemde Covid-19 pandemisinin hız kazandırdığı uzaktan &amp;ccedil;alışma ve proje tabanlı &amp;ccedil;alışma k&amp;uuml;lt&amp;uuml;r&amp;uuml;n&amp;uuml;n yaygınlaşması ile artış g&amp;ouml;stermiştir. S&amp;ouml;z konusu istihdam bi&amp;ccedil;imi ek gelir sağlama ve esnek &amp;ccedil;alışma k&amp;uuml;lt&amp;uuml;n&amp;uuml;n avantajlı y&amp;ouml;nlerini b&amp;uuml;nyesinde taşırken işin s&amp;uuml;reksizliğine bağlı gelir g&amp;uuml;vencesizliği ve sosyal g&amp;uuml;venlik imk&amp;acirc;nlarının yetersizliği sebebiyle bazı araştırmalarda prekarya kavramı ile kullanılmıştır. Bu &amp;ccedil;alışma ise, gig işler alanına farklı bir bakış a&amp;ccedil;ısı ile yaklaşmakta ve gig işlerin başta engelliler olmak &amp;uuml;zere dezavantajlı grupların ekonomiye katılımı i&amp;ccedil;in bir fırsat olabilirliği &amp;uuml;zerine cevap aramaktadır. Bu kapsamda Zimbabwe" de ve T&amp;uuml;rkiye" de bir grup engellinin gig işlere yaklaşımı, gig işlerde &amp;ccedil;alışma motivasyonu ve kavramı değerlendirmeleri s&amp;ouml;ylem analizi ile incelenmiş ve alan yazınında mevcut tartışma ve bulgular ile desteklenerek s&amp;ouml;z konusu araştırma sorusuna yanıt aranmıştır. Araştırma kapsamında gig işlerin ek gelir sağlama, işyerinde ayrımcılık ve etiketlemeyi &amp;ouml;nleme, becerileri kanıtlama fırsatı sunması ve iş tabanlı rehabilitasyon i&amp;ccedil;in dezavantajlı gruplar i&amp;ccedil;in ideal sayılabilecek işler kategorisinde alınırken iş ve gelir g&amp;uuml;vencesizliği, sosyal g&amp;uuml;venlik imkanlarının yoksunluğu ve bilgi teknolojilerine erişimde fırsat eşitliğini derinleştirmesi y&amp;ouml;n&amp;uuml;yle dezavantajlı kesimlerin sosyo- ekonomik y&amp;ouml;nden olumsuz etkileyebileceği sonu&amp;ccedil;larına varılmıştır.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17071728</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17071728</dc:identifier>
+          <dc:language>tur</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17071727</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>ULUSAL VE ULUSLARARASI SOSYOLOJİ EKONOMİ DERGİSİ, 5(10), 554-568, (2025-09-07)</dc:source>
+          <dc:title>Gig İşler Dezavantajlı Grupların Ekonomiye Katılımı İçin Bir Fırsat Olabilir mi? Türkiye'de ve Zimbabwe'de Engelliler Üzerine Nitel Bir Araştırma</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17243494</identifier>
+        <datestamp>2025-10-01T13:02:20Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Denslow, William Wallace</dc:creator>
+          <dc:date>1903-01-01</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17243494</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17243494</dc:identifier>
+          <dc:publisher>G.W. Dillingham Co.</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17243493</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Denslow's Three Bears</dc:title>
+          <dc:type>info:eu-repo/semantics/book</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17244672</identifier>
+        <datestamp>2025-10-01T15:09:44Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>ОМАРХАН САБИРА,</dc:creator>
+          <dc:creator>ОҢҒАРБАЕВА ƏСЕМ</dc:creator>
+          <dc:creator>АХТАЕВА М.</dc:creator>
+          <dc:date>2025-09-15</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span lang="KZ"&amp;gt;Жобалық жұмыста қолжетімді үй жағдайында сүттегі ГМО-ны анықтау əдістері зерттелді. Эксперименттік бөлімде йод пен спиртті қолдану арқылы сүт құрамын зерттеуге қол жеткізілді, ал табиғи сүт пен күмəнді сүтті қолданғанда, өсімдікте əртүрлі құбылыстар байқалды. Бұл əдістермен тікелей ГМО-ның бар немесе жоқ екені анықталмаса да, үй жағдайында күмəнді сүттердің құрамында тұрақтандырғыштардың болатынына қол жеткіздік. Бұл зерттеу жұмысы тұтынып жүрген сүт өнімінің табиғилығын қолжетімді түрде тексеруге мүмкіндік береді.&amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17244672</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17244672</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17244671</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>IN THE WORLD OF SCIENCE AND EDUCATION, 9(9), 102-104, (2025-09-15)</dc:source>
+          <dc:subject>ГМО, табиғи сүт, қоспасы бар сүт, йод, спирт, өсімдік;</dc:subject>
+          <dc:title>СҮТ ӨНІМІНДЕ ГМО БАР/ЖОҒЫН АНЫҚТАУ</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17243278</identifier>
+        <datestamp>2025-10-01T12:34:22Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Orhan, Efe can</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This project presents a computational study of human hemoglobin (PDB ID: 1A3N) through Python-based structural analysis and interactive 3D visualization.&amp;lt;br&amp;gt;It includes:&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;
+&amp;lt;p&amp;gt;Python scripts for chain analysis, residue composition, and RMSD calculations,&amp;lt;/p&amp;gt;
+&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;
+&amp;lt;p&amp;gt;An interactive 3D HTML model for structural exploration,&amp;lt;/p&amp;gt;
+&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;
+&amp;lt;p&amp;gt;A detailed research report summarizing the findings.&amp;lt;/p&amp;gt;
+&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;The software demonstrates the integration of computational biology methods with visualization tools, making it useful for both research and educational purposes.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;GitHub Repository:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/efe4r/hemoglobin_project" target="_new" rel="noopener"&amp;gt;https://github.com/efe4r/hemoglobin_project&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17243278</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17243278</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17243277</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>bioinformatics</dc:subject>
+          <dc:subject>protein structure</dc:subject>
+          <dc:subject>hemoglobin</dc:subject>
+          <dc:subject>3D visualization</dc:subject>
+          <dc:subject>Python</dc:subject>
+          <dc:subject>py3Dmol</dc:subject>
+          <dc:title>3D Structural Analysis of Human Hemoglobin</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17206707</identifier>
+        <datestamp>2025-10-01T18:00:49Z</datestamp>
+        <setSpec>user-biosyslit</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Pellegrini, Marco O.O.</dc:creator>
+          <dc:creator>Cornejo, Xavier</dc:creator>
+          <dc:creator>Morais, Isa Lucia De</dc:creator>
+          <dc:creator>De Almeida, Rafael F.</dc:creator>
+          <dc:creator>Michelan, Thaisa S.</dc:creator>
+          <dc:date>2025-09-25</dc:date>
+          <dc:description>Fig. 8. Distribution map for Commelina huntii M.Pell. and C. rufipes Seub. Green = Tropical and Subtropical Moist Broadleaf Forests; Pale Yellow = Tropical and Subtropical Dry Broadleaf Forests; Brown = Tropical and Subtropical Coniferous Forests; Tea Green = Temperate Broadleaf and Mixed Forests; Army Green = Temperate Coniferous Forest; Orange = Tropical and Subtropical Grasslands, Savannas and Shrublands; Beige = Temperate Grasslands, Savannas and Shrublands; Lilac = Flooded Grasslands and Savannas; Pink = Montane Grasslands and Shrublands; Olive Green = Mediterranean Forests, Woodlands and Scrubs; Red = Deserts and Xeric Shrublands; Teal = Mangroves and Coastal Environments.</dc:description>
+          <dc:description>Published as part of &amp;lt;i&amp;gt;Pellegrini, Marco O.O., Cornejo, Xavier, Morais, Isa Lucia De, De Almeida, Rafael F. &amp;amp; Michelan, Thaisa S., 2025, We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies, pp. 1-94 in European Journal of Taxonomy 1020&amp;lt;/i&amp;gt; on page 29, DOI: 10.5852/ejt.2025.1020.3073, &amp;lt;a href="http://zenodo.org/record/17206695"&amp;gt;http://zenodo.org/record/17206695&amp;lt;/a&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17206707</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17206707</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5852/ejt.2025.1020.3073</dc:relation>
+          <dc:relation>lsid:urn:lsid:plazi.org:pub:FFC5415DFFE2FFA543380118944FFFB7</dc:relation>
+          <dc:relation>http://publication.plazi.org/id/FFC5415DFFE2FFA543380118944FFFB7</dc:relation>
+          <dc:relation>https://zenodo.org/record/17206695</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17245884</dc:relation>
+          <dc:relation>http://treatment.plazi.org/id/03FC3925FFFBFFB84144001096E7F9C8</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17206640</dc:relation>
+          <dc:relation>http://treatment.plazi.org/id/03FC3925FFD5FF9941BA065395E2FAFE</dc:relation>
+          <dc:relation>https://zenodo.org/communities/biosyslit/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17206706</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>European Journal of Taxonomy, 1020, 1-94, (2025-09-25)</dc:source>
+          <dc:subject>Biodiversity</dc:subject>
+          <dc:subject>Taxonomy</dc:subject>
+          <dc:subject>Plantae</dc:subject>
+          <dc:subject>Tracheophyta</dc:subject>
+          <dc:subject>Liliopsida</dc:subject>
+          <dc:subject>Commelinales</dc:subject>
+          <dc:subject>Commelinaceae</dc:subject>
+          <dc:subject>Commelina</dc:subject>
+          <dc:title>Fig. 8. Distribution map for Commelina huntii M.Pell. and C in We are the Crystal Gems: taxonomic revision of the gem-fruited species of Commelina L. (Commelinaceae, Commelinales) and their allies</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17242220</identifier>
+        <datestamp>2025-10-01T10:28:43Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Axmedova Nigora Nodirbek qizi</dc:creator>
+          <dc:creator>Xalimjanov Abduqunduz Rahimjon o`g`li</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Ushbu maqolada zamonaviy tarbiyaviy faoliyatda ijobiy psixologiya tamoyillaridan foydalanishning dolzarbligi, shuningdek, o&amp;lsquo;quvchilarda ijobiy fikrlash, minnatdorchilik va o&amp;lsquo;ziga bo&amp;lsquo;lgan ishonchni shakllantirishda samarali bo&amp;lsquo;lgan rag&amp;lsquo;batlantirish usullari tahlil qilinadi. Maqola pedagog va tarbiyachilar uchun amaliy tavsiyalarni ham o&amp;lsquo;z ichiga oladi&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17242220</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17242220</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17242219</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>IJOBIYLIKNI RAG'BATLANTIRISH  USULLARI TARBIYAVIY ISHLARDA  IJOBIY PSIXOLOGIYA</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17226193</identifier>
+        <datestamp>2025-10-01T12:05:48Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:contributor>Jorge, Ricardo</dc:contributor>
+          <dc:contributor>Jorge, Ricardo</dc:contributor>
+          <dc:creator>Jorge, Ricardo</dc:creator>
+          <dc:date>2025-09-29</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This article analyzes the phenomenon of money laundering and tax evasion in the Brazilian fuel sector, based on the Quasar, Tank, and Carbono Oculto operations launched in August 2025 by the Federal Revenue Service and the Federal Police. These operations represented milestones in the use of fiscal intelligence in Brazil, through Project Analytics, a platform that integrates data analysis, artificial intelligence, and tracking of complex financial networks. The study evaluates the effectiveness of technology in detecting asset concealment schemes, as well as its compatibility with international standards of the Organization for Economic Cooperation and Development (OECD), especially in the context of the Base Erosion and Profit Shifting (BEPS) plan. Furthermore, the role of tax compliance and public policies as instruments of prevention and institutional strengthening against illicit practices in the sector is discussed. It concludes that the integration between Tax Law and technology reinforces the supervisory capacity of the State, although it imposes legal, institutional, and governance challenges.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17226193</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17226193</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17226132</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Project Analytics OECD: Money Laundering in the Fuel Sector – Quasar, Tank, and Carbono Oculto Operations (2025)</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239324</identifier>
+        <datestamp>2025-10-01T03:09:10Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>MUTHTHARASI – Art Literary Culture Tamil Journal,Madurai.</dc:creator>
+          <dc:date>2025-10-14</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span&amp;gt;India's urban mobility has been completely transformed by the explosive rise of ride-hailing services, with Rapido becoming a major force in the two-wheeler transportation market.This study investigates customer satisfaction with the Rapido app specifically in Sivakasi, a town known for its bustling commercial activity and growing demand for efficient transportation. A structured survey was conducted among 53 randomly selected Rapido users in Sivakasi to assess satisfaction levels across key dimensions including ease of booking, driver behavior, app usability, pricing, and overall ride experience. Findings reveal that the most influential factors contributing to customer satisfaction are the simplicity of the booking process, courteous driver conduct, and the intuitive design of the app interface. Respondents also appreciated the affordability and time-saving nature of Rapido rides, especially in navigating Sivakasi&amp;rsquo;s congested routes. However, occasional concerns regarding ride availability during peak hours were noted.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span&amp;gt;This study highlights the importance of maintaining high service standards and enhancing app features to meet the evolving expectations of users in tier-2 cities like Sivakasi. The insights gained can help Rapido refine its offerings and strengthen its presence in similar urban markets.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239324</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239324</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>MUTHTHARASI – Art Literary Culture Tamil Journal,madurai.</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239323</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Multidisciplinary modern studies, The Standard Fireworks Rajaratnam College, Sivakasi., 14/10/2025</dc:source>
+          <dc:subject>Rapido, Customer Satisfaction, Transportation</dc:subject>
+          <dc:title>08. CUSTOMER SATISFACTION TOWARDS RAPIDO APP IN SIVAKASI</dc:title>
+          <dc:type>info:eu-repo/semantics/conferencePaper</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17244740</identifier>
+        <datestamp>2025-10-01T15:16:32Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>С.Р.Осербаева</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span lang="UZ-CYR"&amp;gt;Ушбу мақолада&amp;lt;span&amp;gt;, &amp;lt;/span&amp;gt;Қорақалпоғистон Республикаси шароитида парваришланган реципрок дурагайларни ота-оналик&amp;lt;span&amp;gt;&amp;nbsp; &amp;lt;/span&amp;gt;зот ва тизимларининг ҳаётчанлиги тахлили ўрганилган. Олинган натижалардан шуни кўриш мумкинки, танланган зот ва тизимлар ва улар иштирокидаги F1 дурагайлар парваришланиб, селекцион танлов амалга оширилган.&amp;lt;span&amp;gt;&amp;nbsp; &amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17244740</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17244740</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17244739</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>РЕЦИПРОК ДУРАГАЙЛАРНИ ОТА-ОНАЛИК ЗОТ ВА  ТИЗИМЛАРИНИНГ ҲАЁТЧАНЛИГИ ТАХЛИЛИ</dc:title>
+          <dc:type>info:eu-repo/semantics/conferencePaper</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246308</identifier>
+        <datestamp>2025-10-01T19:08:37Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Hassan, Ali</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Maybe its much easier to know the start of the start of the world it needs a little bit engineering and data&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246308</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246308</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17246307</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Big bang</dc:subject>
+          <dc:subject>Physics</dc:subject>
+          <dc:title>maybe the big band or not or something else</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240463</identifier>
+        <datestamp>2025-10-01T07:01:33Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Onyenwe, Ikechukwu E.</dc:creator>
+          <dc:creator>Ebenezer Onyedika, Tasie</dc:creator>
+          <dc:creator>Onyedika O.Ikechukwu- Onyenwe</dc:creator>
+          <dc:creator>Agbata, Obinna</dc:creator>
+          <dc:creator>Faustinah N. Tubo</dc:creator>
+          <dc:date>2024-02-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;LaTeX is a free document preparation system that handles the typesetting of mathematical expressions smoothly and elegantly. It has become the standard format for creating and publishing research articles in mathematics and many scientific fields. Computer-based testing (CBT) has become widespread in recent years. Most establishments now use it to deliver assessments as an alternative to using the pen- paper method. To deliver an assessment, the examiner would first add a new exam or edit an existing exam using a CBT editor. Thus, the implementation of CBT should comprise both support for setting and administering questions. Existing CBT applications used in the academic space lacks the capacity to handle advanced formulas, programming codes, and tables, thereby resorting to converting them into images which takes a lot of time and storage space.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240463</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240463</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240462</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:source>International Journal of Computer Science and Engineering Survey (IJCSES), 15(1), (2024-02-01)</dc:source>
+          <dc:title>INTEGRATION OF LATEX FORMULA IN COMPUTER-BASED TEST APPLICATION FOR ACADEMIC PURPOSES</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241853</identifier>
+        <datestamp>2025-10-01T09:38:09Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Omnihear Hearing aids</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;h2&amp;gt;Erleben Sie die n&amp;auml;chste Generation der H&amp;ouml;rtechnologie mit Omnihear Hearing aids.&amp;lt;/h2&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;H&amp;ouml;rverlust kann sich auf alle Bereiche des t&amp;auml;glichen Lebens auswirken &amp;ndash; von Gespr&amp;auml;chen mit Angeh&amp;ouml;rigen &amp;uuml;ber Musikgenuss bis hin zur Teilnahme an geselligen Zusammenk&amp;uuml;nften. Herk&amp;ouml;mmliche H&amp;ouml;rger&amp;auml;te bieten vielen Menschen eine gewisse Linderung, bringen aber oft frustrierende Nachteile mit sich: Pfeifger&amp;auml;usche, kurze Batterielebensdauer, st&amp;auml;ndiger Batteriewechsel und H&amp;ouml;rschwierigkeiten in lauten Umgebungen.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;Omnihear Hearing aids&amp;lt;/a&amp;gt; &amp;ndash; ein revolution&amp;auml;rer Fortschritt in der H&amp;ouml;rtechnologie. Entwickelt f&amp;uuml;r moderne Nutzer, bietet OmniHear au&amp;szlig;ergew&amp;ouml;hnlich klares H&amp;ouml;ren, Komfort und Bequemlichkeit. Mit fortschrittlichen Funktionen wie klarem H&amp;ouml;ren ohne Pfeifen, kabellosem Laden, &amp;uuml;ber 30 Stunden Batterielaufzeit und 100 % wiederaufladbarem Design ist es nicht nur ein H&amp;ouml;rger&amp;auml;t &amp;ndash; es ist ein Lifestyle-Upgrade.&amp;lt;/p&amp;gt;
+&amp;lt;h2&amp;gt;🤩&amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;Omnihear Aids: 75 % Rabatt, jetzt kaufen!&amp;lt;/a&amp;gt;🤳&amp;lt;/h2&amp;gt;
+&amp;lt;h2&amp;gt;Entdecken Sie, wie OmniHear unsere Einstellung zur H&amp;ouml;rgesundheit ver&amp;auml;ndert.&amp;lt;/h2&amp;gt;
+&amp;lt;h3&amp;gt;Klares H&amp;ouml;ren &amp;ndash; kein Pfeifen&amp;lt;/h3&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Eines der h&amp;auml;ufigsten und st&amp;ouml;rendsten Probleme herk&amp;ouml;mmlicher H&amp;ouml;rger&amp;auml;te ist das hohe Pfeifen, auch R&amp;uuml;ckkopplung genannt. Dies geschieht h&amp;auml;ufig, wenn verst&amp;auml;rkter Schall vom H&amp;ouml;rger&amp;auml;t nach au&amp;szlig;en dringt und vom Mikrofon wieder aufgenommen wird, wodurch eine st&amp;ouml;rende Ger&amp;auml;uschschleife entsteht. Dies kann in sozialen Situationen peinlich und im Alltag unangenehm sein.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Omnihear Hearing aids sind mit modernster R&amp;uuml;ckkopplungsunterdr&amp;uuml;ckungstechnologie ausgestattet, die Pfeifen aktiv verhindert, bevor es entsteht. Mithilfe von Echtzeit-Klanganalyse und adaptiver digitaler Verarbeitung erkennen diese H&amp;ouml;rger&amp;auml;te potenzielle R&amp;uuml;ckkopplungen und unterdr&amp;uuml;cken sie sofort &amp;ndash; f&amp;uuml;r kristallklaren Klang ohne schrille Unterbrechungen.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Ob Sie einen geliebten Menschen umarmen, einen Anruf entgegennehmen oder einfach nur Ihre Brille anpassen &amp;ndash; OmniHear bietet Ihnen ein ruhiges, komfortables H&amp;ouml;rerlebnis ohne st&amp;ouml;rende R&amp;uuml;ckkopplungen.&amp;lt;/p&amp;gt;
+&amp;lt;h3&amp;gt;Kabelloses Laden &amp;ndash; keine Batterie erforderlich&amp;lt;/h3&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Wenn Sie schon einmal mit winzigen H&amp;ouml;rger&amp;auml;tebatterien herumhantiert oder in letzter Minute Ersatz gesucht haben, wissen Sie, wie umst&amp;auml;ndlich herk&amp;ouml;mmliche Stromquellen sein k&amp;ouml;nnen. Batterien sind nicht nur teuer, sondern auch verschwenderisch und k&amp;ouml;nnen schwierig zu handhaben sein, insbesondere f&amp;uuml;r &amp;auml;ltere Menschen oder Menschen mit eingeschr&amp;auml;nkter Fingerfertigkeit.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;OmniHear bietet eine intelligentere und einfachere L&amp;ouml;sung mit kabelloser Ladetechnologie. Einwegbatterien sind nicht erforderlich. Legen Sie Ihre H&amp;ouml;rger&amp;auml;te einfach in das kompakte kabellose Ladeetui, und der Ladevorgang beginnt automatisch &amp;ndash; ganz ohne Kabel, ohne Fummelei und ohne Stress.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Diese Funktion ist ein echter Meilenstein f&amp;uuml;r Nutzer, die Wert auf Benutzerfreundlichkeit und umweltbewusstes Leben legen. Nie wieder m&amp;uuml;ssen Sie sich Sorgen machen, dass Ihre H&amp;ouml;rger&amp;auml;te im ung&amp;uuml;nstigsten Moment leer werden. Laden Sie sie einfach &amp;uuml;ber Nacht oder in Ihrer Freizeit auf, und schon sind Sie startklar.&amp;lt;/p&amp;gt;
+&amp;lt;h3&amp;gt;&amp;Uuml;ber 30 Stunden Akkulaufzeit mit einer einzigen Ladung&amp;lt;/h3&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Ein weiteres herausragendes Merkmal der &amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;Omnihear Hearing aids&amp;lt;/a&amp;gt; ist die verl&amp;auml;ngerte Akkulaufzeit. Eine einzige volle Ladung erm&amp;ouml;glicht &amp;uuml;ber 30 Stunden Dauerbetrieb und ist damit ideal f&amp;uuml;r einen aktiven Lebensstil.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Ob bei Arbeitstreffen, einem Familientreffen oder einem Wochenendausflug &amp;ndash; OmniHear bietet Ihnen den ganzen Tag und bis sp&amp;auml;t in die Nacht Leistung. Keine Unterbrechungen, keine Ausfallzeiten &amp;ndash; nur zuverl&amp;auml;ssige H&amp;ouml;runterst&amp;uuml;tzung, wenn Sie sie am meisten brauchen.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Die lange Akkulaufzeit ist besonders vorteilhaft f&amp;uuml;r Senioren, Reisende und alle, die nicht st&amp;auml;ndig an das Aufladen ihrer Ger&amp;auml;te denken m&amp;ouml;chten. In Kombination mit dem Komfort des kabellosen Ladens sorgt dies f&amp;uuml;r absolute Freiheit und Sicherheit.&amp;lt;/p&amp;gt;
+&amp;lt;h3&amp;gt;100 % wiederaufladbar &amp;ndash; keine Batterien&amp;lt;/h3&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;OmniHear ist nicht nur wiederaufladbar &amp;ndash; es ist 100 % wiederaufladbar. Das bedeutet, dass Sie nie wieder Einwegbatterien kaufen oder wechseln m&amp;uuml;ssen. Das spart nicht nur langfristig Geld, sondern vereinfacht auch die Nutzung. Legen Sie die H&amp;ouml;rger&amp;auml;te einfach in das Etui, und sie laden sich selbst auf &amp;ndash; bereit f&amp;uuml;r einen weiteren Tag Nutzung.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Dieser batterielose Ansatz reduziert auch den &amp;ouml;kologischen Fu&amp;szlig;abdruck Ihrer H&amp;ouml;rger&amp;auml;te. Nie wieder gebrauchte Batterien wegwerfen und keine Ersatzbatterien mehr kaufen. Das nachhaltige Design von OmniHear ist besser f&amp;uuml;r Sie und den Planeten.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Es eignet sich perfekt f&amp;uuml;r Nutzer jeden Alters, insbesondere f&amp;uuml;r &amp;auml;ltere Menschen, die den Umgang mit Batterien schwierig oder umst&amp;auml;ndlich finden. Alles ist optimiert, um maximalen Komfort bei minimalem Aufwand zu bieten.&amp;lt;/p&amp;gt;
+&amp;lt;h2&amp;gt;🤩&amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;Omnihear Aids: 75 % Rabatt, jetzt kaufen!&amp;lt;/a&amp;gt;🤳&amp;lt;/h2&amp;gt;
+&amp;lt;h3&amp;gt;Unterdr&amp;uuml;ckung von Hintergrundger&amp;auml;uschen&amp;lt;/h3&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Eine der gr&amp;ouml;&amp;szlig;ten Herausforderungen bei H&amp;ouml;rverlust ist das Verstehen von Sprache in lauten Umgebungen. Von belebten Restaurants bis hin zu gesch&amp;auml;ftigen Stra&amp;szlig;en k&amp;ouml;nnen Hintergrundger&amp;auml;usche Stimmen &amp;uuml;bert&amp;ouml;nen und die Kommunikation frustrierend und anstrengend machen.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;nbsp;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;Omnihear Hearing aids&amp;lt;/a&amp;gt; l&amp;ouml;sen dieses Problem mit leistungsstarker Technologie zur Unterdr&amp;uuml;ckung von Hintergrundger&amp;auml;uschen. Dank hochentwickelter Richtmikrofone und intelligenter Klangverarbeitungsalgorithmen k&amp;ouml;nnen sich die H&amp;ouml;rger&amp;auml;te auf Stimmen konzentrieren und Umgebungsger&amp;auml;usche reduzieren &amp;ndash; damit Sie das Wesentliche h&amp;ouml;ren.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Das ist besonders hilfreich in Gruppensituationen oder an &amp;ouml;ffentlichen Orten, wo mehrere Schallquellen um Ihre Aufmerksamkeit konkurrieren. Mit OmniHear werden Gespr&amp;auml;che klarer, nat&amp;uuml;rlicher und deutlich weniger erm&amp;uuml;dend. Ob Sie mit Freunden chatten, fernsehen oder eine Live-Veranstaltung besuchen &amp;ndash; OmniHear passt sich automatisch Ihrer Umgebung an und sorgt f&amp;uuml;r m&amp;uuml;heloses H&amp;ouml;ren.&amp;lt;/p&amp;gt;
+&amp;lt;h3&amp;gt;Nahtloses Design, h&amp;ouml;chster Tragekomfort&amp;lt;/h3&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Omnihear Hearing aids sind diskret, komfortabel und einfach zu tragen. Leicht und ergonomisch geformt, sitzen sie perfekt im Ohr, ohne zu st&amp;ouml;ren &amp;ndash; auch nach stundenlangem Tragen.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Das schlanke, moderne Design macht sie kaum wahrnehmbar, sodass Sie sie in jeder Umgebung selbstbewusst tragen k&amp;ouml;nnen. Dank intelligenter Funktionen wie der automatischen Lautst&amp;auml;rkeanpassung und adaptiven H&amp;ouml;rmodi k&amp;uuml;mmert sich OmniHear um die technische Seite &amp;ndash; so k&amp;ouml;nnen Sie sich ganz auf die Ger&amp;auml;usche um Sie herum konzentrieren.&amp;lt;/p&amp;gt;
+&amp;lt;h2&amp;gt;Warum OmniHear die richtige Wahl ist&amp;lt;/h2&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Mit seiner beeindruckenden Palette an benutzerfreundlichen und leistungsstarken Funktionen hebt sich OmniHear von herk&amp;ouml;mmlichen H&amp;ouml;rger&amp;auml;ten ab. Das erwartet Sie bei OmniHear:&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;✅ Kristallklarer Klang ohne Pfeifen&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;✅ Kabelloses Laden &amp;ndash; keine Kabel oder Batterien erforderlich&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;✅ &amp;Uuml;ber 30 Stunden Betriebszeit pro voller Ladung&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;✅ 100 % wiederaufladbar und umweltfreundlich&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;✅ Fortschrittliche Unterdr&amp;uuml;ckung von Hintergrundger&amp;auml;uschen f&amp;uuml;r bessere Gespr&amp;auml;che&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;✅ Komfortabel, diskret und benutzerfreundlich&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;OmniHear ist perfekt f&amp;uuml;r alle, die eine unkomplizierte, leistungsstarke und moderne H&amp;ouml;rl&amp;ouml;sung suchen. Es ist ideal f&amp;uuml;r Senioren, Berufst&amp;auml;tige und aktive Menschen gleicherma&amp;szlig;en und bietet Unterst&amp;uuml;tzung, die sich m&amp;uuml;helos in Ihren Alltag einf&amp;uuml;gt.&amp;lt;/p&amp;gt;
+&amp;lt;h2&amp;gt;🤩&amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;Omnihear Aids: 75 % Rabatt, jetzt kaufen!&amp;lt;/a&amp;gt;🤳&amp;lt;/h2&amp;gt;
+&amp;lt;h2&amp;gt;Echte Geschichten, echte Ergebnisse&amp;lt;/h2&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;bdquo;Ich habe schon andere H&amp;ouml;rger&amp;auml;te ausprobiert, aber die hatten immer dieses nervige Pfeifger&amp;auml;usch. &amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;Omnihear Hearing aids&amp;lt;/a&amp;gt; ist anders. Es ist v&amp;ouml;llig ger&amp;auml;uschlos und unglaublich klar. Endlich kann ich meine Enkelkinder richtig h&amp;ouml;ren!&amp;ldquo;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;mdash; Lillian M., 74&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;bdquo;Ich finde es super, dass ich keine Batterien mehr brauche. Ich lege meine H&amp;ouml;rger&amp;auml;te abends einfach ins Etui und morgens sind sie einsatzbereit. Super praktisch!&amp;ldquo;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;mdash; Robert T., 68&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;bdquo;Die Unterdr&amp;uuml;ckung von Hintergrundger&amp;auml;uschen funktioniert wirklich. Ich kann jetzt Gespr&amp;auml;chen auch in Menschenansammlungen folgen. Das hat mein Sozialleben deutlich verbessert.&amp;ldquo;&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;mdash; Angela D., 63&amp;lt;/p&amp;gt;
+&amp;lt;h2&amp;gt;Fazit: Mit OmniHear die Welt wieder h&amp;ouml;ren&amp;lt;/h2&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;H&amp;ouml;rverlust muss nicht bedeuten, dass man im Leben aufh&amp;ouml;rt. Mit Omnihear Hearing aids k&amp;ouml;nnen Sie die Freude an Gespr&amp;auml;chen, die Spannung der Musik und den Komfort allt&amp;auml;glicher Ger&amp;auml;usche zur&amp;uuml;ckgewinnen &amp;ndash; und das alles mit einem Ger&amp;auml;t, das Ihr Leben einfacher macht.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Von pfeifenfreier Klarheit und kabellosem Laden bis hin zu verl&amp;auml;ngerter Akkulaufzeit und Ger&amp;auml;uschunterdr&amp;uuml;ckung &amp;ndash; OmniHear vereint das Beste der modernen Technologie f&amp;uuml;r ein nahtloses, stressfreies H&amp;ouml;rerlebnis.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;Wenn Sie bereit sind f&amp;uuml;r ein Upgrade auf H&amp;ouml;rger&amp;auml;te, die wirklich zu Ihnen passen &amp;ndash; komfortabel, zuverl&amp;auml;ssig und leistungsstark &amp;ndash;, dann ist OmniHear der Name, den Sie sich merken sollten.&amp;lt;/p&amp;gt;
+&amp;lt;p dir="ltr"&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.diginear.com/2PGQH1JJ/21BX6WD5/"&amp;gt;https://www.diginear.com/2PGQH1JJ/21BX6WD5/&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241853</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241853</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241852</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Omnihear Hearing aids: Klarer Klang, kabelloses Laden und Geräuschunterdrückung</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246908</identifier>
+        <datestamp>2025-10-01T21:30:48Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Paulo César, Pitombo</dc:creator>
+          <dc:creator>Motta Alonso, Alexandre</dc:creator>
+          <dc:date>2023-09-14</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;O presente artigo tem o objetivo de elucidar o tema sobre a Natureza Humana, com a perspectiva da teoria do pai da Psican&amp;aacute;lise Freud e da teoria do fil&amp;oacute;sofo naturalista Thomas Hobbes. &amp;Eacute; uma tentativa de compreender a complexa Natureza Humana. Para uma melhor compreens&amp;atilde;o sobre o assunto, Hobbes desenvolve a sua teoria afirmando que o homem possui uma natureza agressiva e que precisa do Estado para controlar a sua agressividade, mantendo a paz e o equil&amp;iacute;brio entre as pessoas. Para Hobbes o homem vive em um estado de guerra em rela&amp;ccedil;&amp;atilde;o ao outro. Freud enfatiza mais os fatores biol&amp;oacute;gicos do que os fatores culturais na determina&amp;ccedil;&amp;atilde;o dos comportamentos humanos. Sendo assim, na vis&amp;atilde;o dos dois pensadores, a atitude cultural ser&amp;aacute; sempre determinada pela situa&amp;ccedil;&amp;atilde;o biol&amp;oacute;gica e n&amp;atilde;o o oposto. Para Freud, quanto mais rigoroso for o controle social sobre as puls&amp;otilde;es, tanto mais ser&amp;aacute; o desenvolvimento da civiliza&amp;ccedil;&amp;atilde;o. Para manter o equil&amp;iacute;brio &amp;eacute; preciso que seja criado o Estado na vis&amp;atilde;o de Hobbes e a cria&amp;ccedil;&amp;atilde;o da cultura para Freud.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246908</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246908</dc:identifier>
+          <dc:language>por</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17246907</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Revista de Psicanálise A Via, 01(03), 16, (2023-09-14)</dc:source>
+          <dc:title>A NATUREZA HUMANA: HOBBES E FREUD</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17242356</identifier>
+        <datestamp>2025-10-01T10:59:43Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Plava, Annalisa</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Comic strips - english and italian version&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17242356</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17242356</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:language>ita</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17242355</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>OnlineIdentityTheft</dc:subject>
+          <dc:subject>ComicsStrips</dc:subject>
+          <dc:subject>SocialResearch</dc:subject>
+          <dc:subject>Artbased</dc:subject>
+          <dc:subject>Victimsupport</dc:subject>
+          <dc:title>Online IDentity Theft Comic strips</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239655</identifier>
+        <datestamp>2025-10-01T04:44:18Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Zhang, Xiangqian</dc:creator>
+          <dc:creator>Xu, Yuchuan</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;This work, based on the unified field theory of helical space flow, proposes a new and self-consistent framework for electromagnetism. Its main contributions can be summarized as follows:&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;1.&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;Geometric determination of the gravitational constant&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;By bridging helical outflow and the space&amp;ndash;mass coupling constant &amp;mu;g, we derive&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;showing that G emerges naturally from geometry and the speed of light, rather than being an empirical parameter.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;2.&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;Rigorous definition of the mass&amp;ndash;charge conversion constant&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;We introduce and derive the mass&amp;ndash;charge conversion constant &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;𝑘&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;ₘq, establishing the fundamental relation&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;Using the fine-structure constant &amp;alpha; as a geometric&amp;ndash;dimensional anchor, we obtain the universal and species-independent result:&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;This closes the constant system within &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;3.&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;Minimal action principle and natural emergence of field equations&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;Employing only the geometric velocity field g as the fundamental variable, we derive the unified electromagnetic field equations and show that charge conservation is simply the projection of mass conservation, removing it as an independent postulate.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;4.&amp;lt;span&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;lt;/span&amp;gt;Unified frequency relations and testable predictions&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;We unify the geometric frequency&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;and the dynamical frequency&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;and propose three complementary experimental routes (quasi-static, resonant, and pulsed) to test both &amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;𝑘&amp;lt;/span&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;ₘq and the geometric frequency predictions. This ensures falsifiability and practical verifiability.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239655</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239655</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239654</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>unified field theory; mass–charge conversion constant (Kmq); fine-structure constant (α); minimal action principle; electromagnetic field equations; geometric frequency; experimental testability</dc:subject>
+          <dc:title>The Geometric Origin of Electromagnetism: The Central Role of the Mass–Charge Conversion Constant Kmq (Revised edition)</dc:title>
+          <dc:type>info:eu-repo/semantics/preprint</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17246290</identifier>
+        <datestamp>2025-10-01T19:06:56Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Americo de Oliveira, Cristiano</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;An Apple on the Moon&amp;lt;/strong&amp;gt; &amp;eacute; uma obra contempor&amp;acirc;nea para ensemble que explora a dimens&amp;atilde;o textural do som e a integra&amp;ccedil;&amp;atilde;o de t&amp;eacute;cnicas estendidas nos instrumentos. A pe&amp;ccedil;a investiga camadas de densidade e resson&amp;acirc;ncia, propondo um jogo entre massas sonoras compactas e fragmenta&amp;ccedil;&amp;otilde;es sutis, em constante transforma&amp;ccedil;&amp;atilde;o.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;O uso de recursos n&amp;atilde;o convencionais &amp;mdash; como sons internos do piano, ataques percussivos em cordas e explora&amp;ccedil;&amp;atilde;o timbr&amp;iacute;stica de sopros e metais &amp;mdash; contribui para a cria&amp;ccedil;&amp;atilde;o de um espa&amp;ccedil;o sonoro h&amp;iacute;brido, no qual os limites entre gesto instrumental e reverbera&amp;ccedil;&amp;atilde;o coletiva se diluem.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Mais do que narrar, a obra sugere atmosferas em suspens&amp;atilde;o, evocando um imagin&amp;aacute;rio po&amp;eacute;tico de deslocamento e estranhamento, no qual o som se torna met&amp;aacute;fora de um corpo em gravidade alterada.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17246290</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17246290</dc:identifier>
+          <dc:language>por</dc:language>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17246289</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Música contemporânea ,Técnicas estendidas, Textura musical, Ensemble instrumental</dc:subject>
+          <dc:title>An Apple on the Moon</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17239991</identifier>
+        <datestamp>2025-10-01T05:49:28Z</datestamp>
+        <setSpec>user-wjarr</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Bennour, Omar</dc:creator>
+          <dc:creator>Barchid, Anass</dc:creator>
+          <dc:creator>boukabouss, Houssam</dc:creator>
+          <dc:creator>Ahallat, Anass</dc:creator>
+          <dc:creator>Aggouri, Youness</dc:creator>
+          <dc:creator>Laalim, Said Ait</dc:creator>
+          <dc:date>2025-04-30</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Wernicke&amp;rsquo;s encephalopathy (WE) is a neurological disorder that arises from thiamine (vitamin B1) deficiency, often seen in patients with chronic alcoholism, malnutrition, or other conditions affecting thiamine absorption. This case report discusses a 50-year-old woman with a history of hypertension, chronic smoking, alcohol consumption, and a previous hemorrhagic gastric ulcer who developed WE complicated by a perforated gastric ulcer. The patient&amp;rsquo;s condition highlights the importance of considering WE in the differential diagnosis of patients presenting with gastrointestinal pathology and neurological symptoms, especially when there are risk factors for thiamine deficiency.&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17239991</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17239991</dc:identifier>
+          <dc:identifier>https://doi.org/10.30574/wjarr.2025.26.1.1337</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/wjarr/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.17239990</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>World Journal of Advanced Research and Reviews, 26(1), 2418-2420, (2025-04-30)</dc:source>
+          <dc:subject>Wernicke's encephalopathy</dc:subject>
+          <dc:subject>Chronic alcohol consumption</dc:subject>
+          <dc:subject>Gastric ulcers</dc:subject>
+          <dc:subject>Thiamine</dc:subject>
+          <dc:subject>PPIs</dc:subject>
+          <dc:title>Wernicke's encephalopathy complicated by perforated gastric ulcer: A case report</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17179546</identifier>
+        <datestamp>2025-10-01T01:54:24Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Thimoteo, Mario César Garms</dc:creator>
+          <dc:date>2025-09-22</dc:date>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17179546</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17179546</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17179545</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Historical records f</dc:title>
+          <dc:type>info:eu-repo/semantics/technicalDocumentation</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17241971</identifier>
+        <datestamp>2025-10-01T10:17:56Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:contributor>Alonso Pinar, Alberto</dc:contributor>
+          <dc:contributor>Filkov, Alexander</dc:contributor>
+          <dc:contributor>Filippi, Jean-Baptiste</dc:contributor>
+          <dc:contributor>Pierre, Tulet</dc:contributor>
+          <dc:contributor>Guyot, Adrien</dc:contributor>
+          <dc:contributor>McCarthy, Nicholas</dc:contributor>
+          <dc:creator>Alonso Pinar, Alberto</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Attached files include the all files requiered to launch a coupled Fire-Atmosphere simulation of the Mt Bolton wildfire (2016, Bayindeen, VIC, Australia), using MesoNH-ForeFire.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17241971</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17241971</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17241970</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Wildfires</dc:subject>
+          <dc:subject>Atmosphere/analysis</dc:subject>
+          <dc:title>Simulation files for Eulerian modelling of spotting using a coupled Fire-Atmosphere approach</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17235477</identifier>
+        <datestamp>2025-10-01T01:37:02Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Thimoteo, Mario César Garms</dc:creator>
+          <dc:date>2025-09-30</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This work presents the first experimental formulation of the Universal Functional Coherence Theory (UFCT), through the signatures of frequency reinforcement and critical transitions. UFCT proposes that quantum mechanics, relativity, and thermodynamics emerge from a deeper functional dynamics, governed by the interaction between two primordial fields: coherence (&amp;chi;) and adaptive opposition (&amp;psi;).&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;On the experimental side, we identify two falsifiable predictions: (i) frequency reinforcement, where oscillations predicted in the Hz range by quantum mechanics shift into the kHz regime once functional coherence crosses a critical threshold (L₁); and (ii) the irreversible transition (L₂), characterized by the constant &amp;kappa; &amp;asymp; 0.17. Reanalyses of public ultracold atom datasets revealed selective hints of these phenomena, particularly in datasets V28d1 and V19d6, which displayed enhanced coherence consistent with the functional model.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The article also reports large-scale numerical simulations that map the trajectory of the critical transition, distinguishing stable, critical, and unstable regimes. While the observed signals remain preliminary, they already suggest the real possibility of validating UFCT in the laboratory. Definitive confirmation will require dedicated experiments, whereas the absence of kHz reinforcement would delimit the scope of the theory.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17235477</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17235477</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17230260</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Universal Functional Coherence Theory; frequency reinforcement; critical transitions; quantum-functional limit; ultracold atoms; irreversibility; experimental signature.</dc:subject>
+          <dc:title>Frequency Reinforcement as the Experimental Signature of the Theory of Universal Functional Coherence</dc:title>
+          <dc:type>info:eu-repo/semantics/workingPaper</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17243132</identifier>
+        <datestamp>2025-10-01T12:17:01Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Dr. Mustafa, Saad Al-Taie</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span&amp;gt;Aim: To highlight Tamoxifen and ovarian suppression as effective adjuvant approaches for premenopausal steroid receptor-positive breast cancer. In addition to encourage surgeons toward breast-conserving surgery with this effective adjuvant approaches. &amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span&amp;gt;Patients and Methods: Premenopausal women with early stages, steroid hormone receptor&amp;ndash; positive breast cancer, 100 selected patients, for retrospective study were randomly assigned to six or eight cycles of chemotherapy. Followed by two years of monthly Goserelin, and daily Tamoxifen for five years. The primary endpoints were time to recurrence (TTR) for Tamoxifen alone therapy versus combined Tamoxifen and Goserelin therapy. &amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span&amp;gt;Results: With two-year follow-up, the combination of Tamoxifen and Goserelin show improved time to recurrence (TTR). &amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span&amp;gt;Conclusion: Combination of Tamoxifen and Goserelin improves outcome for premenopausal stage1, II and IIIA, hormone receptor-positive breast cancer&amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17243132</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17243132</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>ETHAN JOURNAL</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17243131</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Ethan Journal of Sport Sciences, 13(3), 21-28, (2025-10-01)</dc:source>
+          <dc:subject>Brest cancer, Tamoxifen, Goserelin</dc:subject>
+          <dc:title>EVALUATING THE EFFICACY OF HORMONAL THERAPY IN PREMENOPAUSAL PATIENTS WITH HORMONE RECEPTOR-POSITIVE BREAST CANCER</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:17240209</identifier>
+        <datestamp>2025-10-01T06:21:10Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Qu Hongen</dc:creator>
+          <dc:date>2025-10-01</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;&amp;lt;span lang="EN-US"&amp;gt;The rising number of international disruptions, from pandemics to inter-state wars, has brought the doctrine of Force Majeure into focus as a common law contractual provision turned into a key instrument for systemic risk management in cross-border trade. In this article, an economic overview of Force Majeure is given, analyzing its application in risk allocation and cost of transaction reduction in the frameworks of the CISG, UNIDROIT Principles, and ICC model clauses. By examining the profound challenges created by the COVID-19 pandemic, this article argues that traditional legal perspectives are insufficient, necessitating the shift to more resilient and economically sustainable regimes that encourage commercial resiliency amidst a period of unprecedented uncertainty.&amp;lt;/span&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.17240209</dc:identifier>
+          <dc:identifier>oai:zenodo.org:17240209</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.17240208</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>AN ECONOMIC REVIEW OF FORCE MAJEURE CLAUSES IN INTERNATIONAL TRADE UNDER THE CONTEXT OF GLOBAL TRANSFORMATIONS</dc:title>
+          <dc:type>info:eu-repo/semantics/conferencePaper</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <resumptionToken expirationDate="2026-12-23T21:21:12Z" cursor="0" completeListSize="3810">.eJxVkF1vmzAUhv-Lb5dO_sBdw13SBVMIdEmDDb6pjE1CYidBCRnQqv99rJsm7ejVOTePHh297-BaVQb48CuFlHoeQfQBkns6RRPQqF0FfDwBtlOX3RX472B7OR-BDzDE9A7BO4g2EPqf-fK5wQTcTu3e_c9g4tPpmH_MsWqVUa36cam2-36Ez2r_ajT4mICrvpyde92PP4GAuVuBeyQZ3xZ4ejOMeyaYIiOc_X4KkMwjylntSiudYel51ss3haLQkEY986BeYdMplr6JXMbPLF3Pfk83aCo8oQ9Ftw6zTtg-0wwlCnIoMdqmiyYyvZyXGR1E1jfcra3ZpGR9msOX04ykQf3XE-Pg24Mwp4JkInpa8ehFCOgZS1dJ2LRqEXWjZ6VwnXNYxxuexkW-g4Xg7Tpr7ovckT8eebmandhY91Sy_jGxTaYYihUJgmSRLtODJrJbzJdh48rj1JYD6vR4l3lkyzxyYy-DDJNWH_mhJJHVAxqkSH_q46o1B31LHr0OfPwC8r-YPQ.ayw60A.ZndqcE8_eWXcSbaUWOWfIhmkBeQ</resumptionToken>
+  </ListRecords>
+</OAI-PMH>

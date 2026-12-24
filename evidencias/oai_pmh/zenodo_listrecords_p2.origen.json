@@ -1,0 +1,9 @@
+{
+  "url_solicitada": "https://zenodo.org/oai2d?verb=ListRecords&resumptionToken=.eJxVkF1vmzAUhv-Lb5dO_sBdw13SBVMIdEmDDb6pjE1CYidBCRnQqv99rJsm7ejVOTePHh297-BaVQb48CuFlHoeQfQBkns6RRPQqF0FfDwBtlOX3RX472B7OR-BDzDE9A7BO4g2EPqf-fK5wQTcTu3e_c9g4tPpmH_MsWqVUa36cam2-36Ez2r_ajT4mICrvpyde92PP4GAuVuBeyQZ3xZ4ejOMeyaYIiOc_X4KkMwjylntSiudYel51ss3haLQkEY986BeYdMplr6JXMbPLF3Pfk83aCo8oQ9Ftw6zTtg-0wwlCnIoMdqmiyYyvZyXGR1E1jfcra3ZpGR9msOX04ykQf3XE-Pg24Mwp4JkInpa8ehFCOgZS1dJ2LRqEXWjZ6VwnXNYxxuexkW-g4Xg7Tpr7ovckT8eebmandhY91Sy_jGxTaYYihUJgmSRLtODJrJbzJdh48rj1JYD6vR4l3lkyzxyYy-DDJNWH_mhJJHVAxqkSH_q46o1B31LHr0OfPwC8r-YPQ.ayw60A.ZndqcE8_eWXcSbaUWOWfIhmkBeQ",
+  "url_final": "https://zenodo.org/oai2d?verb=ListRecords&resumptionToken=.eJxVkF1vmzAUhv-Lb5dO_sBdw13SBVMIdEmDDb6pjE1CYidBCRnQqv99rJsm7ejVOTePHh297-BaVQb48CuFlHoeQfQBkns6RRPQqF0FfDwBtlOX3RX472B7OR-BDzDE9A7BO4g2EPqf-fK5wQTcTu3e_c9g4tPpmH_MsWqVUa36cam2-36Ez2r_ajT4mICrvpyde92PP4GAuVuBeyQZ3xZ4ejOMeyaYIiOc_X4KkMwjylntSiudYel51ss3haLQkEY986BeYdMplr6JXMbPLF3Pfk83aCo8oQ9Ftw6zTtg-0wwlCnIoMdqmiyYyvZyXGR1E1jfcra3ZpGR9msOX04ykQf3XE-Pg24Mwp4JkInpa8ehFCOgZS1dJ2LRqEXWjZ6VwnXNYxxuexkW-g4Xg7Tpr7ovckT8eebmandhY91Sy_jGxTaYYihUJgmSRLtODJrJbzJdh48rj1JYD6vR4l3lkyzxyYy-DDJNWH_mhJJHVAxqkSH_q46o1B31LHr0OfPwC8r-YPQ.ayw60A.ZndqcE8_eWXcSbaUWOWfIhmkBeQ",
+  "estado_http": 200,
+  "content_type": "text/xml; charset=utf-8",
+  "fecha_http": "Wed, 23 Dec 2026 21:19:13 GMT",
+  "guardada_utc": "2026-12-23T21:20:38.725963+00:00",
+  "origen": "petición en vivo"
+}
